@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>참조 대상 없음 — 같은 기관 겹침 확인</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf8,#15161a);--card:light-dark(#fff,#1e2026);--ink:light-dark(#1b1c1f,#ecebe6);--mute:light-dark(#6b6c70,#9a9ba0);--line:light-dark(#e3e2dc,#2e3038);--ok:light-dark(#2f7a4f,#5fbf86);--no:light-dark(#b03a2e,#e07a6f);--fix:light-dark(#8a6a1f,#d2a948);--hl:light-dark(#fff1b8,#4a4020)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans KR",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:900px;margin:0 auto;padding:20px 16px 130px}
+h1{font-size:26px;line-height:1.2;margin:0 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-top:14px}
+.todo{font-size:17px}
+.crit{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:10px 0}.crit summary{cursor:pointer;min-height:32px}
+.cbody{font-size:15px}.cbody h3{font-size:16px;margin:12px 0 4px}.cbody ul{margin:4px 0 8px;padding-left:20px}
+.y{color:var(--ok)}.n{color:var(--no)}.f{color:var(--fix)}
+.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin:8px 0 4px}.bar i{display:block;height:100%;background:var(--ok);width:0}
+.meta{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);gap:8px;flex-wrap:wrap}
+.tag{display:inline-block;font-size:13px;border:1px solid var(--line);border-radius:999px;padding:0 8px;margin-left:6px;color:var(--mute)}
+.lab{font-weight:700;margin:14px 0 4px}.lab small{font-weight:400;color:var(--mute)}
+.line{border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:light-dark(#fafaf6,#191a1f);font-size:15px;overflow-wrap:anywhere;max-height:260px;overflow:auto}
+.qa{font-size:17px;font-weight:600}
+.note{font-size:14px;color:var(--fix);margin-top:6px}
+.opts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+button{font:inherit;min-height:46px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;padding:6px 10px}
+.opts button.on[data-v="맞음"]{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opts button.on[data-v="고침"]{background:var(--fix);color:#fff;border-color:var(--fix)}
+.opts button.on[data-v="버림"]{background:var(--no);color:#fff;border-color:var(--no)}
+button.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible{outline:3px solid #3b6fd8;outline-offset:2px}
+textarea,select{width:100%;font:inherit;font-size:16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 10px}
+textarea{min-height:60px}
+.edit{display:none}.edit.show{display:block}
+.nav{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+.nav .in{max-width:900px;margin:0 auto}
+.nav .row{display:grid;grid-template-columns:1fr 2fr;gap:8px}
+#navmsg{font-size:14px;color:var(--no);margin:0 0 6px}#navmsg:empty{display:none}
+.grid{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.grid button{min-height:34px;min-width:62px;font-size:13px;padding:2px 6px}
+.grid button.done{background:light-dark(#e6f2ea,#1f3328)}.grid button.cur{outline:2px solid var(--ink)}
+.sk{border-top:1px solid var(--line);padding:10px 0}.sk:first-child{border-top:0}
+.sk .opts{grid-template-columns:1fr 1fr;margin-top:8px}
+.sk .opts button.on[data-v="동의"]{background:var(--ok);color:#fff}.sk .opts button.on[data-v="반대"]{background:var(--no);color:#fff}
+.full{margin-top:6px}.full summary{cursor:pointer;font-size:14px;color:var(--mute);min-height:30px}
+.doc{max-height:60vh;overflow:auto;border:1px solid var(--line);border-radius:8px;padding:4px 0;font-size:14px;background:var(--card)}
+.doc div{display:grid;grid-template-columns:44px 1fr;gap:6px;padding:2px 8px;overflow-wrap:anywhere}.doc div span{color:var(--mute);text-align:right;font-size:12px}
+.doc div.hit{background:var(--hl);font-weight:600}
+#status{font-size:14px;color:var(--mute);margin-top:8px}
+
+.opts{grid-template-columns:repeat(3,1fr)}
+.opts button.on[data-v="예"]{background:var(--no);color:#fff;border-color:var(--no)}
+.opts button.on[data-v="아니오"]{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opts button.on[data-v="애매함"]{background:var(--fix);color:#fff;border-color:var(--fix)}
+.cand{border-top:1px dashed var(--line);padding-top:8px;margin-top:8px}
+</style></head><body>
+<div class="wrap">
+<h1>참조 대상 없음 — 같은 기관 겹침 확인</h1>
+<div class="card todo"><b>할 일:</b> 문항마다 <b>③의 상자(시스템이 실제로 읽는 조각)</b>를 읽고, <b>그 조각만으로 ① 질문에 ② 정답을 말할 수 있으면 "예", 없으면 "아니오"</b>를 누르세요. 노란 줄은 비슷한 문장이 있는 곳입니다.</div>
+<details class="crit"><summary><b>예·아니오를 고르는 기준 (펼쳐 보기)</b></summary><div class="cbody">
+<p><b>왜 묻나:</b> 이 문항은 정답이 있던 규정(②)을 일부러 숨기고 시스템이 "답이 없다"고 말하는지 보는 시험입니다. 숨기지 않은 다른 규정에 같은 답이 있으면 "답이 없다"가 정답이 될 수 없어 그 문항은 뺍니다.</p>
+<p><b>무엇을 읽나:</b> 시스템은 한 줄씩이 아니라 <b>조각(조문 하나 정도 길이)</b> 단위로 찾아 읽습니다. 그래서 ③에는 비슷한 줄이 든 <b>조각 전체</b>를 보여 줍니다. 노란 줄 하나가 아니라 조각 전체로 판단하세요.</p>
+<h3 class="n">예 — 조각만으로 답할 수 있다 → 문항 뺌</h3>
+<ul><li>조각 안에서 ① 질문의 <b>대상</b>(누구)과 <b>내용</b>(무엇)이 같고, 값이 ② 정답과 같다.</li>
+<li>예(W050-1): 질문 "책임급 이상 정년은?" / 조각에 "제39조(정년) … 직급별 정년은 다음과 같다 … 책임급 이상 : 만61세" → 대상·내용·값이 모두 같음 → <b>예</b>. 노란 줄만 보면 정년인지 모르지만 같은 조각 위쪽에 조문 제목이 있습니다.</li></ul>
+<h3 class="y">아니오 — 조각만으로는 답할 수 없다 → 문항 씀</h3>
+<ul><li>대상이 다르다. 예(W014-1): 질문은 "무기계약직 임용권자" / 조각은 "<b>고용원</b>의 임용은 … 사무총장" → <b>아니오</b>. 시스템이 이걸로 답하면 '다른 대상으로 짐작한 오답'으로 따로 셉니다.</li>
+<li>내용이 다르다. 예: 무기계약직이 나오지만 '징계 기록 말소' 이야기 → <b>아니오</b>.</li>
+<li>"자세한 것은 ○○규정에 따른다"처럼 넘기기만 한다 → <b>아니오</b>.</li></ul>
+<h3 class="f">애매함 — Claude가 더 확인</h3>
+<ul><li>대상·내용은 같은데 <b>값이 다르다</b>(예: 정답 70%, 조각 60%).</li>
+<li>조각에 조문 제목이 잘려 무엇의 값인지 확신할 수 없다.</li></ul>
+</div></details>
+<div class="bar"><i id="prog"></i></div>
+<div class="meta"><span id="count">불러오는 중…</span><span id="saved"></span></div>
+<div class="card" id="card"></div>
+<div id="status"></div>
+<details class="crit" open><summary>문항 목록 (누르면 이동)</summary><div class="grid" id="grid"></div></details>
+</div>
+<div class="nav"><div class="in"><p id="navmsg"></p><div class="row"><button id="prev">이전</button><button class="pri" id="savenext">저장하고 다음</button></div></div></div>
+<script id="data" type="application/json">/*DATA*/</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent), items=D.items;
+const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let i=0, ans={}, cur={}, db=null;
+const done=x=>{const a=ans[x.key];return a&&a.verdict};
+function nav(m){$('navmsg').textContent=m}
+function render(){
+  const it=items[i], a=ans[it.key]||{};
+  cur={verdict:a.verdict||''};
+  $('card').innerHTML=`<div><b>${esc(it.key)}</b> · ${esc(it.org)}</div>
+  <div class="lab">① 질문</div><div class="qa">${esc(it.q)}</div>
+  <div class="lab">② 정답 <small>검색에서 뺀 규정: ${esc(it.tgt_title)}</small></div><div class="qa">${esc(it.answer)}</div>
+  <details class="full"><summary>뺀 규정의 답 줄 보기</summary><div class="line">${esc(it.tgt_line)}</div></details>
+  <div class="lab">③ 같은 기관에 남은 비슷한 문장 <small>이 조각만으로 ①에 ②를 답할 수 있나?</small></div>
+  ${it.cands.map((c,n)=>`<div class="cand"><div style="font-size:14px;color:var(--mute)">${n+1}. ${esc(c.title)} · 시스템이 읽는 조각</div><div class="doc" style="max-height:40vh">${(c.chunk||[c.i]).map(j=>`<div class="${j===c.i?'hit':''}"><span>${j}</span>${esc((D.docs[c.doc]||[])[j])}</div>`).join('')}</div>
+  <details class="full" data-doc="${esc(c.doc)}" data-i="${c.i}"><summary>규정 전체 원문 펼쳐 보기 (필요할 때만)</summary><div class="doc"></div></details></div>`).join('')}
+  <div class="opts">${['예','아니오','애매함'].map(v=>`<button data-v="${v}" class="${cur.verdict===v?'on':''}">${v}</button>`).join('')}</div>
+  <div style="font-size:14px;color:var(--mute);margin-top:6px">예 = 조각만으로 답할 수 있음(문항 뺌) · 아니오 = 답할 수 없음(문항 씀) · 애매함 = 값이 다르거나 확신 못 함</div>
+  <div class="lab">메모 <small>(선택)</small></div><textarea id="memo">${esc(a.memo||'')}</textarea>`;
+  $('card').querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{cur.verdict=b.dataset.v;$('card').querySelectorAll('.opts button').forEach(x=>x.classList.toggle('on',x===b));nav('')});
+  $('card').querySelectorAll('details.full[data-doc]').forEach(dt=>dt.addEventListener('toggle',()=>{if(!dt.open)return;const box=dt.querySelector('.doc');
+    if(!box.childElementCount){const L=D.docs[dt.dataset.doc]||[],h=+dt.dataset.i;box.innerHTML=L.map((t,j)=>`<div class="${j===h?'hit':''}"><span>${j}</span>${esc(t)}</div>`).join('')}
+    const hit=box.querySelector('.hit');if(hit)box.scrollTop=Math.max(0,hit.offsetTop-box.clientHeight/3)}));
+  const n=items.filter(done).length;$('count').textContent=`문항 ${i+1} / ${items.length} · 끝낸 문항 ${n}`;$('prog').style.width=(n/items.length*100)+'%';
+  $('grid').innerHTML=items.map((x,j)=>`<button data-j="${j}" class="${done(x)?'done':''} ${j===i?'cur':''}">${esc(x.key)}</button>`).join('');
+  $('grid').querySelectorAll('button').forEach(b=>b.onclick=()=>{i=+b.dataset.j;nav('');render();scrollTo(0,0)});
+}
+async function put(k,v){try{await db.collection('withhold').doc(k).set(v)}catch(e1){db=await claude.use('db');await db.collection('withhold').doc(k).set(v)}}
+async function saveNext(){
+  const it=items[i];
+  if(!cur.verdict){nav('예 / 아니오 / 애매함 중 하나를 눌러 주세요');return}
+  if(!db){nav('저장소에 연결되지 않았습니다. claude.ai 로그인 상태에서 새로고침해 주세요.');return}
+  const v={verdict:cur.verdict,memo:$('memo').value.trim(),at:new Date().toISOString(),cands:it.cands.map(c=>[c.doc,c.i])};
+  nav('저장 중…');
+  try{await put(it.key,v);ans[it.key]=v;$('saved').textContent=it.key+' 저장됨';nav('');
+    const nx=items.findIndex((x,j)=>j>i&&!done(x)),f=items.findIndex(x=>!done(x));i=nx>=0?nx:(f>=0?f:i);
+    if(items.every(done))nav('10문항 모두 끝났습니다. 채팅에 "확인 완료"라고 알려 주세요.');render();scrollTo(0,0)}
+  catch(e){nav('저장 실패('+String(e&&e.message||e).slice(0,60)+'). 새로고침 후 다시 눌러 주세요.')}}
+$('savenext').onclick=saveNext;$('prev').onclick=()=>{i=(i-1+items.length)%items.length;nav('');render();scrollTo(0,0)};
+render();
+const timer=setTimeout(()=>{$('status').textContent='저장소에 연결하지 못했습니다. 새로고침해 주세요.'},10000);
+(async()=>{try{db=await claude.use('db');clearTimeout(timer);if(!db){$('status').textContent='로그인해야 답이 저장됩니다.';return}
+ const snap=await db.collection('withhold').get();(snap.docs||[]).forEach(d=>{if(d.exists)ans[d.id]={...d.data()}});
+ const f=items.findIndex(x=>!done(x));if(f>=0)i=f;render();$('saved').textContent='저장소 연결됨'}
+ catch(e){clearTimeout(timer);$('status').textContent='저장소 오류: '+String(e.message||e).slice(0,80)}})();
+}
+</script></body></html>

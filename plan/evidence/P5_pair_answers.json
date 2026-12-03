@@ -1,0 +1,281 @@
+{
+ "source": "artifact 3a72c23a pairs, read 2026-11-29 after human said done",
+ "answers": {
+  "W001": {
+   "deleg": "yes",
+   "target": "계약사무처리규정"
+  },
+  "W002": {
+   "deleg": "yes",
+   "target": "여비규정"
+  },
+  "W003": {
+   "deleg": "yes",
+   "target": "건축시설물 유지보수규정"
+  },
+  "W004": {
+   "deleg": "yes",
+   "target": "보수규정"
+  },
+  "W005": {
+   "deleg": "yes",
+   "target": "인사규정"
+  },
+  "W006": {
+   "deleg": "yes",
+   "target": "인사규정"
+  },
+  "W007": {
+   "deleg": "yes",
+   "target": "인사규정"
+  },
+  "W008": {
+   "deleg": "yes",
+   "target": "여비규칙"
+  },
+  "W009": {
+   "deleg": "yes",
+   "target": "보수규정"
+  },
+  "W010": {
+   "deleg": "yes",
+   "target": "기부물품 관리 및 회계처리 시행규칙"
+  },
+  "W011": {
+   "deleg": "yes",
+   "target": "여비 운영규정"
+  },
+  "W012": {
+   "deleg": "yes",
+   "target": "사업기관 등 설치 운영규정"
+  },
+  "W013": {
+   "deleg": "yes",
+   "target": "민원사무 처리 시행규칙"
+  },
+  "W014": {
+   "deleg": "yes",
+   "target": "무기계약직원 운영규정"
+  },
+  "W015": {
+   "deleg": "yes",
+   "target": "고용원 운영규정"
+  },
+  "W016": {
+   "deleg": "yes",
+   "target": "인사관리 시행규칙"
+  },
+  "W017": {
+   "deleg": "yes",
+   "target": "취업규칙"
+  },
+  "W018": {
+   "deleg": "yes",
+   "target": "후생복지 규정"
+  },
+  "W019": {
+   "deleg": "yes",
+   "target": "보수 규정"
+  },
+  "W020": {
+   "deleg": "yes",
+   "target": "급여규정"
+  },
+  "W021": {
+   "deleg": "yes",
+   "target": "급여규정"
+  },
+  "W022": {
+   "deleg": "yes",
+   "target": "노사협의회 규정"
+  },
+  "W023": {
+   "deleg": "yes",
+   "target": "인사규정 시행규칙"
+  },
+  "W024": {
+   "deleg": "yes",
+   "target": "복무규정"
+  },
+  "W025": {
+   "deleg": "yes",
+   "target": "보수규정"
+  },
+  "W026": {
+   "deleg": "yes",
+   "target": "보수규정"
+  },
+  "W027": {
+   "deleg": "yes",
+   "target": "직원평정규칙"
+  },
+  "W028": {
+   "deleg": "yes",
+   "target": "퇴직급여규정"
+  },
+  "W029": {
+   "deleg": "yes",
+   "target": "인사규정"
+  },
+  "W030": {
+   "deleg": "yes",
+   "target": "인사규정"
+  },
+  "W031": {
+   "deleg": "yes",
+   "target": "공무직 관리규칙"
+  },
+  "W032": {
+   "deleg": "yes",
+   "target": "채용관리세칙"
+  },
+  "W033": {
+   "deleg": "yes",
+   "target": "공무직연봉관리세칙"
+  },
+  "W034": {
+   "deleg": "yes",
+   "target": "취업규칙"
+  },
+  "W035": {
+   "deleg": "yes",
+   "target": "보수규정시행규칙"
+  },
+  "W036": {
+   "deleg": "yes",
+   "target": "여비규정"
+  },
+  "W037": {
+   "deleg": "yes",
+   "target": "여비규정"
+  },
+  "W038": {
+   "deleg": "yes",
+   "target": "인사관리규정"
+  },
+  "W039": {
+   "deleg": "yes",
+   "target": "보수규정"
+  },
+  "W040": {
+   "deleg": "yes",
+   "target": "보수규정 시행세칙"
+  },
+  "W041": {
+   "deleg": "yes",
+   "target": "실무직 근로자 등 운영규칙"
+  },
+  "W042": {
+   "deleg": "yes",
+   "target": "교육훈련규칙"
+  },
+  "W043": {
+   "deleg": "yes",
+   "target": "인사규정"
+  },
+  "W044": {
+   "deleg": "yes",
+   "target": "취업규칙"
+  },
+  "W045": {
+   "deleg": "yes",
+   "target": "__none__"
+  },
+  "W046": {
+   "deleg": "yes",
+   "target": "인사규정"
+  },
+  "W047": {
+   "deleg": "yes",
+   "target": "자산관리규정"
+  },
+  "W048": {
+   "deleg": "yes",
+   "target": "계약사무규정"
+  },
+  "W049": {
+   "deleg": "yes",
+   "target": "자산관리규정"
+  },
+  "W050": {
+   "deleg": "yes",
+   "target": "인사 규정"
+  },
+  "W051": {
+   "deleg": "yes",
+   "target": "여비지급규칙"
+  },
+  "W052": {
+   "deleg": "yes",
+   "target": "급여 규정"
+  },
+  "W053": {
+   "deleg": "yes",
+   "target": "회계 규정"
+  },
+  "W054": {
+   "deleg": "yes",
+   "target": "자산관리규칙"
+  },
+  "W055": {
+   "deleg": "yes",
+   "target": "__none__"
+  },
+  "W056": {
+   "deleg": "yes",
+   "target": "구매계약업무규칙"
+  },
+  "W057": {
+   "deleg": "no",
+   "target": ""
+  },
+  "W058": {
+   "deleg": "yes",
+   "target": "감사위원회 운영 규정"
+  },
+  "W059": {
+   "deleg": "yes",
+   "target": "기록물 관리 규정"
+  },
+  "W060": {
+   "deleg": "yes",
+   "target": "지속가능경영규정"
+  },
+  "W061": {
+   "deleg": "yes",
+   "target": "인사규정"
+  },
+  "W062": {
+   "deleg": "yes",
+   "target": "복지후생규정"
+  },
+  "W063": {
+   "deleg": "yes",
+   "target": "문서사무규정"
+  },
+  "W064": {
+   "deleg": "yes",
+   "target": "인사규정"
+  },
+  "W065": {
+   "deleg": "yes",
+   "target": "보수규정"
+  },
+  "W066": {
+   "deleg": "yes",
+   "target": "계약규정"
+  },
+  "W067": {
+   "deleg": "yes",
+   "target": "보수규정"
+  },
+  "W068": {
+   "deleg": "yes",
+   "target": "인사규정"
+  },
+  "W069": {
+   "deleg": "yes",
+   "target": "보수규정"
+  }
+ }
+}

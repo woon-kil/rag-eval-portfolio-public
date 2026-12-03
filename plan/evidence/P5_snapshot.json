@@ -1,0 +1,1521 @@
+{
+ "snapshot_hash": "ffba96f97a29",
+ "config": "configs/exp_v2e_e4.yaml",
+ "index_hash": "d70c958fb8da",
+ "docs": 252,
+ "latest_effective_from": "2026-11-22",
+ "items": [
+  {
+   "doc_id": "lawgo-2200000061032-138472031",
+   "version_seq": "2200000061032",
+   "effective_from": "2010-04-20",
+   "sha256": "b602f640770429f20fa70a0f6c5b7fcd96875477ef0a00f59ea9e22ae7109243"
+  },
+  {
+   "doc_id": "lawgo-2200000087581-139409081",
+   "version_seq": "2200000087581",
+   "effective_from": "2018-07-09",
+   "sha256": "6b0a96c4331487001c34b5a638b20ed89635ce86abd4d662a92e5f86a4eaab32"
+  },
+  {
+   "doc_id": "lawgo-2200000088813-102817227",
+   "version_seq": "2200000088813",
+   "effective_from": "2020-03-05",
+   "sha256": "e1393fad91f576608afc791c235a1ba1dff29e302da7eb27ecf13983df18fb24"
+  },
+  {
+   "doc_id": "lawgo-2200000089193-139363371",
+   "version_seq": "2200000089193",
+   "effective_from": "2021-08-13",
+   "sha256": "0b8fbc00b131315b6fbfea2b79c6cbad5094d62f996615c87b45ef2aecd5a333"
+  },
+  {
+   "doc_id": "lawgo-2200000089207-139355789",
+   "version_seq": "2200000089207",
+   "effective_from": "2019-07-23",
+   "sha256": "5c2bd0c83ec7d3b9a9b5c9ca25224390224080e9c5327046956bb3decd3d09e4"
+  },
+  {
+   "doc_id": "lawgo-2200000089241-135422257",
+   "version_seq": "2200000089241",
+   "effective_from": "2018-12-20",
+   "sha256": "41530ae8630cfd57c6ecb060b363c4971ca95cf84ca9d36c8e96d6e4c74bdb6d"
+  },
+  {
+   "doc_id": "lawgo-2200000089987-143601899",
+   "version_seq": "2200000089987",
+   "effective_from": "2021-05-20",
+   "sha256": "1bda8eb7c76734a81c1be28413d58208132434229fc4cc1008792fd868eb29f1"
+  },
+  {
+   "doc_id": "lawgo-2200000090343-130696147",
+   "version_seq": "2200000090343",
+   "effective_from": "2020-09-10",
+   "sha256": "aa4176063d3f5c9e9b29ed375f1eae2ed9c9dbe9d75033b0ea685a2d5c8b7e2e"
+  },
+  {
+   "doc_id": "lawgo-2200000090347-130696145",
+   "version_seq": "2200000090347",
+   "effective_from": "2020-09-10",
+   "sha256": "3264c62b575984ba1fa8f4681eb1b534820f3fa0f3add8dadb04a8c75a65a7c2"
+  },
+  {
+   "doc_id": "lawgo-2200000090453-103987367",
+   "version_seq": "2200000090453",
+   "effective_from": "2021-01-01",
+   "sha256": "be19f03b1864b3b609a4a8d17a15c28d3180a9f9cbd6a9f71ce8fc8975dc68f6"
+  },
+  {
+   "doc_id": "lawgo-2200000090467-103987491",
+   "version_seq": "2200000090467",
+   "effective_from": "2020-12-04",
+   "sha256": "c1cc724a658f2d5876dafa736efbe703697d5938e7c04a824f76239510ae8b5c"
+  },
+  {
+   "doc_id": "lawgo-2200000090475-103987879",
+   "version_seq": "2200000090475",
+   "effective_from": "2020-12-04",
+   "sha256": "49f24207125b6d003d1edb035ac7c3bf545a3b5677883628e5d02661095d49b4"
+  },
+  {
+   "doc_id": "lawgo-2200000090519-103988905",
+   "version_seq": "2200000090519",
+   "effective_from": "2020-12-04",
+   "sha256": "f0d05c8b84796d8ac5eb9cf72af19a34effda5fca10ada8c164ec3d5090c1d0f"
+  },
+  {
+   "doc_id": "lawgo-2200000092653-138684179",
+   "version_seq": "2200000092653",
+   "effective_from": "2019-10-28",
+   "sha256": "eb38f3c5cf3a41a707e0f2c00de6a44efc559330598dbd0a8dd2338a56355f18"
+  },
+  {
+   "doc_id": "lawgo-2200000092705-138801545",
+   "version_seq": "2200000092705",
+   "effective_from": "2018-11-09",
+   "sha256": "7bdb6a9507a87e333bc81f3f46d636e6492ea2b764a9cb07ca78ab73739eda88"
+  },
+  {
+   "doc_id": "lawgo-2200000092737-138739245",
+   "version_seq": "2200000092737",
+   "effective_from": "2020-04-21",
+   "sha256": "5546d9bfe3d1370fca1fdb9c3e20041861b87677968dfbbefd4ba9d6bf1be65f"
+  },
+  {
+   "doc_id": "lawgo-2200000103767-115778059",
+   "version_seq": "2200000103767",
+   "effective_from": "2022-04-27",
+   "sha256": "7fb9d5049f8e050a29f024f9942308637a9d0b69dc2a0361a4606d0811700db4"
+  },
+  {
+   "doc_id": "lawgo-2200000103769-115778061",
+   "version_seq": "2200000103769",
+   "effective_from": "2022-04-27",
+   "sha256": "b4aafcf78390b86dc05bff5922f5fcffb9f91f572f0fb5e7f0e891de5b49ad1d"
+  },
+  {
+   "doc_id": "lawgo-2200000107313-119378771",
+   "version_seq": "2200000107313",
+   "effective_from": "2022-09-06",
+   "sha256": "3aa296c5c9d02c0303f03d364a0ea2df093a0901c78a63688226525291fc6abf"
+  },
+  {
+   "doc_id": "lawgo-2200000111637-162036355",
+   "version_seq": "2200000111637",
+   "effective_from": "2026-02-26",
+   "sha256": "0844e9e10656bb62026a0c087a3ce78db941936b363029b99f628d8b72faedff"
+  },
+  {
+   "doc_id": "lawgo-2200000112833-126740181",
+   "version_seq": "2200000112833",
+   "effective_from": "2020-09-23",
+   "sha256": "8b974d4aea9c47e003d1a8cb809a2bd9467e76e093f0696e71008561605560f8"
+  },
+  {
+   "doc_id": "lawgo-2200000117431-129142947",
+   "version_seq": "2200000117431",
+   "effective_from": "2023-06-12",
+   "sha256": "c496bf2e900fd3c43b881eece6a19154a61ed9becb4b179098e1bcc65c2a3488"
+  },
+  {
+   "doc_id": "lawgo-2200000118161-156432067",
+   "version_seq": "2200000118161",
+   "effective_from": "2023-07-04",
+   "sha256": "0b2c3e812fc3d57e4c7818183611db9f51d8754324a35b883a45eb0f6bb69d1b"
+  },
+  {
+   "doc_id": "lawgo-2200000118741-131697919",
+   "version_seq": "2200000118741",
+   "effective_from": "2023-08-01",
+   "sha256": "37ac0dcb365ecfc787d8a56e588c487eb0d3e2c62f669d17f965740797af6e3f"
+  },
+  {
+   "doc_id": "lawgo-2200000118809-131798299",
+   "version_seq": "2200000118809",
+   "effective_from": "2022-12-22",
+   "sha256": "028a23e521d88794cee71bd48f21c3f905c9e9226350ab746e41aae093493c21"
+  },
+  {
+   "doc_id": "lawgo-2200000118923-131866955",
+   "version_seq": "2200000118923",
+   "effective_from": "2014-01-01",
+   "sha256": "2d89f7d20513847fc9576b004d5599a8d6bec27b44b6ddf5407b7071673fa085"
+  },
+  {
+   "doc_id": "lawgo-2200000119477-132916209",
+   "version_seq": "2200000119477",
+   "effective_from": "2022-05-12",
+   "sha256": "a7d69cde541e0ea671295a73cb6341016be23a09bd2d3e39f023d9e1e2741c7c"
+  },
+  {
+   "doc_id": "lawgo-2200000120195-132919241",
+   "version_seq": "2200000120195",
+   "effective_from": "2020-05-13",
+   "sha256": "0581b49db9d6bb21567e28f488776a2551ffc99c934727d030b6a7fa88b13434"
+  },
+  {
+   "doc_id": "lawgo-2200000120195-132919243",
+   "version_seq": "2200000120195",
+   "effective_from": "2020-05-13",
+   "sha256": "2d081c7b4f25c7386d40577803caf93328dbfbb4bfdfab2aff2c3edc7e068bf9"
+  },
+  {
+   "doc_id": "lawgo-2200000120195-132919245",
+   "version_seq": "2200000120195",
+   "effective_from": "2020-05-13",
+   "sha256": "1badc25a488fee6240ca505e4fc2733bbf6bcb476a921a1149a7dd58d34066f1"
+  },
+  {
+   "doc_id": "lawgo-2200000120197-132925795",
+   "version_seq": "2200000120197",
+   "effective_from": "2022-10-20",
+   "sha256": "bedc5751a085e79ea4dd7037d97e50979a5b42284a0a75c2596e6aab12630b05"
+  },
+  {
+   "doc_id": "lawgo-2200000120225-132942947",
+   "version_seq": "2200000120225",
+   "effective_from": "2023-03-30",
+   "sha256": "39e0777203d6e0956e8b3dfbfde24e3435576e0c082fd2bd76d9114730f27534"
+  },
+  {
+   "doc_id": "lawgo-2200000120231-132943265",
+   "version_seq": "2200000120231",
+   "effective_from": "2023-05-22",
+   "sha256": "24f93fc6988995c4bad029dbfb275247dcb5a9adff4c7b3572ba21684a4e3b82"
+  },
+  {
+   "doc_id": "lawgo-2200000120311-132985287",
+   "version_seq": "2200000120311",
+   "effective_from": "2022-05-24",
+   "sha256": "9250a55af8a40081abd11d23ebb7ad314b97698324e3f82ab3d018b24c5a3838"
+  },
+  {
+   "doc_id": "lawgo-2200000120321-132985299",
+   "version_seq": "2200000120321",
+   "effective_from": "2021-09-30",
+   "sha256": "7505f3c4501be7a7297d5d9a9f95d35d5010a093849858fc61f0687ba30567df"
+  },
+  {
+   "doc_id": "lawgo-2200000120547-133173575",
+   "version_seq": "2200000120547",
+   "effective_from": "2022-09-07",
+   "sha256": "474c209815d5fcdf9ae623f34a29f0676dcb504570ddca2bcde3aa69d4b1d41f"
+  },
+  {
+   "doc_id": "lawgo-2200000122725-135109227",
+   "version_seq": "2200000122725",
+   "effective_from": "2023-11-30",
+   "sha256": "9ef91cbbff1fc05cf55087b209fb3ecc8ed8f913f4cd96a5cf7b41e7de198f5e"
+  },
+  {
+   "doc_id": "lawgo-2200000122967-135398143",
+   "version_seq": "2200000122967",
+   "effective_from": "2021-05-31",
+   "sha256": "18d2070b52159db957de41cc2ee67d8c42870f92e7626b0ab02e2b418d74ede5"
+  },
+  {
+   "doc_id": "lawgo-2200000122975-135400611",
+   "version_seq": "2200000122975",
+   "effective_from": "2023-03-27",
+   "sha256": "fa50c43db76320c5d8ad84322f520da555ca01fcda4a91c58f060086c3c2dc30"
+  },
+  {
+   "doc_id": "lawgo-2200000123137-135409993",
+   "version_seq": "2200000123137",
+   "effective_from": "2019-12-20",
+   "sha256": "f430bd20ced715614784dca46b7032c76a74dd536aded7881dfaf04424ae66c5"
+  },
+  {
+   "doc_id": "lawgo-2200000123145-135419209",
+   "version_seq": "2200000123145",
+   "effective_from": "2020-12-01",
+   "sha256": "b7b00ab11c3b265f629e9fc94d993d5d6c1bc03f9bad18350029ddfc5cca6926"
+  },
+  {
+   "doc_id": "lawgo-2200000123157-135422249",
+   "version_seq": "2200000123157",
+   "effective_from": "2020-12-14",
+   "sha256": "98f9167f3b8ffcec40010778a999f9125603c78e09fd8860b9eee3faa307ffe3"
+  },
+  {
+   "doc_id": "lawgo-2200000123159-135422251",
+   "version_seq": "2200000123159",
+   "effective_from": "2023-04-01",
+   "sha256": "d0fb5ed7a60f89a275b2989fa461d63cd708b2d3af1643f9065af0e2dcbecabc"
+  },
+  {
+   "doc_id": "lawgo-2200000123161-135423143",
+   "version_seq": "2200000123161",
+   "effective_from": "2014-09-30",
+   "sha256": "d4d80f30fef5c1828e7cffbc6e97376ca8fc6ce01a1a089b423474775c68997f"
+  },
+  {
+   "doc_id": "lawgo-2200000123165-135423147",
+   "version_seq": "2200000123165",
+   "effective_from": "2019-07-01",
+   "sha256": "1fe0e03f4423c5320f1d9479a50a268a134a4ead51297b225ce3d90426a8eea6"
+  },
+  {
+   "doc_id": "lawgo-2200000124013-136267479",
+   "version_seq": "2200000124013",
+   "effective_from": "2024-01-01",
+   "sha256": "72ee7f176de2d4b6914159bb8ce9cf7826b78381a442f01fc141139217d3a1ac"
+  },
+  {
+   "doc_id": "lawgo-2200000124633-136775615",
+   "version_seq": "2200000124633",
+   "effective_from": "2022-12-01",
+   "sha256": "686bc9c8f06c27dc658ac8b04a48d66b53ce5deff063a4c121b2966628143b65"
+  },
+  {
+   "doc_id": "lawgo-2200000124647-169906319",
+   "version_seq": "2200000124647",
+   "effective_from": "2026-08-20",
+   "sha256": "c82ec0f97c5f0cb362d7d44920574abd0df85d02116c33b4eb9d13899de3e248"
+  },
+  {
+   "doc_id": "lawgo-2200000124655-169906321",
+   "version_seq": "2200000124655",
+   "effective_from": "2026-09-30",
+   "sha256": "2943456a021af19ce07633594af9917fa0dfbefc47bb7db1551c3e43bcdc494d"
+  },
+  {
+   "doc_id": "lawgo-2200000124783-136868607",
+   "version_seq": "2200000124783",
+   "effective_from": "2020-09-10",
+   "sha256": "c4e4a2b088c08b3566b11e539b7134ab9892e84267d2e359068c1600dc73fae1"
+  },
+  {
+   "doc_id": "lawgo-2200000124861-136883719",
+   "version_seq": "2200000124861",
+   "effective_from": "2020-09-10",
+   "sha256": "e850dd49297581258b0965cb45ca00778b79b8bb31beeb661ec01c98db76c615"
+  },
+  {
+   "doc_id": "lawgo-2200000124863-136883861",
+   "version_seq": "2200000124863",
+   "effective_from": "2020-09-10",
+   "sha256": "ce1491bc3dda44ba5844d545e434786b530c0c689f3ebe0ae67631a89ff610be"
+  },
+  {
+   "doc_id": "lawgo-2200000125531-138019469",
+   "version_seq": "2200000125531",
+   "effective_from": "2024-02-02",
+   "sha256": "8408f0c1344daf8f952f7ad8573d9f0fc070f71a0c139f254d9b0d62ddaabcfc"
+  },
+  {
+   "doc_id": "lawgo-2200000125535-138020137",
+   "version_seq": "2200000125535",
+   "effective_from": "2024-02-02",
+   "sha256": "2d1b6c1b6813ce00175779b03456c658d6cb8856a12580e68695deb9c050de36"
+  },
+  {
+   "doc_id": "lawgo-2200000125557-138022155",
+   "version_seq": "2200000125557",
+   "effective_from": "2023-12-06",
+   "sha256": "a5150cbc2828cff30f59618584755f84258f71f1c0545d28f00cad538269c4a1"
+  },
+  {
+   "doc_id": "lawgo-2200000125557-138022157",
+   "version_seq": "2200000125557",
+   "effective_from": "2023-12-06",
+   "sha256": "8aaaa5630874819cc0e2e64b0927d6e251832ceb08c4f2c6de26b04676352b61"
+  },
+  {
+   "doc_id": "lawgo-2200000126559-138772755",
+   "version_seq": "2200000126559",
+   "effective_from": "2022-12-29",
+   "sha256": "b81601bb56d45be0098708698b3ac8cc5907158eeb79c07f024319e369492695"
+  },
+  {
+   "doc_id": "lawgo-2200000126693-138824059",
+   "version_seq": "2200000126693",
+   "effective_from": "2023-05-03",
+   "sha256": "f76e97677c02eec7f68f8ee19ba7434cd94d642b1df7133c2acec0e57819a24d"
+  },
+  {
+   "doc_id": "lawgo-2200000126715-138837941",
+   "version_seq": "2200000126715",
+   "effective_from": "2023-06-30",
+   "sha256": "082e26058fa19c527f02ba3653a811129bc27228ce593620df98db57107502b5"
+  },
+  {
+   "doc_id": "lawgo-2200000126735-138986153",
+   "version_seq": "2200000126735",
+   "effective_from": "2024-03-21",
+   "sha256": "9f427d0d7b9ccdf5dccd5d40dc35d53e06f58b644c0ace85fd5f11d391ec11dd"
+  },
+  {
+   "doc_id": "lawgo-2200000126903-139228345",
+   "version_seq": "2200000126903",
+   "effective_from": "2024-03-08",
+   "sha256": "005c76b93e85ec3f18f85ffefc1e342bc1aeae490cd414497c6d0fd80856b94d"
+  },
+  {
+   "doc_id": "lawgo-2200000127355-139637631",
+   "version_seq": "2200000127355",
+   "effective_from": "2024-04-04",
+   "sha256": "0170681b8a527f95d00c8300e8884d926fd83d8a79007993410149610927207c"
+  },
+  {
+   "doc_id": "lawgo-2200000127635-139764593",
+   "version_seq": "2200000127635",
+   "effective_from": "2023-07-10",
+   "sha256": "18ca66f67c4ca45eb623277fbb9db479f9c9a2389a189d9bfd233b429d7521e5"
+  },
+  {
+   "doc_id": "lawgo-2200000127639-139764745",
+   "version_seq": "2200000127639",
+   "effective_from": "2024-02-19",
+   "sha256": "1b65714e9e74ff34ec29743416f4e18ddc10b53e1fc3a572bcfa2930ecb345da"
+  },
+  {
+   "doc_id": "lawgo-2200000132455-142977913",
+   "version_seq": "2200000132455",
+   "effective_from": "2022-11-07",
+   "sha256": "09d845fc5625adfa3a5161f9b0097772f6340174f60d56c280cb66dd5566c07c"
+  },
+  {
+   "doc_id": "lawgo-2200000134551-143956271",
+   "version_seq": "2200000134551",
+   "effective_from": "2021-02-08",
+   "sha256": "75b2c3e543d37b6f1ef19fe257de6d7f4fb0252dceb20c6ec2d2977f25fe5c18"
+  },
+  {
+   "doc_id": "lawgo-2200000136871-145803365",
+   "version_seq": "2200000136871",
+   "effective_from": "2023-08-23",
+   "sha256": "d14f1318ca8c8858252a351ced683b71c7df6332ce2c027840176755e277daa8"
+  },
+  {
+   "doc_id": "lawgo-2200000136931-145804077",
+   "version_seq": "2200000136931",
+   "effective_from": "2016-12-01",
+   "sha256": "33dd237e9573b273b1088a7ee0e123d0e35af95135e019b0fb2e74cc3974cb13"
+  },
+  {
+   "doc_id": "lawgo-2200000136941-145804129",
+   "version_seq": "2200000136941",
+   "effective_from": "2021-03-12",
+   "sha256": "564d5d8f8c710ced35fac7e68553ae978e0397f056dc862a5795b90ce7a9de10"
+  },
+  {
+   "doc_id": "lawgo-2200000137491-146348027",
+   "version_seq": "2200000137491",
+   "effective_from": "2024-02-01",
+   "sha256": "e9526a2470b422d35056d6d885a054ad5108ae942cc4a18e1246e1dde752c30b"
+  },
+  {
+   "doc_id": "lawgo-2200000137553-146350807",
+   "version_seq": "2200000137553",
+   "effective_from": "2024-01-18",
+   "sha256": "4fa7427396a696ca8c5bf1e0139f89b494bfe8e7b8209a06ee114e1f66d061cd"
+  },
+  {
+   "doc_id": "lawgo-2200000137691-146529185",
+   "version_seq": "2200000137691",
+   "effective_from": "2024-09-10",
+   "sha256": "2a2768937bb65ab2d3e287c2a062b834ef94f1c75d42fca54cf414968a07ee0c"
+  },
+  {
+   "doc_id": "lawgo-2200000137831-147251755",
+   "version_seq": "2200000137831",
+   "effective_from": "2024-07-12",
+   "sha256": "8488038fefd0abb4ca255f07764c42c2d99003b4aaa73bebda113b8e8cac26bf"
+  },
+  {
+   "doc_id": "lawgo-2200000138555-148127831",
+   "version_seq": "2200000138555",
+   "effective_from": "2024-08-27",
+   "sha256": "e3764af9e12b9483a4c80c7fb3009869665fcf2fe9d15b55850e79503a35a974"
+  },
+  {
+   "doc_id": "lawgo-2200000138571-148159667",
+   "version_seq": "2200000138571",
+   "effective_from": "2024-01-19",
+   "sha256": "ffbdc6ae00751fedc32c19662b4c7f3ea2faa29db71458c38967a7e85723ec0d"
+  },
+  {
+   "doc_id": "lawgo-2200000138623-148121671",
+   "version_seq": "2200000138623",
+   "effective_from": "2024-12-04",
+   "sha256": "6bb8ae2d2b5abdd77a283e1209e7d2b4faf867cf3503451a1ca419448c759515"
+  },
+  {
+   "doc_id": "lawgo-2200000138707-148163725",
+   "version_seq": "2200000138707",
+   "effective_from": "2022-12-30",
+   "sha256": "a270ecbd0ca15619bfc6c477f173419278cd5ce468b4da6190586f68aee8ba20"
+  },
+  {
+   "doc_id": "lawgo-2200000138789-148234387",
+   "version_seq": "2200000138789",
+   "effective_from": "2025-01-01",
+   "sha256": "9f20c93fe953d75b624e04ed1bde9e90e5447d2dfe02056b616920ec62f73ca8"
+  },
+  {
+   "doc_id": "lawgo-2200000138799-148234401",
+   "version_seq": "2200000138799",
+   "effective_from": "2025-01-01",
+   "sha256": "56e720fb89a04348fd0e365df4448869b4589120d1ae16777afbe1a802ffd20b"
+  },
+  {
+   "doc_id": "lawgo-2200000138969-148384617",
+   "version_seq": "2200000138969",
+   "effective_from": "2025-01-10",
+   "sha256": "795c4cb7c95e41462c3c75fdf724696ec1e7c2add4c3157cc310dcee8fab61dd"
+  },
+  {
+   "doc_id": "lawgo-2200000139199-148775367",
+   "version_seq": "2200000139199",
+   "effective_from": "2024-11-29",
+   "sha256": "b58ce9f6a5952da4c1a4ac6e7532ce45d7b3059887e4d77679434adeaf57e912"
+  },
+  {
+   "doc_id": "lawgo-2200000139267-148837797",
+   "version_seq": "2200000139267",
+   "effective_from": "2024-08-01",
+   "sha256": "0ba18938375be50e8fc56ddc02ff9b63529e1f1c75d59ff8a80dcff15037b245"
+  },
+  {
+   "doc_id": "lawgo-2200000139477-149010133",
+   "version_seq": "2200000139477",
+   "effective_from": "2023-03-31",
+   "sha256": "61a2d2edc872294f31b08c939ff451c17129e63a23b62d9ab48210034a14b95a"
+  },
+  {
+   "doc_id": "lawgo-2200000139479-149010157",
+   "version_seq": "2200000139479",
+   "effective_from": "2023-12-27",
+   "sha256": "09db4e174b53b6b0da2d5a04eeb6aa29fe679a64178d32bd5d88bd89f2a6f6cf"
+  },
+  {
+   "doc_id": "lawgo-2200000139545-149060979",
+   "version_seq": "2200000139545",
+   "effective_from": "2024-03-05",
+   "sha256": "ec37cb718cba60b0aba602eceac311c8da2b3b0a6c2b780149f45726d367a619"
+  },
+  {
+   "doc_id": "lawgo-2200000139549-149061019",
+   "version_seq": "2200000139549",
+   "effective_from": "2023-12-29",
+   "sha256": "61d008e0afa590cf21cdeef1d561583e3395735bff80f5725f36a3ea5f2d17d2"
+  },
+  {
+   "doc_id": "lawgo-2200000139595-149094511",
+   "version_seq": "2200000139595",
+   "effective_from": "2022-10-28",
+   "sha256": "374956ee2d358f6e1d6b77bceb84adc440cc3c8680019c48b84e0177fea8ab70"
+  },
+  {
+   "doc_id": "lawgo-2200000139601-149094517",
+   "version_seq": "2200000139601",
+   "effective_from": "2025-01-01",
+   "sha256": "94633c7c4a57f901a0371c8d23672d9504d2a10fe559b51be91f90840b360445"
+  },
+  {
+   "doc_id": "lawgo-2200000140015-160918485",
+   "version_seq": "2200000140015",
+   "effective_from": "2026-01-01",
+   "sha256": "1d78002aab3814716a2bb21ec54b6809d7d5a07d8723d30c9abd91110a0f6b65"
+  },
+  {
+   "doc_id": "lawgo-2200000140245-149601769",
+   "version_seq": "2200000140245",
+   "effective_from": "2025-03-01",
+   "sha256": "169861f09ddfc5b7c63dd280c60f9401e996372416a43c89fc230b8659602ed4"
+  },
+  {
+   "doc_id": "lawgo-2200000140411-169903721",
+   "version_seq": "2200000140411",
+   "effective_from": "2026-09-30",
+   "sha256": "ee1fa455117dcfa6a6eda7ecce6895998746306f68662248e01ea07a9264cd04"
+  },
+  {
+   "doc_id": "lawgo-2200000140413-169903343",
+   "version_seq": "2200000140413",
+   "effective_from": "2026-09-30",
+   "sha256": "78bb3e3f600932349e86671e73ef021b47b1611de6070593aa51d671535e39c7"
+  },
+  {
+   "doc_id": "lawgo-2200000140457-169903335",
+   "version_seq": "2200000140457",
+   "effective_from": "2026-08-01",
+   "sha256": "e43b56010dee166960c9189b53a8d19aa2d15cdbcc3b8f3d1adf50c33aa5eeb1"
+  },
+  {
+   "doc_id": "lawgo-2200000140463-169903385",
+   "version_seq": "2200000140463",
+   "effective_from": "2026-06-30",
+   "sha256": "4b87cd5bc4da87df0cf7304ce8aa1bccdc9c25e085393e718430306e352571f8"
+  },
+  {
+   "doc_id": "lawgo-2200000140475-164853707",
+   "version_seq": "2200000140475",
+   "effective_from": "2026-02-25",
+   "sha256": "cc3dfa09ccdf78a342946d4ebe8fa1980f415a561d84ab46093dfaac9cd38973"
+  },
+  {
+   "doc_id": "lawgo-2200000140559-149686421",
+   "version_seq": "2200000140559",
+   "effective_from": "2025-03-04",
+   "sha256": "a7030e2f3b3fc4172a48b3a8f528102de1f516d0a68fce2cc0c031172eb959b9"
+  },
+  {
+   "doc_id": "lawgo-2200000140715-149835045",
+   "version_seq": "2200000140715",
+   "effective_from": "2023-09-21",
+   "sha256": "b852ca96fe641bfe654f1312bcb9849d1db0f3353b4f2abd2396b31e600f5210"
+  },
+  {
+   "doc_id": "lawgo-2200000140797-149884465",
+   "version_seq": "2200000140797",
+   "effective_from": "2024-10-15",
+   "sha256": "e453ccb4b6b48ef407bf75f8659bb27ad299482dccacae9792a55b67d4a5cf61"
+  },
+  {
+   "doc_id": "lawgo-2200000140809-149884503",
+   "version_seq": "2200000140809",
+   "effective_from": "2023-09-21",
+   "sha256": "e1b6e377bc9983c6030f09cfc8326ef09a17fb491f5857fdb0549f666c13950e"
+  },
+  {
+   "doc_id": "lawgo-2200000140883-150006287",
+   "version_seq": "2200000140883",
+   "effective_from": "2024-10-15",
+   "sha256": "0256ab1f882442585ecd80639bc608d54da18efe0cfe7af37225efd94487a1fb"
+  },
+  {
+   "doc_id": "lawgo-2200000141587-150731249",
+   "version_seq": "2200000141587",
+   "effective_from": "2024-12-17",
+   "sha256": "1db28f6e090a41aca0ffd5a4691282251609642930070ce0b2652a9d746c7544"
+  },
+  {
+   "doc_id": "lawgo-2200000141589-150731257",
+   "version_seq": "2200000141589",
+   "effective_from": "2023-12-19",
+   "sha256": "e1edff5cb2359f779753c9b4a1ba96cc1ae836d69c78b17db4b124560e34e864"
+  },
+  {
+   "doc_id": "lawgo-2200000141593-150731527",
+   "version_seq": "2200000141593",
+   "effective_from": "2024-02-19",
+   "sha256": "f58c8cd8d7dfbcb59ead7c3b4778507192fbe64de55347c00c3307409e544d10"
+  },
+  {
+   "doc_id": "lawgo-2200000141623-150734523",
+   "version_seq": "2200000141623",
+   "effective_from": "2021-06-01",
+   "sha256": "eb3f7e9be0dfad8d94598a628af65282ea7c5af03e037e1d86cc7c613eacd688"
+  },
+  {
+   "doc_id": "lawgo-2200000141627-150734527",
+   "version_seq": "2200000141627",
+   "effective_from": "2021-06-01",
+   "sha256": "23245b2b6f09dac835bf2b9cfde3cff24ec641931f80a3f5036a0f75f5adfd55"
+  },
+  {
+   "doc_id": "lawgo-2200000141631-150734607",
+   "version_seq": "2200000141631",
+   "effective_from": "2022-12-14",
+   "sha256": "6b7f818b231ab96b6ff936c8d861b6c402a698e20f0dfa88690baffd5c7356af"
+  },
+  {
+   "doc_id": "lawgo-2200000141675-150734797",
+   "version_seq": "2200000141675",
+   "effective_from": "2024-03-26",
+   "sha256": "68814e2bea8794f2678c63709d6297ffe8f63ebf988ee16a649e035a6ac635fe"
+  },
+  {
+   "doc_id": "lawgo-2200000142627-151273705",
+   "version_seq": "2200000142627",
+   "effective_from": "2025-02-20",
+   "sha256": "6a3d157a8497daa17efc9a90855a8af9d5e5c47148cfde7970129f9eb412809c"
+  },
+  {
+   "doc_id": "lawgo-2200000142771-151295553",
+   "version_seq": "2200000142771",
+   "effective_from": "2025-02-20",
+   "sha256": "5ef02575beee3c30d39246d052aeb6127f2f4af82900d0cd4da2372e2244a76f"
+  },
+  {
+   "doc_id": "lawgo-2200000145585-153930431",
+   "version_seq": "2200000145585",
+   "effective_from": "2025-07-02",
+   "sha256": "e734d29ad94631767b81727b50e608abd16dc95c10438ce73d897c3dddb293c2"
+  },
+  {
+   "doc_id": "lawgo-2200000146277-154395323",
+   "version_seq": "2200000146277",
+   "effective_from": "2025-03-07",
+   "sha256": "d5a36abd23ce73079a1bbf0658fdd92039fb1442c6ee2001851ef01d2333b9e0"
+  },
+  {
+   "doc_id": "lawgo-2200000146279-154395385",
+   "version_seq": "2200000146279",
+   "effective_from": "2025-04-30",
+   "sha256": "ae8e3b04c4e387140927b77a09577ed2647a910b4db95fddc8558ad3ca91accf"
+  },
+  {
+   "doc_id": "lawgo-2200000146281-154395281",
+   "version_seq": "2200000146281",
+   "effective_from": "2025-03-21",
+   "sha256": "ecd2ac535c75c5873562b31db4d3837b094ea59f6e5d6d2065d919aad49e060e"
+  },
+  {
+   "doc_id": "lawgo-2200000146429-154512083",
+   "version_seq": "2200000146429",
+   "effective_from": "2025-02-28",
+   "sha256": "ad6f3ec8839bcc5bbdf6d8a4963228e9e8b9a509ccad5a757241ab44e1ff4426"
+  },
+  {
+   "doc_id": "lawgo-2200000146629-154681801",
+   "version_seq": "2200000146629",
+   "effective_from": "2026-08-27",
+   "sha256": "fb47727490a3f06ddf41048c8fae3f38dc274ada7d99bc8cefd4abaa86091b4c"
+  },
+  {
+   "doc_id": "lawgo-2200000146629-168865657",
+   "version_seq": "2200000146629",
+   "effective_from": "2026-08-27",
+   "sha256": "a601457017cdf7f06ec703eab598e358627662b87d4cf3bb666ce6c8b81c780b"
+  },
+  {
+   "doc_id": "lawgo-2200000146641-154685903",
+   "version_seq": "2200000146641",
+   "effective_from": "2025-04-01",
+   "sha256": "f5db0afde35be689b15cb85d8a77bf12d5444406a2e1142b628b5bf3523e9644"
+  },
+  {
+   "doc_id": "lawgo-2200000146653-154687033",
+   "version_seq": "2200000146653",
+   "effective_from": "2025-04-01",
+   "sha256": "d7c8adbff0ade811a10c9f6146cd88b1ecb801f74bc9aad24cbdeb73900b501d"
+  },
+  {
+   "doc_id": "lawgo-2200000146657-154687051",
+   "version_seq": "2200000146657",
+   "effective_from": "2025-04-01",
+   "sha256": "c2b9d42bd52b9efae7d7443293249decc880c5470e7bd41364a09986813a2bec"
+  },
+  {
+   "doc_id": "lawgo-2200000146661-154685573",
+   "version_seq": "2200000146661",
+   "effective_from": "2025-04-01",
+   "sha256": "75ab6777abf6e5de046b94c1fcd8db55050d501b1498f48b65c70eb49dc2b9be"
+  },
+  {
+   "doc_id": "lawgo-2200000146661-154685575",
+   "version_seq": "2200000146661",
+   "effective_from": "2025-04-01",
+   "sha256": "862d0434fb1dcd5bb9d61aa1bebe08258720746ce257ec57a3dd3a67ed7610fa"
+  },
+  {
+   "doc_id": "lawgo-2200000146661-154685577",
+   "version_seq": "2200000146661",
+   "effective_from": "2025-04-01",
+   "sha256": "93dea5d7a174cc636a9bc7e05f68e279bc17cda22f1d5218232037a9534db096"
+  },
+  {
+   "doc_id": "lawgo-2200000146665-154685785",
+   "version_seq": "2200000146665",
+   "effective_from": "2025-04-01",
+   "sha256": "e2d0ee48008897e4c48aa2f1ee298555ce6ed7cf0141b3258c87fe8b43752711"
+  },
+  {
+   "doc_id": "lawgo-2200000146671-154687127",
+   "version_seq": "2200000146671",
+   "effective_from": "2025-04-01",
+   "sha256": "bc49450d8ee0a722477b015244ba6e9cf462a8443c2dd7874881e5032429e2a1"
+  },
+  {
+   "doc_id": "lawgo-2200000146731-154704961",
+   "version_seq": "2200000146731",
+   "effective_from": "2025-04-01",
+   "sha256": "1a013d2e4dc0a79d3ffd389c99eee4d0c0670f67c2ff0b000b18582d68ae0aab"
+  },
+  {
+   "doc_id": "lawgo-2200000146781-154705231",
+   "version_seq": "2200000146781",
+   "effective_from": "2025-04-01",
+   "sha256": "12f968bdb29542a4a35e73780252d32a44f508cf3642e312fea8b4aaf4618095"
+  },
+  {
+   "doc_id": "lawgo-2200000146783-154705789",
+   "version_seq": "2200000146783",
+   "effective_from": "2025-04-01",
+   "sha256": "9ea36f3257caba4dd851f55129763e0a7d7688e1801ba526975cb4e094f8ee50"
+  },
+  {
+   "doc_id": "lawgo-2200000147069-154816705",
+   "version_seq": "2200000147069",
+   "effective_from": "2025-08-01",
+   "sha256": "758988fe8fc6ce6f335583f923fe89f517919d523d7d49152ce786f5c3232dc0"
+  },
+  {
+   "doc_id": "lawgo-2200000147229-155241139",
+   "version_seq": "2200000147229",
+   "effective_from": "2025-08-05",
+   "sha256": "5c8d68c2207b870cc47f765d04ddaace43d28159b07638b88ed60bfcb9b92210"
+  },
+  {
+   "doc_id": "lawgo-2200000147809-155838855",
+   "version_seq": "2200000147809",
+   "effective_from": "2025-04-02",
+   "sha256": "be5241e26189d690d09b63f596b11b88934ae72a0555e4aa174aa234a866c1b3"
+  },
+  {
+   "doc_id": "lawgo-2200000147845-155838415",
+   "version_seq": "2200000147845",
+   "effective_from": "2025-01-24",
+   "sha256": "67bcdf2a991a2cf36e3b7d6866ba77d445c6e29efdddde5f7eb6d32d1e2e8622"
+  },
+  {
+   "doc_id": "lawgo-2200000147997-160919149",
+   "version_seq": "2200000147997",
+   "effective_from": "2026-01-01",
+   "sha256": "15ba903a1a7eb3062b40c83cc0d05ba414dfe775ea51b3c23982525acbc9c207"
+  },
+  {
+   "doc_id": "lawgo-2200000148083-155988257",
+   "version_seq": "2200000148083",
+   "effective_from": "2025-03-26",
+   "sha256": "90095c360f92afaedfa5e776d2011a3657664dd432efbef32164b035cbb1a676"
+  },
+  {
+   "doc_id": "lawgo-2200000148345-166511003",
+   "version_seq": "2200000148345",
+   "effective_from": "2026-06-30",
+   "sha256": "2d47804461e95a62b40dbd88a676e9ec48f54f8235d81766966884d32ba748e2"
+  },
+  {
+   "doc_id": "lawgo-2200000148719-163955989",
+   "version_seq": "2200000148719",
+   "effective_from": "2026-04-30",
+   "sha256": "f25e25ad7c80cef4ca803c8bc73b6f96eda5f056b327fe2d5f6e54a2454544d8"
+  },
+  {
+   "doc_id": "lawgo-2200000148721-156431863",
+   "version_seq": "2200000148721",
+   "effective_from": "2025-09-04",
+   "sha256": "f9c8e2896811bb6013db8f19700184dcff0cd8418de4ba9c36e61ca6a18940a3"
+  },
+  {
+   "doc_id": "lawgo-2200000148723-156431831",
+   "version_seq": "2200000148723",
+   "effective_from": "2025-09-04",
+   "sha256": "fbc5a5d158dbcede6ebe0f3c09ef01af62644734f85bf8e179407fab5981de07"
+  },
+  {
+   "doc_id": "lawgo-2200000148727-156431875",
+   "version_seq": "2200000148727",
+   "effective_from": "2025-09-04",
+   "sha256": "26973be1a3b9854e8185fecbe44a5114891b5388607d605ac9221ef0d3395318"
+  },
+  {
+   "doc_id": "lawgo-2200000148731-166324133",
+   "version_seq": "2200000148731",
+   "effective_from": "2026-06-26",
+   "sha256": "e121cea834dc3c09731bb41a56bb51c03f821de88eb0b3646a2b5cbe47c9cee1"
+  },
+  {
+   "doc_id": "lawgo-2200000148757-162060067",
+   "version_seq": "2200000148757",
+   "effective_from": "2026-03-03",
+   "sha256": "225a83c79023e570cab7ac5db01a795a24a5cbb65c94e96fcfb8a5b32d2d8fcc"
+  },
+  {
+   "doc_id": "lawgo-2200000148765-156431889",
+   "version_seq": "2200000148765",
+   "effective_from": "2025-09-04",
+   "sha256": "cfbe89d22b853a3ed7031e81914383853aca20fd1903cd089b1de5caa3d48029"
+  },
+  {
+   "doc_id": "lawgo-2200000149169-157252867",
+   "version_seq": "2200000149169",
+   "effective_from": "2025-09-29",
+   "sha256": "4ec7d394ee858eef33a2481e13f611e9def5426d492e1b769c370dc717237cbc"
+  },
+  {
+   "doc_id": "lawgo-2200000149543-157672979",
+   "version_seq": "2200000149543",
+   "effective_from": "2025-10-30",
+   "sha256": "e1a5330bb963ab6cb1e12b283d53f430857ba336428c482a72dd68d03a5c10a0"
+  },
+  {
+   "doc_id": "lawgo-2200000150205-158493455",
+   "version_seq": "2200000150205",
+   "effective_from": "2025-06-30",
+   "sha256": "c94e6fa58fea7d0a1b2e6a9e2e462ffa62e725d633bbb21fb9cdcbd2e7bd72b7"
+  },
+  {
+   "doc_id": "lawgo-2200000150207-158493549",
+   "version_seq": "2200000150207",
+   "effective_from": "2025-06-30",
+   "sha256": "ad3a67e6e31926a6c0ec98aa7cfcccdf89e9a9b774cfdec39d90e1f30a74bd3d"
+  },
+  {
+   "doc_id": "lawgo-2200000150265-158542137",
+   "version_seq": "2200000150265",
+   "effective_from": "2025-06-30",
+   "sha256": "1be5d22b40057050ff8e6a0e73f7f0b07550aec778f592dc2420599abd66141b"
+  },
+  {
+   "doc_id": "lawgo-2200000150267-158542139",
+   "version_seq": "2200000150267",
+   "effective_from": "2025-08-27",
+   "sha256": "c8deb16133e391777426d809f50aa7e4be1e2b85f1d53292246b365e3238e621"
+  },
+  {
+   "doc_id": "lawgo-2200000150339-158735205",
+   "version_seq": "2200000150339",
+   "effective_from": "2026-01-01",
+   "sha256": "ae8a828c1c06ce0a540872adbed4705ceb42a84aff43a53754041ef0895b6fc6"
+  },
+  {
+   "doc_id": "lawgo-2200000150467-164036537",
+   "version_seq": "2200000150467",
+   "effective_from": "2026-05-06",
+   "sha256": "bf03ff10d7a4bfb35457d86a88561cde7bc256a645e470649b43a1b10a0f3ae3"
+  },
+  {
+   "doc_id": "lawgo-2200000150479-158872695",
+   "version_seq": "2200000150479",
+   "effective_from": "2025-11-21",
+   "sha256": "2b8c2e48a61b57eed991f0995429a54ada0cce6076a3c661eeedbd4714b38a07"
+  },
+  {
+   "doc_id": "lawgo-2200000150623-159228005",
+   "version_seq": "2200000150623",
+   "effective_from": "2025-12-04",
+   "sha256": "efe3ba82b125e9079b13acb467f11415bce8667945df1d6984b545e9383abd43"
+  },
+  {
+   "doc_id": "lawgo-2200000150859-159366641",
+   "version_seq": "2200000150859",
+   "effective_from": "2025-12-17",
+   "sha256": "8fbcb06dd5a8e22e4f1702cbb008e1d17d4f53dc0eb3ad6ad650827607b29dbe"
+  },
+  {
+   "doc_id": "lawgo-2200000151037-159496647",
+   "version_seq": "2200000151037",
+   "effective_from": "2025-12-22",
+   "sha256": "3e4699590b735e3c202f8fc931278a66083cdf6b91bee71c15d0faa3af02f55d"
+  },
+  {
+   "doc_id": "lawgo-2200000151343-160246603",
+   "version_seq": "2200000151343",
+   "effective_from": "2025-12-30",
+   "sha256": "45a62605887e21a8f1129c6923f27c9b9b1428841ff7212dfbbcae54d87879d3"
+  },
+  {
+   "doc_id": "lawgo-2200000151345-160246623",
+   "version_seq": "2200000151345",
+   "effective_from": "2025-12-30",
+   "sha256": "e965e8e5e402e8a3888a79774b878dbde7afdea59791da59db90efd1882ec5d1"
+  },
+  {
+   "doc_id": "lawgo-2200000151373-161692027",
+   "version_seq": "2200000151373",
+   "effective_from": "2026-01-01",
+   "sha256": "b55ad49c7146c57dc3e3006a2901cb491551b956524a8e127f3b6a5f7a0bee5b"
+  },
+  {
+   "doc_id": "lawgo-2200000151389-166930365",
+   "version_seq": "2200000151389",
+   "effective_from": "2026-06-26",
+   "sha256": "7d04a5f33a7764489d066daa448e02f2329e089800b6bb9fb14a7bb413675c48"
+  },
+  {
+   "doc_id": "lawgo-2200000151391-166323895",
+   "version_seq": "2200000151391",
+   "effective_from": "2026-06-26",
+   "sha256": "eb0ae7b5897db8fe1fcd377c587751adaedb04e115bcedf469c84141a9fe6d19"
+  },
+  {
+   "doc_id": "lawgo-2200000151395-162059927",
+   "version_seq": "2200000151395",
+   "effective_from": "2026-03-03",
+   "sha256": "af3ee55fa94fe46c162c7e73815af2a7c07dd8192d3c3ce3e773f8d9eaece463"
+  },
+  {
+   "doc_id": "lawgo-2200000151397-171740949",
+   "version_seq": "2200000151397",
+   "effective_from": "2026-11-22",
+   "sha256": "cb93bc4ff0562f42883ef6046296d2e1b2fbec23ebfbf8a2352e3cba04b8c095"
+  },
+  {
+   "doc_id": "lawgo-2200000151803-166324139",
+   "version_seq": "2200000151803",
+   "effective_from": "2026-06-26",
+   "sha256": "8b20f2541e129d64ec8b1fdc0ca6b75aa36030eabb0355e2603ec958e36a8af1"
+  },
+  {
+   "doc_id": "lawgo-2200000152105-161120737",
+   "version_seq": "2200000152105",
+   "effective_from": "2026-01-15",
+   "sha256": "8bf7498e7e99f266fede3715faf5b7631a9768a9e28a8b3381d8352d341f2484"
+  },
+  {
+   "doc_id": "lawgo-2200000152179-161180529",
+   "version_seq": "2200000152179",
+   "effective_from": "2026-01-01",
+   "sha256": "f3d5b04252ff926828c9ad85bd7a00befa81e2530e2977459406d0cbb9406ade"
+  },
+  {
+   "doc_id": "lawgo-2200000152213-161180467",
+   "version_seq": "2200000152213",
+   "effective_from": "2026-01-01",
+   "sha256": "fc8dab82090659dbf3e9939ef393c2953e94d7d9be50ee0129ef8446ec46abf5"
+  },
+  {
+   "doc_id": "lawgo-2200000152263-161180489",
+   "version_seq": "2200000152263",
+   "effective_from": "2026-01-23",
+   "sha256": "d55ab0bfc24c87b97a9de3d6544fceb54069de408cc35c66bf1783bd9237dde1"
+  },
+  {
+   "doc_id": "lawgo-2200000152641-161549209",
+   "version_seq": "2200000152641",
+   "effective_from": "2025-07-04",
+   "sha256": "0bbc7614abcb3a5f41d8cad334dd5c206534e82a2144f5f791db38711699b1a5"
+  },
+  {
+   "doc_id": "lawgo-2200000152677-161552727",
+   "version_seq": "2200000152677",
+   "effective_from": "2025-12-29",
+   "sha256": "477de049dcaf82d5857663bf99f98a9c8e4b727a301a5f981fc3bb9bbc942752"
+  },
+  {
+   "doc_id": "lawgo-2200000152679-161552859",
+   "version_seq": "2200000152679",
+   "effective_from": "2026-01-01",
+   "sha256": "dc3445b7bb771abd4e76ca06adc8c0a8c9572302f190665251937be619b21a89"
+  },
+  {
+   "doc_id": "lawgo-2200000152683-161553097",
+   "version_seq": "2200000152683",
+   "effective_from": "2025-05-28",
+   "sha256": "eb4819f1bd0ba00555f7d9ff49f74bd328b339bed88844a661a81eb9ea3d12e2"
+  },
+  {
+   "doc_id": "lawgo-2200000152685-161553585",
+   "version_seq": "2200000152685",
+   "effective_from": "2025-07-30",
+   "sha256": "0300dac171fa4731907f521266a895329b0be262ec4adcdedd29486db286fd3a"
+  },
+  {
+   "doc_id": "lawgo-2200000152967-161830771",
+   "version_seq": "2200000152967",
+   "effective_from": "2025-07-31",
+   "sha256": "ba906c3d214969d336e5b8f0039387e5c487806c608d0d04c7196f91eb4c57fb"
+  },
+  {
+   "doc_id": "lawgo-2200000152973-161888961",
+   "version_seq": "2200000152973",
+   "effective_from": "2025-09-15",
+   "sha256": "9ed43a106696fa64577f935473dd80598f6ebbe878164ab0998856d103786c0e"
+  },
+  {
+   "doc_id": "lawgo-2200000153001-161830791",
+   "version_seq": "2200000153001",
+   "effective_from": "2025-08-05",
+   "sha256": "06d892a83f54120b587a68adf7a06a765f2fc950b485f0ea4ab0eea15f6407a8"
+  },
+  {
+   "doc_id": "lawgo-2200000153035-161941487",
+   "version_seq": "2200000153035",
+   "effective_from": "2025-11-06",
+   "sha256": "7ad7cc48b11156248902178342a7cdb0bd4a3c3f97ab693e5094ee5583e71788"
+  },
+  {
+   "doc_id": "lawgo-2200000153073-161941403",
+   "version_seq": "2200000153073",
+   "effective_from": "2026-02-11",
+   "sha256": "233140fa4d7ed9617fb1b47bef9244199cb9dcd5c4656743097fd991f3f42b6b"
+  },
+  {
+   "doc_id": "lawgo-2200000153109-162010631",
+   "version_seq": "2200000153109",
+   "effective_from": "2025-09-16",
+   "sha256": "9b6a8591bf1e897a50dad62b47fcee23bd0881fe0ec96429038fbac0064456ed"
+  },
+  {
+   "doc_id": "lawgo-2200000153139-162037387",
+   "version_seq": "2200000153139",
+   "effective_from": "2026-02-25",
+   "sha256": "1321a7a7f53060603d0e9f9cfc7da14ae728678ccaeb8f311149b7a8cba5cf1e"
+  },
+  {
+   "doc_id": "lawgo-2200000153323-162157267",
+   "version_seq": "2200000153323",
+   "effective_from": "2026-03-04",
+   "sha256": "168b8d13754c3e6588fda5fb0bdde3b89487a3df14f1b6eb395129399974e1fe"
+  },
+  {
+   "doc_id": "lawgo-2200000153325-162157409",
+   "version_seq": "2200000153325",
+   "effective_from": "2026-03-04",
+   "sha256": "d97dfdef44fc2841c8a6283c68760588db6ea5b10d1739369acc1a54c839aec9"
+  },
+  {
+   "doc_id": "lawgo-2200000153425-162197195",
+   "version_seq": "2200000153425",
+   "effective_from": "2026-01-01",
+   "sha256": "1b591b000c11324e6f57a2423f4975d031f200cb7891248bfc98cba6d009c2ed"
+  },
+  {
+   "doc_id": "lawgo-2200000153447-162236569",
+   "version_seq": "2200000153447",
+   "effective_from": "2025-09-04",
+   "sha256": "a62a3b12580ef5becb3ef0bce14d5eedd510b68478beed732a3d69b769d93c02"
+  },
+  {
+   "doc_id": "lawgo-2200000153471-162197197",
+   "version_seq": "2200000153471",
+   "effective_from": "2025-12-18",
+   "sha256": "c781d6a6083f0004351751fb8195a8da02ed9a7820377f66b69509d577e22b74"
+  },
+  {
+   "doc_id": "lawgo-2200000153473-162197199",
+   "version_seq": "2200000153473",
+   "effective_from": "2025-12-18",
+   "sha256": "b5b0c45604209e4b5a7cf7e2d1d7e5aede158f7e9a0fe24316b8554e743df05d"
+  },
+  {
+   "doc_id": "lawgo-2200000153507-162319503",
+   "version_seq": "2200000153507",
+   "effective_from": "2026-03-06",
+   "sha256": "7ffc7096ab36a63a24b2597282c8801da0793ede6e23f6c78396071083e66167"
+  },
+  {
+   "doc_id": "lawgo-2200000153551-162319763",
+   "version_seq": "2200000153551",
+   "effective_from": "2025-11-28",
+   "sha256": "3a223863e197af7064767ac6a890f6c4058f4f093e1367a6cab711e50da9e5e7"
+  },
+  {
+   "doc_id": "lawgo-2200000153691-162410233",
+   "version_seq": "2200000153691",
+   "effective_from": "2026-03-16",
+   "sha256": "bbcf22dd9d549bf06521ba4b2144b4c57141ca31b4c5042ebde1467fa13ff1ab"
+  },
+  {
+   "doc_id": "lawgo-2200000153697-162410347",
+   "version_seq": "2200000153697",
+   "effective_from": "2026-03-16",
+   "sha256": "5ae8ef90ab4736b5521710287fb1471b7f1079b8a838eba9c607fe8507734e1c"
+  },
+  {
+   "doc_id": "lawgo-2200000153811-162683617",
+   "version_seq": "2200000153811",
+   "effective_from": "2025-08-29",
+   "sha256": "0ea0e41e793f2e9bdb927228b7975592d3e68b6ef2b953c136c0004c6e6412c6"
+  },
+  {
+   "doc_id": "lawgo-2200000153865-164865603",
+   "version_seq": "2200000153865",
+   "effective_from": "2026-06-05",
+   "sha256": "38ca6b79b7798f557feaef23cb7e93d608c67d111d9c9293a84b1d4f1e819a8a"
+  },
+  {
+   "doc_id": "lawgo-2200000154721-163674381",
+   "version_seq": "2200000154721",
+   "effective_from": "2025-12-30",
+   "sha256": "54b9464645a8ea5553ae56f837804637f93d32037a7d37a1b1192a756b180dec"
+  },
+  {
+   "doc_id": "lawgo-2200000154769-163704249",
+   "version_seq": "2200000154769",
+   "effective_from": "2026-04-14",
+   "sha256": "4bf575ed01cc6919519a78fcb55361908ff5ce4d18930f7bee1d72d3f74a0c97"
+  },
+  {
+   "doc_id": "lawgo-2200000154801-163734739",
+   "version_seq": "2200000154801",
+   "effective_from": "2025-08-29",
+   "sha256": "9fd78f3a78cbf7de75159407a8ff1bd14d3cdcbdd5aed77419568f3f49940f25"
+  },
+  {
+   "doc_id": "lawgo-2200000155079-164865605",
+   "version_seq": "2200000155079",
+   "effective_from": "2026-07-01",
+   "sha256": "a820ef3205da5c728e6f43ff798e33e12fa15f6ecc9d3bad2a1178d8f71b00f3"
+  },
+  {
+   "doc_id": "lawgo-2200000155169-164112451",
+   "version_seq": "2200000155169",
+   "effective_from": "2026-04-24",
+   "sha256": "88c6ead334f6cea66bf09c2327cf324eead6b1b4136916c333c473584a118d2f"
+  },
+  {
+   "doc_id": "lawgo-2200000155187-164116303",
+   "version_seq": "2200000155187",
+   "effective_from": "2026-04-30",
+   "sha256": "de8194072dfa84bb6c96e05d95e09cfc3fe15bda44f8add914c37222f982b0a6"
+  },
+  {
+   "doc_id": "lawgo-2200000155471-164239997",
+   "version_seq": "2200000155471",
+   "effective_from": "2026-05-13",
+   "sha256": "9b3cd0929e339e6c06c30bf21dd55339bd69ed60e8f08acb72d0f5ec7f8911e8"
+  },
+  {
+   "doc_id": "lawgo-2200000155489-164297429",
+   "version_seq": "2200000155489",
+   "effective_from": "2026-01-07",
+   "sha256": "69318c96b54024da1fde8dd8a7bede42a977322be30c26248552effbd948add0"
+  },
+  {
+   "doc_id": "lawgo-2200000155583-164351943",
+   "version_seq": "2200000155583",
+   "effective_from": "2026-07-01",
+   "sha256": "e5fe218ee5255932c5071c8f6c2fb07697f5bdd8a23aaf9a4e4186f1ac3201d4"
+  },
+  {
+   "doc_id": "lawgo-2200000155739-164628847",
+   "version_seq": "2200000155739",
+   "effective_from": "2026-01-29",
+   "sha256": "885f26d5868c339172e82b8d49ca382812e4dcb9c5c8a49a5cf61315cf7f5263"
+  },
+  {
+   "doc_id": "lawgo-2200000156513-165038765",
+   "version_seq": "2200000156513",
+   "effective_from": "2026-01-01",
+   "sha256": "19396d01e9e325a17f7661f8f26125965688eb7df4ea36f7fe77d36f3f178cca"
+  },
+  {
+   "doc_id": "lawgo-2200000156517-165039105",
+   "version_seq": "2200000156517",
+   "effective_from": "2025-12-31",
+   "sha256": "b3674e7bedc153ad219bece51fc121d4a1180b6095b700fd354fa17a1f768b23"
+  },
+  {
+   "doc_id": "lawgo-2200000157003-166145833",
+   "version_seq": "2200000157003",
+   "effective_from": "2026-07-01",
+   "sha256": "be9dc0b4ab3c7b0d2c8141b86fceceb49429fd96ba4f4607e7731c05580f806e"
+  },
+  {
+   "doc_id": "lawgo-2200000157607-166541409",
+   "version_seq": "2200000157607",
+   "effective_from": "2026-06-30",
+   "sha256": "8df6377ba86c014bdfd91f376704f7b79c944cee88a17cdaef831fdbfa8dc745"
+  },
+  {
+   "doc_id": "lawgo-2200000157655-166541529",
+   "version_seq": "2200000157655",
+   "effective_from": "2026-07-01",
+   "sha256": "7becc7f62f77f1736733eb5b17ccbe29ead552b2ab4f876e576e5f512968d991"
+  },
+  {
+   "doc_id": "lawgo-2200000158299-167378099",
+   "version_seq": "2200000158299",
+   "effective_from": "2026-07-20",
+   "sha256": "c8be8cd5d6f943eafa3e80020865748f95251025e173af6c56d5e11c022cfafa"
+  },
+  {
+   "doc_id": "lawgo-2200000158457-167564007",
+   "version_seq": "2200000158457",
+   "effective_from": "2026-07-29",
+   "sha256": "9ffa00ed7018d22efe49f028dc736562a1cdd15af0a67cad347206b8bfac2c35"
+  },
+  {
+   "doc_id": "lawgo-2200000158461-167564079",
+   "version_seq": "2200000158461",
+   "effective_from": "2026-07-29",
+   "sha256": "07e8205daedeaa5a4fb75a07632af802bb4ec6d7b95e4616268f150daaf85a69"
+  },
+  {
+   "doc_id": "lawgo-2200000158467-167564121",
+   "version_seq": "2200000158467",
+   "effective_from": "2026-07-29",
+   "sha256": "fc5d6a98830f345c3f0152d1a9809a5aee5ce3883eb18a12869e65b3934993be"
+  },
+  {
+   "doc_id": "lawgo-2200000158469-167749863",
+   "version_seq": "2200000158469",
+   "effective_from": "2026-07-29",
+   "sha256": "8b0c67f4ba1ed7367b4774296ce1550783709524be2307f1122c3fa85ded608d"
+  },
+  {
+   "doc_id": "lawgo-2200000158471-167564477",
+   "version_seq": "2200000158471",
+   "effective_from": "2026-06-30",
+   "sha256": "09eea61488a736a82d0473a9e943366ce25ce7241c6847436cad0b8bbc0a0d9f"
+  },
+  {
+   "doc_id": "lawgo-2200000158553-167678507",
+   "version_seq": "2200000158553",
+   "effective_from": "2026-07-30",
+   "sha256": "51bf035504818854ef448d9d1669909770d8e3900bd4e1bd5ffaaab1f5be78c8"
+  },
+  {
+   "doc_id": "lawgo-2200000158993-167939897",
+   "version_seq": "2200000158993",
+   "effective_from": "2026-06-29",
+   "sha256": "0484128af5a63298d5cd1903a1524a0395c8863118bea663d0747bf23917402f"
+  },
+  {
+   "doc_id": "lawgo-2200000159279-168503213",
+   "version_seq": "2200000159279",
+   "effective_from": "2026-06-24",
+   "sha256": "08d3df335ccf379f25da75eaf7c946f2be6181831d9ebdbed95e62b6dcd45904"
+  },
+  {
+   "doc_id": "lawgo-2200000159281-168503323",
+   "version_seq": "2200000159281",
+   "effective_from": "2026-06-17",
+   "sha256": "38effba403b39927881f0a35326c786931faa1c003e9312362d451d53b8b71cd"
+  },
+  {
+   "doc_id": "lawgo-2200000159311-168562877",
+   "version_seq": "2200000159311",
+   "effective_from": "2026-03-09",
+   "sha256": "abd05d5d0a525a880d0c8e8d36518b6f72ef712ccc7399581b468aad0374401d"
+  },
+  {
+   "doc_id": "lawgo-2200000159341-168562967",
+   "version_seq": "2200000159341",
+   "effective_from": "2026-03-26",
+   "sha256": "57c41c070030a31dea0916b0c5802edb64e50e1d3083fded5c2a0cb9fc5ef47e"
+  },
+  {
+   "doc_id": "lawgo-2200000159345-168564347",
+   "version_seq": "2200000159345",
+   "effective_from": "2026-04-28",
+   "sha256": "884ffbe5309c088fe2637cf8c52d24a15a63ab4554b153658f9b6d9e41f31136"
+  },
+  {
+   "doc_id": "lawgo-2200000159359-168604903",
+   "version_seq": "2200000159359",
+   "effective_from": "2026-07-24",
+   "sha256": "77fba457f7024c1f36941a52a76c8089171a943204c4cc560defcd686c524a77"
+  },
+  {
+   "doc_id": "lawgo-2200000159361-168604907",
+   "version_seq": "2200000159361",
+   "effective_from": "2026-08-12",
+   "sha256": "2bcc6b1aeac5dda0970da0d3704e2622a76a657698f40670b351593ba0ffac74"
+  },
+  {
+   "doc_id": "lawgo-2200000159365-168628241",
+   "version_seq": "2200000159365",
+   "effective_from": "2025-12-03",
+   "sha256": "24b04716727f0108ac227535bb9145eeb2e8ac84ac985f8081eb2f91861f3af9"
+  },
+  {
+   "doc_id": "lawgo-2200000159423-168755217",
+   "version_seq": "2200000159423",
+   "effective_from": "2026-06-08",
+   "sha256": "e8d6971baef662d730afa49d5a5128bf7fdcbab8cd6de870c71766f135007732"
+  },
+  {
+   "doc_id": "lawgo-2200000159469-168865499",
+   "version_seq": "2200000159469",
+   "effective_from": "2026-08-27",
+   "sha256": "be5c77417953fab2e304fd87a795679e4d02d4450133e847f2f2bb0e2e49073d"
+  },
+  {
+   "doc_id": "lawgo-2200000159479-168893967",
+   "version_seq": "2200000159479",
+   "effective_from": "2026-07-09",
+   "sha256": "f1aaf585d1e166b25de3bd929d936b85e487e876f34e72f729102edc47e3002d"
+  },
+  {
+   "doc_id": "lawgo-2200000159533-168894029",
+   "version_seq": "2200000159533",
+   "effective_from": "2026-05-19",
+   "sha256": "ca1f49e1af570e6dffc79260eb94c58da3fad9a3eaf8c3957124b7b1c8722957"
+  },
+  {
+   "doc_id": "lawgo-2200000160315-169355075",
+   "version_seq": "2200000160315",
+   "effective_from": "2026-09-16",
+   "sha256": "aa38c1549d14c0eda4cecaf5eff563aa050cfcbc9a1d95fde9f2571c8d8c141a"
+  },
+  {
+   "doc_id": "lawgo-2200000160477-169537719",
+   "version_seq": "2200000160477",
+   "effective_from": "2026-09-03",
+   "sha256": "dd804bbfb5f31ffa34234f8d332a90ca8f7d0f238f6b60298d8c0272f96447bc"
+  },
+  {
+   "doc_id": "lawgo-2200000160849-170500487",
+   "version_seq": "2200000160849",
+   "effective_from": "2026-09-30",
+   "sha256": "9def388edc1aa821c5f6dbde9634b026f920c4ba7299b4b97a2741424a8187de"
+  },
+  {
+   "doc_id": "lawgo-2200000161005-170778013",
+   "version_seq": "2200000161005",
+   "effective_from": "2026-07-30",
+   "sha256": "300986acc5986f1749156d587af1b03b299872fbd368ad114be99b2db25cd08d"
+  },
+  {
+   "doc_id": "lawgo-2200000161007-170778015",
+   "version_seq": "2200000161007",
+   "effective_from": "2026-06-25",
+   "sha256": "917465998fcdd704a4f9126d263d8e3f40bbe271a4098f71c8a32817903c2124"
+  },
+  {
+   "doc_id": "lawgo-2200000161009-170778151",
+   "version_seq": "2200000161009",
+   "effective_from": "2026-09-10",
+   "sha256": "97b2a510d38ee2e1e97c1c935313623718f4bc6d754ec7115bf17b59ed765a8a"
+  },
+  {
+   "doc_id": "lawgo-2200000161027-170778145",
+   "version_seq": "2200000161027",
+   "effective_from": "2026-07-30",
+   "sha256": "12517bdaf88dec2c8dcd6f4ef95516c84b1fe24483872940f53370bbe405830d"
+  },
+  {
+   "doc_id": "lawgo-2200000161031-170778161",
+   "version_seq": "2200000161031",
+   "effective_from": "2026-07-30",
+   "sha256": "25d06b9ef6d7f913674041effe83742ad65dc46e61f0557701fd441ed0103254"
+  },
+  {
+   "doc_id": "lawgo-2200000161041-170792387",
+   "version_seq": "2200000161041",
+   "effective_from": "2026-04-01",
+   "sha256": "b140341e5b5c4e330834290c9a4a58487867585df59f3afd2819e1c14b02a736"
+  },
+  {
+   "doc_id": "lawgo-2200000161045-170792683",
+   "version_seq": "2200000161045",
+   "effective_from": "2026-04-01",
+   "sha256": "090fd6cfa5c10fa8653e639ae5312ab0eefe90b90d60aaacc259dc903bfdfdd2"
+  },
+  {
+   "doc_id": "lawgo-2200000161061-170792649",
+   "version_seq": "2200000161061",
+   "effective_from": "2026-10-01",
+   "sha256": "b763763780611b1ae6bb90dd8f94bc00697c1b312371d7909f682efba07ddf3e"
+  },
+  {
+   "doc_id": "lawgo-2200000161179-170942859",
+   "version_seq": "2200000161179",
+   "effective_from": "2026-09-28",
+   "sha256": "575400663a20b9cac57b180ddb237afd02ba8697bb2185544359c76b53870914"
+  },
+  {
+   "doc_id": "lawgo-2200000161197-170942783",
+   "version_seq": "2200000161197",
+   "effective_from": "2026-07-21",
+   "sha256": "e05fce0973c659acfaf15fff3ecb05d208ff375b8cd917efa6bc3b36855f952a"
+  },
+  {
+   "doc_id": "lawgo-2200000161205-170942857",
+   "version_seq": "2200000161205",
+   "effective_from": "2026-07-21",
+   "sha256": "997e396dd2d7e25614fa979458f3de45055e703a0b2236c3e622e56e35f51d5b"
+  },
+  {
+   "doc_id": "lawgo-2200000161217-170958597",
+   "version_seq": "2200000161217",
+   "effective_from": "2026-06-25",
+   "sha256": "b374e2b7254ce8aa84a8d71567b58fd248cc59e176dbbaa70f2d248d8cf380f0"
+  },
+  {
+   "doc_id": "lawgo-2200000161221-170942863",
+   "version_seq": "2200000161221",
+   "effective_from": "2026-09-28",
+   "sha256": "1fe061f80889bcdf18b77b6e0f73ecd241c364abf4c2a4a8445bf3a8bd3c5199"
+  },
+  {
+   "doc_id": "lawgo-2200000161235-170958583",
+   "version_seq": "2200000161235",
+   "effective_from": "2026-04-29",
+   "sha256": "bfda2890e7e3f97e818225ffff89146ed8f03f4a7b859f093fbad2e69a6b3fbe"
+  },
+  {
+   "doc_id": "lawgo-2200000161275-170990793",
+   "version_seq": "2200000161275",
+   "effective_from": "2026-05-27",
+   "sha256": "0f80cb99527b4f20cab26aaf7fe96cb581b2090dcb9c56e57f8b4ef0a13422b3"
+  },
+  {
+   "doc_id": "lawgo-2200000161301-171004275",
+   "version_seq": "2200000161301",
+   "effective_from": "2026-10-22",
+   "sha256": "53826236fa2f9e0b086bb842d718e4a456ad5f48a9e2a5f8e0f55ee86ac834a9"
+  },
+  {
+   "doc_id": "lawgo-2200000161383-171076227",
+   "version_seq": "2200000161383",
+   "effective_from": "2026-06-25",
+   "sha256": "b2734b3b89479a878243a83e5919e88bc01420e7afc17b83351109f38c19772d"
+  },
+  {
+   "doc_id": "lawgo-2200000161385-171076229",
+   "version_seq": "2200000161385",
+   "effective_from": "2026-07-06",
+   "sha256": "d198aa203a73f41de0426df4fb8a1a25b75b6471387bfc344b6590bea6073914"
+  },
+  {
+   "doc_id": "lawgo-2200000161391-171088273",
+   "version_seq": "2200000161391",
+   "effective_from": "2026-10-27",
+   "sha256": "84b802b400284c4eda3ad84f2da3eba22c2f06fad082bae133578e8d12d745ab"
+  },
+  {
+   "doc_id": "lawgo-2200000161483-171214463",
+   "version_seq": "2200000161483",
+   "effective_from": "2024-12-03",
+   "sha256": "e53f33a04fe9d5ec71339d1aaa26e0a5b9108e5ddbfc3fc54ea1f0d8483173d4"
+  },
+  {
+   "doc_id": "lawgo-2200000161517-171299233",
+   "version_seq": "2200000161517",
+   "effective_from": "2026-11-02",
+   "sha256": "d1389593b315e10e7f1b8113947b504de3092a7fac4e4cf248ba434800dc0e22"
+  },
+  {
+   "doc_id": "lawgo-2200000161519-171299617",
+   "version_seq": "2200000161519",
+   "effective_from": "2026-11-02",
+   "sha256": "2c9ebb17e0e3f672d1cb3551259bae0381ed9c3c442c0389b957227caf3e81fa"
+  },
+  {
+   "doc_id": "lawgo-2200000161521-171299795",
+   "version_seq": "2200000161521",
+   "effective_from": "2026-11-02",
+   "sha256": "31b64127cbe4f1d8ecfd89214b26fc033884f01416005210ab15ccd9354e089f"
+  },
+  {
+   "doc_id": "lawgo-2200000161551-171297357",
+   "version_seq": "2200000161551",
+   "effective_from": "2026-11-02",
+   "sha256": "73f88d60104b5eeac2c7b4a4781eb162995fd320c7d77f4d42521724ad5740d7"
+  },
+  {
+   "doc_id": "lawgo-2200000161553-171299549",
+   "version_seq": "2200000161553",
+   "effective_from": "2026-11-02",
+   "sha256": "3873a8459fae9eae56d3def3db8d1e8632f72f345251ea1f3101129e1b195cdf"
+  }
+ ]
+}

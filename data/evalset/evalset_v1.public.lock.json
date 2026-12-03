@@ -1,0 +1,21 @@
+{
+ "version": "evalset-v1-public",
+ "index_hash": "bcd0c8bef0a3",
+ "sets": {
+  "evalset_v1": {
+   "public": "data/evalset/evalset_v1.public.jsonl",
+   "restored": "data/evalset/evalset_v1.jsonl",
+   "sha256": "1c6b10750bd8517c66a03dac03d7d4e234af86a557dee851d05879eb3e61787c",
+   "n": 306,
+   "redacted_rows": 241
+  },
+  "human_v0": {
+   "public": "data/evalset/human_v0.public.jsonl",
+   "restored": "data/evalset/human_v0.jsonl",
+   "sha256": "54caad07196922fdb5a1615293a57b42771e0f63b807cc856c921bbf7d10d89e",
+   "n": 50,
+   "redacted_rows": 42
+  }
+ },
+ "how": "scripts/evalset_v1_public.py restore — 색인 청크로 원문 위치를 채워 원래 경로에 쓰고 원래 잠금 sha256과 대조"
+}

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>규정 RAG 평가 결과</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: an audit report on a retrieval system, read by engineers and hiring managers
+   IDEA an audit report: the finding and its figure first, exhibits with sources, then the case files
+   PICTURE stepped bars E0→E4 for Recall@5 with confidence whiskers, the yellow slab on the final figure
+   COLOUR white ground, ink #101418, warm yellow #ffd84a only behind key figures, slate for secondary
+   TYPE Manrope for figures and headings, Noto Sans KR for Korean text
+   LAYOUT finding + key figures over the step chart; exhibits as full-width bands; explorer list + detail, stacked on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--sub:light-dark(#5b6670,#9aa6b2);--line:light-dark(#e3e6ea,#2a3138);--panel:light-dark(#f5f6f8,#171d23);--y:#ffd84a;--yi:#101418;--bar:light-dark(#101418,#dfe5ea);--bar2:light-dark(#b9c1c9,#4a545e);--bad:light-dark(#c4362b,#ff7b6e);--ok:light-dark(#1f7a4a,#5fd49a)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR","Apple SD Gothic Neo",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.fig-num,.num{font-family:Manrope,"Noto Sans KR",sans-serif}
+h1{font-size:clamp(32px,4.6vw,50px);line-height:1.08;letter-spacing:-.02em;margin:0 0 12px;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(22px,2.6vw,28px);line-height:1.15;letter-spacing:-.01em;margin:0 0 6px;font-weight:700;text-wrap:balance}
+p{margin:0 0 10px;max-width:70ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--sub);font-size:17px}
+.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,3vw,44px);align-items:start}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+.kpi{border-top:2px solid var(--ink);padding-top:8px}
+.kpi b{display:block;font:800 clamp(26px,3vw,34px)/1.1 Manrope,sans-serif;white-space:nowrap}
+.kpi span{font-size:14px;color:var(--sub)}
+.slab{background:var(--y);color:var(--yi);padding:0 .18em}
+.steps{display:grid;gap:14px}
+.st{display:grid;grid-template-columns:3.2em minmax(0,1fr) 4.4em;gap:10px;align-items:center}
+.st .nm{font:700 18px Manrope,sans-serif}
+.track{position:relative;height:38px;background:var(--panel);border-radius:3px}
+.fill{position:absolute;inset:0 auto 0 0;background:var(--bar2);border-radius:3px}
+.st.last .fill{background:var(--bar)}
+.ci{position:absolute;top:50%;height:2px;background:var(--ink);opacity:.55}
+.ci::before,.ci::after{content:"";position:absolute;top:-6px;width:2px;height:14px;background:var(--ink)}
+.ci::after{right:0}
+.lbl{position:absolute;left:10px;top:50%;transform:translateY(-50%);font-size:13.5px;color:var(--ink);white-space:nowrap;overflow:hidden;max-width:calc(100% - 20px);text-overflow:ellipsis}
+.st.last .lbl{color:var(--bg)}
+.st .v{font:800 20px Manrope,sans-serif;text-align:right;white-space:nowrap}
+.st .d{grid-column:2/4;font-size:13.5px;color:var(--sub);margin-top:-8px}
+.axis{display:flex;justify-content:space-between;margin-left:calc(3.2em + 10px);margin-right:calc(4.4em + 10px);font-size:13px;color:var(--sub)}
+.alt{background:var(--panel)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-weight:700;font-size:13.5px;color:var(--sub)}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.hb{display:grid;grid-template-columns:8.5em minmax(0,1fr) 3.6em;gap:10px;align-items:center;margin:8px 0}
+.hb .t{font-size:14.5px}
+.hb .b{height:22px;background:var(--panel);border-radius:3px;position:relative}
+.hb .b i{position:absolute;inset:0 auto 0 0;background:var(--bar2);border-radius:3px}
+.hb.k .b i{background:var(--bar)}
+.hb .n{text-align:right;font:700 15px Manrope,sans-serif}
+.stack{display:flex;height:30px;border-radius:3px;overflow:hidden;margin:6px 0 2px}
+.stack span{display:flex;align-items:center;justify-content:center;font-size:13px;color:#fff;white-space:nowrap;overflow:hidden}
+.note{font-size:13.5px;color:var(--sub)}
+.ex{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:18px;align-items:start}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+select,input[type=search]{font:16px inherit;font-family:inherit;padding:9px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);min-height:44px}
+input[type=search]{flex:1 1 14em}
+.list{max-height:640px;overflow:auto;border:1px solid var(--line);border-radius:6px}
+.row{display:block;width:100%;text-align:left;padding:10px 12px;border:0;border-bottom:1px solid var(--line);background:none;color:inherit;font:inherit;font-size:14.5px;cursor:pointer;min-height:44px}
+.row:hover,.row[aria-selected=true]{background:var(--panel)}
+.row:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
+.row small{display:block;color:var(--sub);font-size:13px}
+.tag{display:inline-block;font-size:12.5px;padding:1px 7px;border-radius:9px;border:1px solid var(--line);margin-right:4px;white-space:nowrap}
+.tag.f{border-color:var(--bad);color:var(--bad)}
+.tag.o{border-color:var(--ok);color:var(--ok)}
+.det{border:1px solid var(--line);border-radius:6px;padding:14px 16px}
+.det h3{font-size:18px;margin:0 0 6px;line-height:1.35}
+.k{font-size:13px;color:var(--sub);margin:12px 0 3px}
+.box{background:var(--panel);border-radius:6px;padding:9px 11px;white-space:pre-wrap;font-size:14.5px}
+.cmp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+details pre{white-space:pre-wrap;font:13px/1.55 ui-monospace,Menlo,monospace;background:var(--panel);padding:10px;border-radius:6px;max-height:380px;overflow:auto;overflow-wrap:anywhere}
+summary{cursor:pointer;min-height:32px}
+footer{font-size:13.5px;color:var(--sub)}
+@media(max-width:900px){.top,.two,.ex{grid-template-columns:minmax(0,1fr)}.list{max-height:360px}}
+@media(max-width:600px){.cmp{grid-template-columns:minmax(0,1fr)}.hb{grid-template-columns:6.5em minmax(0,1fr) 3.4em}table{font-size:13px}th,td{padding:6px 4px}.st{grid-template-columns:2.6em minmax(0,1fr) 3.8em}.axis{margin-left:calc(2.6em + 10px);margin-right:calc(3.8em + 10px)}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap top">
+  <div>
+    <h1>공공기관 규정 RAG: 검색 정확도 <span id="h-from"></span> → <span class="slab" id="h-to"></span></h1>
+    <p class="lead">국가법령정보센터에 공개된 공공기관·부처 규정 200개, 평가 질문 306개(사람 88 · 합성 218) 중 개발용 dev 190개로 측정한 결과입니다. 시험용 test 116개는 최종 단계 전까지 열지 않았습니다.</p>
+    <div class="kpis" id="kpis"></div>
+  </div>
+  <div>
+    <div class="steps" id="steps" aria-label="단계별 Recall@5"></div>
+    <div class="axis"><span>0</span><span>0.5</span><span>1.0</span></div>
+    <p class="note" style="margin-top:10px">Recall@5: 정답 근거가 든 청크가 상위 5개 안에 있는 비율(답 있는 174문항). 막대 위 선은 95% 신뢰구간, 아래 Δ는 직전 단계 대비 문항별 짝지은 부트스트랩.</p>
+  </div>
+</div></header>
+
+<section class="band alt"><div class="wrap two">
+  <div>
+    <h2>향상의 대부분은 청크 머리글에서 왔다</h2>
+    <p>E2의 +0.28을 나눠 보려고 한 가지씩만 바꾼 대조 실행을 했습니다. 청크 길이나 구조 경계만 바꾸면 차이가 없고, 같은 청크에 기관·규정명·조 위치 머리글을 붙인 것만으로 +0.26이 올랐습니다. 임베딩을 한국어 특화 KURE-v1로 바꾸면 벡터만 쓸 때는 낫지만, 최종 파이프라인에서는 차이가 없었습니다.</p>
+  </div>
+  <div class="scroll"><table id="ctl"><thead><tr><th>실행</th><th class="n">Recall@5</th><th class="n">MRR@10</th><th>읽는 법</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band"><div class="wrap two">
+  <div>
+    <h2>답변 정확성도 따라 올랐다: <span id="g-head"></span></h2>
+    <p>같은 생성 모델(qwen3.6:27b)에 E0와 E4의 검색 결과를 주고 답하게 한 뒤, 고정한 채점표로 LLM(gpt-6.1-sol)이 블라인드 채점했습니다. 정답 청크만 준 '정답 문맥'은 검색 오류가 없는 상한입니다.</p>
+    <div id="gen"></div>
+    <p class="note" id="g-note"></p>
+  </div>
+  <div>
+    <h2>채점자는 엄격한 쪽으로 기운다</h2>
+    <p>정답 문맥 답 36개를 사람이 블라인드로 다시 채점했습니다. LLM이 놓친 오답은 없었지만, 질문이 묻지 않은 부가 조건이 빠졌다고 감점한 경우가 많아 LLM 점수는 하한으로 읽습니다.</p>
+    <div class="scroll"><table id="gc"><thead><tr><th>LLM \ 사람</th><th class="n">정확</th><th class="n">부분</th><th class="n">오답</th></tr></thead><tbody></tbody></table></div>
+    <p class="note" id="gc-note"></p>
+  </div>
+</div></section>
+
+<section class="band alt"><div class="wrap two">
+  <div>
+    <h2>남은 실패 20개 중 14개는 생성 단계</h2>
+    <p>E4 답 중 LLM이 실패로 본 24개를 사람이 모두 확인했습니다. 검색은 정답을 가져왔는데 답이 틀리거나 조건이 빠진 경우가 대부분이라, 다음 개선 대상은 검색보다 생성(표 읽기)입니다.</p>
+    <div id="fail"></div>
+  </div>
+  <div>
+    <h2>응답 p95 <span id="l-head"></span></h2>
+    <p>dev 150문항을 하나씩 처리한 지연입니다(RTX 3090 한 장, 동시성 1). 질의마다 형태소 분석기를 새로 만들던 결함을 고쳐 검색이 1.6초 빨라졌고, 남은 시간의 대부분은 답 생성입니다.</p>
+    <div id="lat"></div>
+  </div>
+</div></section>
+
+<section class="band" id="explore"><div class="wrap">
+  <h2>질문별로 보기</h2>
+  <p class="lead">dev 190문항 각각의 E4 답, 근거, 시스템이 받은 발췌, 채점, 실패 분류와 E0 답을 나란히 봅니다.</p>
+  <div class="filters">
+    <input type="search" id="q" placeholder="질문·기관·답 검색" aria-label="검색">
+    <select id="fc" aria-label="분류"><option value="">분류 전체</option><option value="FAIL">실패만</option><option value="OK">성공</option><option value="G2">G2 생성 오답·부분</option><option value="R1">R1 검색 실패</option><option value="G1">G1 잘못된 거절</option><option value="G3">G3 근거 이탈</option></select>
+    <select id="fs" aria-label="출처"><option value="">출처 전체</option><option value="human">사람이 쓴 질문</option><option value="synthetic">합성 질문</option></select>
+    <select id="ft" aria-label="유형"><option value="">유형 전체</option><option value="table">표</option><option value="fact">사실</option><option value="unanswerable">무답</option></select>
+    <select id="fd" aria-label="E0 대비"><option value="">E0 대비 전체</option><option value="up">E4에서 나아진 문항</option><option value="down">E4에서 나빠진 문항</option></select>
+  </div>
+  <div class="ex">
+    <div><p class="note" id="count"></p><div class="list" id="list" role="listbox" aria-label="문항"></div></div>
+    <div class="det" id="det" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<footer class="band alt"><div class="wrap">
+  <p>숫자는 모두 결과 파일에서 계산했습니다(검색 run의 summary·retrieval, 채점 judgments, 지연 meta, 실패 분류 최종값). 문서 발췌는 국가법령정보센터(law.go.kr)에 공공데이터로 개방된 규정 원문을 개인정보 마스킹 후 쓴 것이고, 저작권은 각 기관에 있습니다. 측정은 2026-11-27~28, dev split 한정.</p>
+</div></footer>
+
+<script>
+{
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const f3=x=>Number(x).toFixed(3), sg=x=>(x>0?"+":x<0?"−":"")+Math.abs(x).toFixed(3);
+const CATN={OK:"성공",G2:"G2 생성 오답·부분",R1:"R1 검색 실패",G1:"G1 잘못된 거절",G3:"G3 근거 이탈",U1:"U1 무답에 답"};
+const CN={correct:"정확",partial:"부분",incorrect:"오답"}, SC={correct:1,partial:.5,incorrect:0};
+let D=null, sel=null;
+
+function head(){
+  const s=D.steps, a=s[0], z=s[s.length-1], g=D.gen, l=D.latency.d20e4106838e;
+  document.getElementById("h-from").textContent=f3(a.r5);
+  document.getElementById("h-to").textContent=f3(z.r5);
+  const fails=Object.entries(D.failures.human).filter(([k])=>k!=="OK").reduce((t,[,v])=>t+v,0);
+  const k=[[f3(z.r5),`Recall@5 (E0 ${f3(a.r5)})`],[f3(g.e4.score),`답변 정확성 점수 (E0 ${f3(g.e0.score)})`],[(l.total_ms.p95/1000).toFixed(1)+"초",`응답 p95, p50 ${(l.total_ms.p50/1000).toFixed(1)}초`],[`${fails} / ${D.questions.length}`,"사람 확인 후 남은 실패"]];
+  document.getElementById("kpis").innerHTML=k.map(([b,s],i)=>`<div class="kpi"><b>${i===0?`<span class="slab">${esc(b)}</span>`:esc(b)}</b><span>${esc(s)}</span></div>`).join("");
+  document.getElementById("steps").innerHTML=s.map((x,i)=>`<div class="st${i===s.length-1?" last":""}"><span class="nm">${esc(x.step)}</span>
+    <div class="track"><div class="fill" style="width:${x.r5*100}%"></div><div class="ci" style="left:${x.r5ci[0]*100}%;width:${(x.r5ci[1]-x.r5ci[0])*100}%"></div><span class="lbl">${esc(x.desc)}</span></div>
+    <span class="v">${f3(x.r5)}</span>${x.delta?`<span class="d">Δ ${sg(x.delta[0])} [${sg(x.delta[1])}, ${sg(x.delta[2])}] · MRR@10 ${f3(x.mrr)} · run ${esc(x.run)}</span>`:`<span class="d">MRR@10 ${f3(x.mrr)} · run ${esc(x.run)}</span>`}</div>`).join("");
+}
+function controls(){
+  const rows=[...D.steps.slice(0,2).map(x=>({label:x.step+" "+x.desc,r5:x.r5,mrr:x.mrr,note:"기준",b:1})),...D.controls];
+  document.querySelector("#ctl tbody").innerHTML=rows.map(r=>`<tr><td${r.b?' style="font-weight:700"':""}>${esc(r.label)}</td><td class="n">${f3(r.r5)}</td><td class="n">${f3(r.mrr)}</td><td>${esc(r.note)}</td></tr>`).join("");
+}
+function gen(){
+  const g=D.gen, d=g.e4_minus_e0;
+  document.getElementById("g-head").textContent=`${f3(g.e0.score)} → ${f3(g.e4.score)}`;
+  const rows=[["E0 검색",g.e0,0],["E4 검색",g.e4,1],["정답 문맥(상한)",g.gold,0]];
+  document.getElementById("gen").innerHTML=rows.map(([t,x,k])=>`<div class="hb${k?" k":""}"><span class="t">${esc(t)}</span><span class="b"><i style="width:${x.score*100}%"></i></span><span class="n">${f3(x.score)}</span></div>`).join("")+
+    `<div class="scroll"><table><thead><tr><th></th><th class="n">정답률</th><th class="n">근거 충실</th><th class="n">답 있는 문항</th><th class="n">n</th></tr></thead><tbody>${rows.map(([t,x])=>`<tr><td>${esc(t)}</td><td class="n">${f3(x.correct)}</td><td class="n">${f3(x.grounded)}</td><td class="n">${f3(x.score_answerable)}</td><td class="n">${x.n}</td></tr>`).join("")}</tbody></table></div>`;
+  document.getElementById("g-note").textContent=`E4 − E0 정확성 점수 ${sg(d[0])} [${sg(d[1])}, ${sg(d[2])}]. E0의 근거 충실이 높은 것은 답이 있는 문항에서도 '문서에 없음'으로 자주 거절했기 때문입니다(채점표는 거절을 근거 충실로 셉니다).`;
+  const t=D.gold_check.table_llm_x_human, L=["정확","부분","오답"];
+  document.querySelector("#gc tbody").innerHTML=L.map(a=>`<tr><td>${a}</td>${L.map(b=>`<td class="n">${t[a+"/"+b]||0}</td>`).join("")}</tr>`).join("");
+  const m=D.gold_check.missed_rate_ok_pool;
+  document.getElementById("gc-note").textContent=`이진 κ ${D.gold_check.kappa_binary.toFixed(2)} (n ${D.gold_check.n}). LLM이 정답으로 본 무작위 18개 중 사람이 오답으로 본 것 0개(95% 상한 ${(m[2]*100).toFixed(0)}%).`;
+}
+function fails(){
+  const h=D.failures.human, keys=["G2","R1","G1","G3"], max=Math.max(...keys.map(k=>h[k]||0));
+  document.getElementById("fail").innerHTML=keys.map(k=>`<div class="hb${k==="G2"?" k":""}"><span class="t">${esc(CATN[k])}</span><span class="b"><i style="width:${(h[k]||0)/max*100}%"></i></span><span class="n">${h[k]||0}</span></div>`).join("")+
+    `<p class="note">LLM 채점 기준 실패 ${D.failures.llm}개 → 사람 확인 후 ${keys.reduce((t,k)=>t+(h[k]||0),0)}개. 검색 실패 4개 중 3개는 정답 청크가 6위로, 문맥에 넣는 상위 5개 바로 밖이었습니다.</p>`;
+}
+function lat(){
+  const b=D.latency.a4cbf0f4fa88, a=D.latency.d20e4106838e;
+  document.getElementById("l-head").textContent=`${(b.total_ms.p95/1000).toFixed(1)}초 → ${(a.total_ms.p95/1000).toFixed(1)}초`;
+  const parts=[["retrieve_ms","검색","#8a96a1"],["rerank_ms","리랭크","#5b6670"],["generate_ms","생성","#2b3a48"]];
+  const row=(t,x)=>{const tot=parts.reduce((s,[k])=>s+x[k].p50,0);return `<div class="k">${esc(t)} · p50 합 ${(tot/1000).toFixed(2)}초</div><div class="stack" style="width:${tot/b.total_ms.p50*100}%">${parts.map(([k,n,c])=>`<span style="width:${x[k].p50/tot*100}%;background:${c}">${x[k].p50>300?esc(n):""}</span>`).join("")}</div>`};
+  document.getElementById("lat").innerHTML=row("수정 전",b)+row("수정 후",a)+
+    `<div class="scroll"><table><thead><tr><th>단계 (ms)</th><th class="n">수정 전 p50</th><th class="n">수정 후 p50</th><th class="n">수정 후 p95</th></tr></thead><tbody>${parts.concat([["total_ms","전체"]]).map(([k,n])=>`<tr><td>${n}</td><td class="n">${Math.round(b[k].p50).toLocaleString()}</td><td class="n">${Math.round(a[k].p50).toLocaleString()}</td><td class="n">${Math.round(a[k].p95).toLocaleString()}</td></tr>`).join("")}</tbody></table></div>`;
+}
+const Q={};
+function filtered(){
+  const q=Q.q.value.trim().toLowerCase(), c=Q.fc.value, s=Q.fs.value, t=Q.ft.value, d=Q.fd.value;
+  return D.questions.filter(x=>(!q||(x.q+x.ref+x.e4.a+x.id).toLowerCase().includes(q))&&(!c||(c==="FAIL"?x.cat!=="OK":x.cat===c))&&(!s||x.src===s)&&(!t||x.qt===t)&&
+    (!d||(d==="up"?SC[x.e4.c]>SC[x.e0.c]:SC[x.e4.c]<SC[x.e0.c])));
+}
+function list(){
+  const xs=filtered();
+  document.getElementById("count").textContent=`${xs.length}개 문항`;
+  document.getElementById("list").innerHTML=xs.map(x=>`<button class="row" role="option" data-id="${esc(x.id)}" aria-selected="${x.id===sel}"><span class="tag ${x.cat==="OK"?"o":"f"}">${esc(x.cat==="OK"?"성공":x.cat)}</span><span class="tag">${esc(x.id)}</span>${esc(x.q)}<small>E4 ${esc(CN[x.e4.c])} · E0 ${esc(CN[x.e0.c])}</small></button>`).join("")||`<p class="note" style="padding:12px">조건에 맞는 문항이 없습니다.</p>`;
+  if(!xs.some(x=>x.id===sel)&&xs.length){sel=xs[0].id;list();return}
+  detail();
+}
+function detail(){
+  const x=D.questions.find(z=>z.id===sel), el=document.getElementById("det");
+  if(!x){el.innerHTML='<p class="note">왼쪽에서 문항을 고르세요.</p>';return}
+  const rk=r=>r==null?(x.qt==="unanswerable"?"해당 없음(무답)":"상위 10 밖"):`${r}위`;
+  const side=(t,a)=>`<div><div class="k">${t} · 채점 ${esc(CN[a.c])}${a.g?"":" · 근거 이탈"} · 정답 청크 ${esc(rk(a.rank))}</div><div class="box">${esc(a.a)}</div><div class="k">채점 이유</div><div class="note">${esc(a.why)}</div></div>`;
+  el.innerHTML=`<h3>${esc(x.q)}</h3><span class="tag ${x.cat==="OK"?"o":"f"}">${esc(CATN[x.cat]||x.cat)}${x.checked?" · 사람 확인":""}</span><span class="tag">${x.src==="human"?"사람 질문":"합성 질문"}</span><span class="tag">${({table:"표",fact:"사실",unanswerable:"무답"})[x.qt]}</span><span class="tag">${esc(x.id)}</span>
+  <div class="k">참고 답</div><div class="box">${esc(x.ref)}</div>${x.ev?`<div class="k">근거 문장</div><div class="box">${esc(x.ev)}</div>`:""}
+  <div class="cmp">${side("E4 답",x.e4)}${side("E0 답",x.e0)}</div>
+  <details><summary>E4가 받은 문서 발췌 보기</summary><pre>${esc(x.e4.ctx)}</pre></details>`;
+}
+function bind(){
+  for(const id of ["q","fc","fs","ft","fd"]){Q[id]=document.getElementById(id);Q[id].addEventListener(id==="q"?"input":"change",list)}
+  const L=document.getElementById("list");
+  L.addEventListener("click",e=>{const b=e.target.closest(".row");if(!b)return;sel=b.dataset.id;for(const r of L.querySelectorAll(".row"))r.setAttribute("aria-selected",r.dataset.id===sel);detail()});
+  L.addEventListener("keydown",e=>{if(!["ArrowDown","ArrowUp"].includes(e.key))return;e.preventDefault();const rs=[...L.querySelectorAll(".row")],i=rs.findIndex(r=>r.dataset.id===sel),n=rs[Math.max(0,Math.min(rs.length-1,i+(e.key==="ArrowDown"?1:-1)))];if(n){n.click();n.focus()}});
+}
+fetch("data.json").then(r=>r.json()).then(d=>{D=d;head();controls();gen();fails();lat();bind();list()}).catch(()=>{document.getElementById("det").textContent="데이터를 불러오지 못했습니다."});
+}
+</script>
+</body>
+</html>

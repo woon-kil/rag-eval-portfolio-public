@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>답변 블라인드 비교</title>
+<style>
+body{margin:0;font-family:-apple-system,"Apple SD Gothic Neo",sans-serif;font-size:15px;color:#1d1d1f;background:#f6f7f9}
+.wrap{max-width:1100px;margin:0 auto;padding:18px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
+.card{background:#fff;border:1px solid #dde1e6;border-radius:10px;padding:14px 16px;margin-bottom:12px}
+.q{font-size:17px;font-weight:600}.meta{font-size:13px;color:#555;line-height:1.6}
+.ref{background:#f2f8f2;border:1px solid #cfe3cf;border-radius:8px;padding:10px;font-size:14px;line-height:1.6}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ans{background:#fff;border:2px solid #dde1e6;border-radius:10px;padding:14px;line-height:1.7;white-space:pre-wrap;min-height:90px}
+.ans.sel{border-color:#1565c0;background:#eef5ff}
+.btns{display:flex;gap:8px;justify-content:center;margin:12px 0}
+button{font-size:15px;padding:9px 16px;border-radius:8px;border:1px solid #aaa;background:#fff;cursor:pointer}
+button.on{background:#1565c0;color:#fff;border-color:#1565c0}
+.nav{display:flex;gap:6px;flex-wrap:wrap}.nav span{width:26px;height:26px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;font-size:12px;background:#e3e6ea;cursor:pointer}
+.nav span.done{background:#2e7d32;color:#fff}.nav span.cur{outline:2px solid #1565c0}
+textarea{width:100%;box-sizing:border-box;font-size:14px;padding:6px;border:1px solid #bbb;border-radius:6px}
+.tip{font-size:13px;color:#555;background:#fff8e1;border:1px solid #ffe082;border-radius:8px;padding:8px 10px;margin-bottom:12px;line-height:1.6}
+</style></head><body><div class="wrap">
+<div class="top"><b id="prog"></b><div class="nav" id="nav"></div><button onclick="download()">결과 내려받기</button></div>
+<div class="tip">같은 질문에 대한 두 시스템의 답입니다(어느 모델인지 숨김, 좌우는 무작위). 참고 답·근거를 기준으로 <b>직원에게 더 도움이 되는 답</b>을 고르세요: 내용이 맞는지가 먼저, 그다음 간결함·근거 표시. 둘 다 같거나 우열을 가리기 어려우면 '비슷함'. 키보드: ← 왼쪽, → 오른쪽, ↓ 비슷함.</div>
+<div class="card"><div class="q" id="q"></div><div class="meta" id="meta"></div></div>
+<div class="card ref" id="ref"></div>
+<div class="pair"><div class="ans" id="L"></div><div class="ans" id="R"></div></div>
+<div class="btns"><button id="bL" onclick="pick('left')">← 왼쪽이 낫다</button><button id="bT" onclick="pick('tie')">↓ 비슷함</button><button id="bR" onclick="pick('right')">오른쪽이 낫다 →</button></div>
+<div class="card"><div class="meta">메모(선택)</div><textarea id="memo" rows="2" oninput="memo()"></textarea></div>
+</div>
+<script>
+const P=__PAIRS__, TAG="__TAG__", KEY='blind-'+TAG;
+let S={};try{S=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+let i=0;
+const esc=s=>(s||'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function show(){const p=P[i],s=S[p.pair_id]||{};
+ document.getElementById('q').textContent=`${i+1}. ${p.question}`;
+ document.getElementById('meta').textContent=`유형: ${({table:'표',fact:'사실',unanswerable:'무답(문서에 답 없음)'})[p.qtype]}`;
+ document.getElementById('ref').innerHTML=`<b>참고 답</b> ${esc(p.reference)}`+(p.evidence?`<br><b>근거</b> ${esc(p.evidence)}`:'');
+ document.getElementById('L').textContent=p.left;document.getElementById('R').textContent=p.right;
+ document.getElementById('L').className='ans'+(s.choice==='left'?' sel':'');document.getElementById('R').className='ans'+(s.choice==='right'?' sel':'');
+ for(const [id,c] of [['bL','left'],['bT','tie'],['bR','right']])document.getElementById(id).className=s.choice===c?'on':'';
+ document.getElementById('memo').value=s.memo||'';
+ const n=P.filter(x=>S[x.pair_id]&&S[x.pair_id].choice).length;
+ document.getElementById('prog').textContent=`${n}/${P.length} 완료`+(n===P.length?' → 결과 내려받기':'');
+ document.getElementById('nav').innerHTML=P.map((x,k)=>`<span class="${S[x.pair_id]&&S[x.pair_id].choice?'done':''}${k===i?' cur':''}" onclick="go(${k})">${k+1}</span>`).join('')}
+function go(k){i=k;show()}
+function pick(c){const id=P[i].pair_id;S[id]={...(S[id]||{}),choice:c,at:new Date().toISOString()};save();if(i<P.length-1)i++;show()}
+function memo(){const id=P[i].pair_id;S[id]={...(S[id]||{}),memo:document.getElementById('memo').value};save()}
+function download(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({tag:TAG,choices:S},null,1)],{type:'application/json'}));a.download=`blind_${TAG}.json`;a.click()}
+document.addEventListener('keydown',e=>{if(e.target.tagName==='TEXTAREA')return;if(e.key==='ArrowLeft')pick('left');if(e.key==='ArrowRight')pick('right');if(e.key==='ArrowDown')pick('tie')});
+show();
+</script></body></html>

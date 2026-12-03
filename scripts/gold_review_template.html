@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>정답 Markdown 대조</title>
+<style>
+body{margin:0;font-family:-apple-system,"Apple SD Gothic Neo",sans-serif;font-size:14px;color:#1d1d1f}
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid #ddd;padding:8px 14px;display:flex;gap:10px;align-items:center;z-index:2}
+header b{font-size:15px} .dots{display:flex;gap:3px;flex-wrap:wrap;flex:1}
+.dot{width:18px;height:18px;border-radius:4px;border:1px solid #bbb;font-size:10px;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.dot.ok{background:#2e7d32;color:#fff;border-color:#2e7d32}.dot.wrong{background:#c62828;color:#fff;border-color:#c62828}.dot.cur{outline:2px solid #1565c0}
+main{display:grid;grid-template-columns:1fr 1fr;gap:0;height:calc(100vh - 118px)}
+.pane{overflow:auto;padding:12px}.img img{width:100%;border:1px solid #ccc}
+.draft table{border-collapse:collapse;margin:8px 0;font-size:13px}.draft td,.draft th{border:1px solid #999;padding:3px 6px;vertical-align:top}
+.draft th{background:#f2f2f2}.draft td:empty{background:#fafafa}.draft p{margin:6px 0;line-height:1.5}
+.note{background:#fff8e1;border:1px solid #ffe082;padding:6px 8px;margin-bottom:8px;border-radius:4px}
+footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #ddd;padding:8px 14px;display:flex;gap:8px;align-items:center}
+button{font-size:14px;padding:7px 14px;border-radius:6px;border:1px solid #aaa;background:#fff;cursor:pointer}
+button.ok{background:#2e7d32;color:#fff;border-color:#2e7d32}button.wrong{background:#c62828;color:#fff;border-color:#c62828}
+input{flex:1;font-size:14px;padding:7px;border:1px solid #aaa;border-radius:6px} pre{white-space:pre-wrap;font-size:12px;background:#f7f7f7;padding:8px}
+</style></head><body>
+<header><b id="title"></b><span id="count"></span><div class="dots" id="dots"></div></header>
+<main><div class="pane img"><img id="img"></div>
+<div class="pane draft"><div class="note" id="note"></div><div id="draft"></div>
+<details><summary>Markdown 원문 보기</summary><pre id="md"></pre></details></div></main>
+<footer><button onclick="go(-1)">← 이전</button>
+<button class="ok" onclick="mark('ok')">맞음 (Y)</button><button class="wrong" onclick="mark('wrong')">틀림 (N)</button>
+<input id="memo" placeholder="틀린 곳 메모(예: 3행 금액 25,000 → 35,000)" oninput="saveMemo()">
+<button onclick="go(1)">다음 →</button><button onclick="download()">결과 내려받기</button></footer>
+<script>
+const PAGES=__PAGES__;
+const KEY=(document.title.includes('v2')?'gold-review-v2':'gold-review-v1');let R={};try{R=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+let i=0;
+function persist(){try{localStorage.setItem(KEY,JSON.stringify(R))}catch(e){}}
+function render(){const p=PAGES[i];
+ document.getElementById('title').textContent=`${i+1}/${PAGES.length} · ${p.ext.toUpperCase()} · ${p.org} ${p.title} · ${p.page}쪽`;
+ document.getElementById('img').src=p.img;document.getElementById('draft').innerHTML=p.html;
+ document.getElementById('md').textContent=p.md;const n=document.getElementById('note');
+ n.textContent=p.note?('확인 포인트: '+p.note):'';n.style.display=p.note?'block':'none';
+ document.getElementById('memo').value=(R[p.key]||{}).memo||'';
+ const done=Object.values(R).filter(v=>v.verdict).length;document.getElementById('count').textContent=`표시 ${done}/${PAGES.length}`;
+ document.getElementById('dots').innerHTML=PAGES.map((q,j)=>`<div class="dot ${(R[q.key]||{}).verdict||''} ${j===i?'cur':''}" onclick="i=${j};render()">${j+1}</div>`).join('');
+ document.querySelectorAll('.pane').forEach(e=>e.scrollTop=0);}
+function mark(v){const p=PAGES[i];R[p.key]={...(R[p.key]||{}),verdict:v,memo:document.getElementById('memo').value};persist();
+ if(v==='ok'&&i<PAGES.length-1)i++;render();
+ if(PAGES.every(q=>(R[q.key]||{}).verdict)&&!window._asked){window._asked=true;
+  document.getElementById('count').innerHTML='<b style="color:#c62828">모두 표시함 → 결과 내려받기를 누르세요</b>';}}
+function saveMemo(){const p=PAGES[i];R[p.key]={...(R[p.key]||{}),memo:document.getElementById('memo').value};persist();}
+function go(d){i=Math.max(0,Math.min(PAGES.length-1,i+d));render();}
+function download(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(R,null,1)],{type:'application/json'}));a.download=(document.title.includes('v2')?'review_v2.json':'review.json');a.click();}
+document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;
+ if(e.key==='y'||e.key==='Y')mark('ok');if(e.key==='n'||e.key==='N'){mark('wrong');document.getElementById('memo').focus()}
+ if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1);});
+render();
+</script></body></html>

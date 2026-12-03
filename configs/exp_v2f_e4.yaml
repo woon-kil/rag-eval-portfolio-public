@@ -1,0 +1,11 @@
+# E4' 코퍼스 v2f: v2e에서 옛 판 1건·개정문 1건을 뺀 250문서(I-082, P-013). 설정은 E4 그대로.
+extends: exp_v2e_e4.yaml
+name: E4'
+notes: E4 설정, v2 코퍼스(옛 판·개정문 정리)
+corpus:
+  docs: data/manifests/corpus_v2f.txt
+# 평가셋 v2(P6 잠금, 267문항). 원문 줄이 있어 커밋하지 않는 파일이라 잠금 파일을 따로 지정한다.
+evalset:
+  path: data/v2/work/evalset/evalset_v2.jsonl
+  lock: data/evalset/evalset_v2.lock.json
+  version: evalset-v2

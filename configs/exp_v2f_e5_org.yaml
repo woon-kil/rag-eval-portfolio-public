@@ -1,0 +1,6 @@
+# E5-a(P7): E4' + 기관 필터(질문에서 기관을 알아내 그 기관 문서만 검색). 다른 설정은 E4' 그대로.
+extends: exp_v2f_e4.yaml
+name: E5-org
+notes: E4' + 기관 필터(orgs.OrgFilterRetriever)
+retrieval:
+  org_filter: {enabled: true}

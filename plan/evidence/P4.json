@@ -1,0 +1,24 @@
+{
+ "phase": "P4",
+ "collected_at": "2026-11-28",
+ "items": [
+  {
+   "criterion": "test 셋은 최종 설정으로 1회만 실행, 결과표에 신뢰구간 포함",
+   "met": true,
+   "measured": "최종 설정 E4로 test 116문항 1회 실행(사람 승인 R-098, 8cc77fb): 검색 Recall@5 0.951 [0.912, 0.990](n 102), MRR@10 0.875; 생성 정확성 점수 0.935 [0.892, 0.974](n 116, LLM 채점·하한), 근거 충실 0.974. dev 신뢰구간 안(과적합 흔적 없음). 채점 비용 $0.362(견적 $0.36)",
+   "source": "plan/evidence/P4_test.md · results/05f82f633b3b_test · results/gen/judge/f2dfa3198e47"
+  },
+  {
+   "criterion": "데모 답변에 출처(문서·페이지) 표시",
+   "met": true,
+   "measured": "https://rag-demo.koraiagent.com 공개(P620). 모든 답에 기관·규정명·조문 위치·원문 링크, PDF는 페이지(78청크 중 77, pypdf 대조 가능한 41/41 일치). HWP/HWPX는 페이지가 없어 조문 위치로 표시(사람 결정 R-102). 검색 상위 5가 E4 측정과 174/174 같음",
+   "source": "plan/evidence/P4_demo.md · V94"
+  },
+  {
+   "criterion": "깨끗한 환경에서 README만 보고 make eval 재현 1회 성공",
+   "met": true,
+   "measured": "P620 새 clone(dce97f3)·새 venv·분리 DB(5433)로 README 1~6단계 실행, 3회차 성공(약 22분). Recall@5 0.9598 [0.931, 0.9885]·MRR@10 0.8762 = 기존 E4 dev, retrieval.jsonl 바이트 단위 동일(문항별 상위 10 청크 174/174). 1·2회차에서 결함 2건 발견·수정(I-060, I-062). 모델은 기존 캐시 사용(R-101), 의존성은 이후 Linux 잠금 파일로 고정(I-061 해결, V96: 새 clone 잠금 설치에서도 결과 바이트 동일)",
+   "source": "plan/evidence/P4_repro.md · V91·V92 · results/a4cbf0f4fa88_dev(기존)"
+  }
+ ]
+}

@@ -1,0 +1,3971 @@
+{
+ "protocol": "plan/evidence/P5_org_selection_protocol.md",
+ "population": 100,
+ "eligible": 17,
+ "selected": [
+  "대한적십자사",
+  "한국교육과정평가원",
+  "한국토지주택공사",
+  "국립공원공단",
+  "한국여성과학기술인육성재단",
+  "한국농어촌공사",
+  "한국문화예술위원회",
+  "한국기상산업기술원",
+  "한국고용노동교육원",
+  "코레일로지스(주)",
+  "한국수산자원공단",
+  "한국어촌어항공단",
+  "한국디자인진흥원",
+  "코레일네트웍스㈜",
+  "한국지능정보사회진흥원",
+  "국가철도공단",
+  "공간정보품질관리원",
+  "한국환경공단",
+  "한식진흥원",
+  "한국철도공사"
+ ],
+ "second_population_needed": true,
+ "second_population": 105,
+ "second_eligible": 3,
+ "rows": [
+  {
+   "org": "(재)연구개발특구진흥재단",
+   "n_pub": 0,
+   "n_all": 6,
+   "refs": 9,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "교육규정",
+    "기록규정",
+    "분리발주규정",
+    "실태조사규정",
+    "안전관리규정",
+    "인사규정",
+    "취업규정",
+    "표준안작업전규정",
+    "표준작업안전규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "88관광개발",
+   "n_pub": 0,
+   "n_all": 6,
+   "refs": 1,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "표준안전작업규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "강원대학교치과병원",
+   "n_pub": 0,
+   "n_all": 4,
+   "refs": 1,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "안전보건규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "강원랜드",
+   "n_pub": 2,
+   "n_all": 14,
+   "refs": 3,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "부정청탁및금품등수수의신고사무처리규정",
+    "비정규직운영규정",
+    "취업규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "건강보험심사평가원",
+   "n_pub": 7,
+   "n_all": 33,
+   "refs": 10,
+   "refs_public": 3,
+   "R": 0.3,
+   "ref_names": [
+    "공무국외출장규정",
+    "기록물관리규정",
+    "여비지급규정",
+    "운영직관리규정",
+    "인사규정",
+    "인사규정시행규정",
+    "임원직무청렴계약운영규정",
+    "자체예산편성규정",
+    "진료심사평가위원회운영규정",
+    "해외근무운영규정"
+   ],
+   "ref_hits": [
+    "기록물관리규정",
+    "인사규정",
+    "진료심사평가위원회운영규정"
+   ],
+   "eligible": false
+  },
+  {
+   "org": "경북대학교치과병원",
+   "n_pub": 0,
+   "n_all": 6,
+   "refs": 1,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "안전관리보건규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "경상국립대학교병원",
+   "n_pub": 0,
+   "n_all": 7,
+   "refs": 2,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "안전보건규정",
+    "취업규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "고용노동부",
+   "n_pub": 0,
+   "n_all": 0,
+   "refs": 0,
+   "refs_public": 0,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "공간정보품질관리원",
+   "n_pub": 12,
+   "n_all": 33,
+   "refs": 2,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "계약운영규정",
+    "보수규정"
+   ],
+   "ref_hits": [],
+   "eligible": true
+  },
+  {
+   "org": "공무원연금공단",
+   "n_pub": 5,
+   "n_all": 16,
+   "refs": 21,
+   "refs_public": 3,
+   "R": 0.1429,
+   "ref_names": [
+    "감사규정",
+    "계약규정",
+    "규정관리규정",
+    "금융자산운용규정",
+    "기금예산편성규정",
+    "문서규정",
+    "물품관리규정",
+    "보수규정",
+    "복무규정",
+    "부동산운영규정",
+    "사업장위험성평가에관한규정",
+    "안전관리규정",
+    "안전보건규정",
+    "예산안편성규정",
+    "예산집행규정",
+    "인사규정",
+    "자체결산규정",
+    "재정보증규칙,계약심의위원회규칙및회계처리규정",
+    "취업규정",
+    "회계규정",
+    "회계처리규정"
+   ],
+   "ref_hits": [
+    "감사규정",
+    "인사규정",
+    "회계규정"
+   ],
+   "eligible": false
+  },
+  {
+   "org": "공정거래위원회",
+   "n_pub": 0,
+   "n_all": 0,
+   "refs": 0,
+   "refs_public": 0,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "관세청",
+   "n_pub": 0,
+   "n_all": 0,
+   "refs": 0,
+   "refs_public": 0,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "국가보훈부",
+   "n_pub": 0,
+   "n_all": 0,
+   "refs": 1,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "예산및기금운용계획집행규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "국가철도공단",
+   "n_pub": 8,
+   "n_all": 54,
+   "refs": 11,
+   "refs_public": 3,
+   "R": 0.2727,
+   "ref_names": [
+    "건축시설물유지보수규정",
+    "건축시설물유지보수시행규정",
+    "복지후생규정",
+    "사무관리규정",
+    "예산운용규정",
+    "예산편성규정",
+    "유지보수규정",
+    "인사규정",
+    "직무관리규정",
+    "철도시설유지보수관리규정",
+    "회계사무규정"
+   ],
+   "ref_hits": [
+    "건축시설물유지보수규정",
+    "복지후생규정",
+    "인사규정"
+   ],
+   "eligible": true
+  },
+  {
+   "org": "국가평생교육진흥원",
+   "n_pub": 0,
+   "n_all": 14,
+   "refs": 2,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "인사규정",
+    "정보보안규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "국립공원공단",
+   "n_pub": 15,
+   "n_all": 64,
+   "refs": 1,
+   "refs_public": 1,
+   "R": 1.0,
+   "ref_names": [
+    "인사규정"
+   ],
+   "ref_hits": [
+    "인사규정"
+   ],
+   "eligible": true,
+   "fmt": 2
+  },
+  {
+   "org": "국립낙동강생물자원관",
+   "n_pub": 0,
+   "n_all": 6,
+   "refs": 4,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "사업장위험성평가에관한규정",
+    "안전관리규정",
+    "안전보건관리전문기관및재해예방전문지도기관관리규정",
+    "안전보건규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "국립박물관문화재단",
+   "n_pub": 0,
+   "n_all": 3,
+   "refs": 3,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "국립중앙박물관안전관리규정",
+    "문서규정",
+    "취업규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "국립생태원",
+   "n_pub": 3,
+   "n_all": 15,
+   "refs": 11,
+   "refs_public": 1,
+   "R": 0.0909,
+   "ref_names": [
+    "감사사무처리규정",
+    "부패영향평가업무운영규정",
+    "안전관리규정",
+    "안전보건규정",
+    "연구실안전관리규정",
+    "외주업체안전관리규정",
+    "인사규정",
+    "중소기업범위및확인에관한규정",
+    "진단용방사선발생장치의안전관리에관한규정",
+    "취업규정",
+    "회계규정"
+   ],
+   "ref_hits": [
+    "회계규정"
+   ],
+   "eligible": false
+  },
+  {
+   "org": "국립암센터",
+   "n_pub": 0,
+   "n_all": 7,
+   "refs": 1,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "복무규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "국립중앙의료원",
+   "n_pub": 0,
+   "n_all": 5,
+   "refs": 4,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "복무규정",
+    "안전보건규정",
+    "인사규정",
+    "취업규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "국립항공박물관",
+   "n_pub": 0,
+   "n_all": 6,
+   "refs": 2,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "인사규정",
+    "취업규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "국립해양생물자원관",
+   "n_pub": 0,
+   "n_all": 8,
+   "refs": 3,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "사업장위험성평가에관한규정",
+    "안전보건규정",
+    "취업규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "국립호남권생물자원관",
+   "n_pub": 0,
+   "n_all": 7,
+   "refs": 3,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "안전보건규정",
+    "취업규정",
+    "표준안전작업규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "국민건강보험공단",
+   "n_pub": 3,
+   "n_all": 12,
+   "refs": 11,
+   "refs_public": 1,
+   "R": 0.0909,
+   "ref_names": [
+    "건강보험증부정사용신고포상금지급규정",
+    "공직후보자등에관한정보의수집및관리에관한규정",
+    "부당청구보조기기판매업자신고포상금지급규정",
+    "부당청구요양기관신고포상금지급규정",
+    "부당청구장기요양기관신고및포상금지급에관한규정",
+    "부당청구준요양기관신고포상금지급규정",
+    "안전관리규정",
+    "의이해충돌방지제도운영규정",
+    "인사규정",
+    "장기요양규정",
+    "징수이사추천위원회운영규정"
+   ],
+   "ref_hits": [
+    "의이해충돌방지제도운영규정"
+   ],
+   "eligible": false
+  },
+  {
+   "org": "국민연금공단",
+   "n_pub": 1,
+   "n_all": 8,
+   "refs": 1,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "감사규정시행규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "국방기술품질원",
+   "n_pub": 0,
+   "n_all": 11,
+   "refs": 6,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "고압가스안전관리규정",
+    "보수규정",
+    "손망실처리규정",
+    "안전보건규정",
+    "징계규정",
+    "취업규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "국방전직교육원",
+   "n_pub": 0,
+   "n_all": 4,
+   "refs": 1,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "취업규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "국제방송교류재단",
+   "n_pub": 0,
+   "n_all": 6,
+   "refs": 2,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "인사규정",
+    "취업규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "국토교통부",
+   "n_pub": 0,
+   "n_all": 0,
+   "refs": 0,
+   "refs_public": 0,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "국토안전관리원",
+   "n_pub": 2,
+   "n_all": 13,
+   "refs": 6,
+   "refs_public": 2,
+   "R": 0.3333,
+   "ref_names": [
+    "계약사무규정",
+    "국토안전자문위원회규정",
+    "기술개발제품시범구매제도관리규정",
+    "예산편성규정",
+    "예산회계규정",
+    "정보공개규정"
+   ],
+   "ref_hits": [
+    "예산회계규정",
+    "정보공개규정"
+   ],
+   "eligible": false
+  },
+  {
+   "org": "근로복지공단",
+   "n_pub": 2,
+   "n_all": 34,
+   "refs": 6,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "경영공시운영규정",
+    "권한위임전결규정",
+    "예산편성규정",
+    "의료기관회계기준규정",
+    "인사규정",
+    "자산관리규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "금융감독원",
+   "n_pub": 0,
+   "n_all": 0,
+   "refs": 1,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "금융투자업규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "기획예산처",
+   "n_pub": 0,
+   "n_all": 0,
+   "refs": 0,
+   "refs_public": 0,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "기후에너지환경부",
+   "n_pub": 0,
+   "n_all": 0,
+   "refs": 0,
+   "refs_public": 0,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "농림축산식품부",
+   "n_pub": 0,
+   "n_all": 0,
+   "refs": 0,
+   "refs_public": 0,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "농촌진흥청",
+   "n_pub": 0,
+   "n_all": 0,
+   "refs": 0,
+   "refs_public": 0,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "대한무역투자진흥공사",
+   "n_pub": 1,
+   "n_all": 12,
+   "refs": 2,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "물품수급관리계획작성규정",
+    "회계기준시행규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "대한석탄공사",
+   "n_pub": 3,
+   "n_all": 13,
+   "refs": 6,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "감사규정",
+    "경영심의위원회운영규정",
+    "문서규정",
+    "회계규정",
+    "회계사무규정",
+    "회계처리규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "대한적십자사",
+   "n_pub": 26,
+   "n_all": 77,
+   "refs": 2,
+   "refs_public": 2,
+   "R": 1.0,
+   "ref_names": [
+    "민원사무처리시행규정",
+    "재산관리시행규정"
+   ],
+   "ref_hits": [
+    "민원사무처리시행규정",
+    "재산관리시행규정"
+   ],
+   "eligible": true
+  },
+  {
+   "org": "대한체육회",
+   "n_pub": 0,
+   "n_all": 33,
+   "refs": 1,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "회계규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "문화체육관광부",
+   "n_pub": 0,
+   "n_all": 0,
+   "refs": 0,
+   "refs_public": 0,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "방위사업청",
+   "n_pub": 0,
+   "n_all": 0,
+   "refs": 0,
+   "refs_public": 0,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "법무부",
+   "n_pub": 0,
+   "n_all": 0,
+   "refs": 0,
+   "refs_public": 0,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "보건복지부",
+   "n_pub": 0,
+   "n_all": 0,
+   "refs": 0,
+   "refs_public": 0,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "부산항만공사",
+   "n_pub": 0,
+   "n_all": 12,
+   "refs": 2,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "건설공사검사업무규정",
+    "건설공사사업관리방식검토기준및업무수행규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "성평등가족부",
+   "n_pub": 0,
+   "n_all": 0,
+   "refs": 0,
+   "refs_public": 0,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "소상공인시장진흥공단",
+   "n_pub": 4,
+   "n_all": 28,
+   "refs": 4,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "보안규정",
+    "보안업무규정",
+    "보안업무규정시행규정",
+    "정보시스템저장매체불용처리규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "신용보증기금",
+   "n_pub": 2,
+   "n_all": 11,
+   "refs": 0,
+   "refs_public": 0,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "여수광양항만공사",
+   "n_pub": 7,
+   "n_all": 17,
+   "refs": 0,
+   "refs_public": 0,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "예금보험공사",
+   "n_pub": 2,
+   "n_all": 19,
+   "refs": 11,
+   "refs_public": 3,
+   "R": 0.2727,
+   "ref_names": [
+    "개인성과관리시행규정",
+    "계약규정",
+    "공직자이해충돌방지제도운영규정",
+    "보험금지급규정",
+    "보험료및특별기여금등의납부에관한규정시행규정",
+    "예산편성규정",
+    "의이해충돌방지제도운영규정",
+    "인사관리규정시행규정",
+    "자산관리및계약규정",
+    "회계규정",
+    "회계규정시행규정"
+   ],
+   "ref_hits": [
+    "보험료및특별기여금등의납부에관한규정시행규정",
+    "자산관리및계약규정",
+    "회계규정"
+   ],
+   "eligible": false
+  },
+  {
+   "org": "예술의전당",
+   "n_pub": 4,
+   "n_all": 13,
+   "refs": 6,
+   "refs_public": 2,
+   "R": 0.3333,
+   "ref_names": [
+    "문서규정",
+    "여비규정",
+    "여비지급규정",
+    "인사관리규정",
+    "일반직취업규정",
+    "취업규정"
+   ],
+   "ref_hits": [
+    "문서규정",
+    "일반직취업규정"
+   ],
+   "eligible": false
+  },
+  {
+   "org": "인천국제공항공사",
+   "n_pub": 3,
+   "n_all": 28,
+   "refs": 9,
+   "refs_public": 5,
+   "R": 0.5556,
+   "ref_names": [
+    "감사규정",
+    "감사운영규정",
+    "감사위원회운영규정",
+    "건축물공간및임대관리규정",
+    "공항시설사용료징수규정",
+    "권한관리규정",
+    "자재관리규정",
+    "정보공개규정",
+    "차량관리규정"
+   ],
+   "ref_hits": [
+    "감사규정",
+    "감사위원회운영규정",
+    "건축물공간및임대관리규정",
+    "정보공개규정",
+    "차량관리규정"
+   ],
+   "eligible": false
+  },
+  {
+   "org": "재외동포청",
+   "n_pub": 0,
+   "n_all": 0,
+   "refs": 0,
+   "refs_public": 0,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "재외동포협력센터",
+   "n_pub": 7,
+   "n_all": 17,
+   "refs": 1,
+   "refs_public": 1,
+   "R": 1.0,
+   "ref_names": [
+    "보수규정"
+   ],
+   "ref_hits": [
+    "보수규정"
+   ],
+   "eligible": false
+  },
+  {
+   "org": "재정경제부",
+   "n_pub": 0,
+   "n_all": 0,
+   "refs": 0,
+   "refs_public": 0,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "제주국제자유도시개발센터",
+   "n_pub": 3,
+   "n_all": 20,
+   "refs": 2,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "개인정보처리방침작성규정",
+    "권한관리규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "조달청",
+   "n_pub": 0,
+   "n_all": 0,
+   "refs": 0,
+   "refs_public": 0,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "주식회사 공영홈쇼핑",
+   "n_pub": 2,
+   "n_all": 14,
+   "refs": 0,
+   "refs_public": 0,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "중소벤처기업진흥공단",
+   "n_pub": 3,
+   "n_all": 18,
+   "refs": 4,
+   "refs_public": 1,
+   "R": 0.25,
+   "ref_names": [
+    "계약사무처리규정",
+    "기록관운영규정",
+    "수수료및수당지급규정",
+    "여비규정"
+   ],
+   "ref_hits": [
+    "계약사무처리규정"
+   ],
+   "eligible": false
+  },
+  {
+   "org": "지식재산처",
+   "n_pub": 0,
+   "n_all": 0,
+   "refs": 0,
+   "refs_public": 0,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "축산물품질평가원",
+   "n_pub": 2,
+   "n_all": 10,
+   "refs": 1,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "산업안전보건위원회운영규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "코레일네트웍스㈜",
+   "n_pub": 9,
+   "n_all": 14,
+   "refs": 13,
+   "refs_public": 5,
+   "R": 0.3846,
+   "ref_names": [
+    "계약업무처리규정",
+    "관리운영규정",
+    "미수채권관리규정",
+    "보관금관리규정",
+    "보수규정",
+    "보수규정시행규정",
+    "안전보건관리규정",
+    "예산성과금운영규정",
+    "인사규정",
+    "정보공개규정",
+    "차량유지비지원규정",
+    "취업규정",
+    "후생복지규정"
+   ],
+   "ref_hits": [
+    "보수규정",
+    "안전보건관리규정",
+    "인사규정",
+    "취업규정",
+    "후생복지규정"
+   ],
+   "eligible": true
+  },
+  {
+   "org": "코레일로지스(주)",
+   "n_pub": 10,
+   "n_all": 34,
+   "refs": 14,
+   "refs_public": 9,
+   "R": 0.6429,
+   "ref_names": [
+    "교육훈련규정",
+    "급여규정",
+    "급여규정시행규정",
+    "노사협의회규정",
+    "복무규정",
+    "여비지급규정",
+    "인사규정",
+    "인사규정시행규정",
+    "임원보수규정",
+    "직무관련범죄자체고발규정",
+    "징계규정",
+    "채용규정",
+    "취업규정",
+    "평정규정"
+   ],
+   "ref_hits": [
+    "급여규정",
+    "급여규정시행규정",
+    "노사협의회규정",
+    "인사규정",
+    "인사규정시행규정",
+    "직무관련범죄자체고발규정",
+    "징계규정",
+    "채용규정",
+    "취업규정"
+   ],
+   "eligible": true
+  },
+  {
+   "org": "통일부",
+   "n_pub": 0,
+   "n_all": 0,
+   "refs": 0,
+   "refs_public": 0,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "한국가스안전공사",
+   "n_pub": 3,
+   "n_all": 22,
+   "refs": 7,
+   "refs_public": 1,
+   "R": 0.1429,
+   "ref_names": [
+    "보수규정",
+    "복리후생관리규정",
+    "안전보건관리규정",
+    "여비규정",
+    "인사규정",
+    "초과근무운영규정",
+    "해외출장관리규정"
+   ],
+   "ref_hits": [
+    "안전보건관리규정"
+   ],
+   "eligible": false
+  },
+  {
+   "org": "한국건강증진개발원",
+   "n_pub": 1,
+   "n_all": 11,
+   "refs": 1,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "권한관리규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "한국고용노동교육원",
+   "n_pub": 18,
+   "n_all": 53,
+   "refs": 3,
+   "refs_public": 2,
+   "R": 0.6667,
+   "ref_names": [
+    "복무규정",
+    "영상정보처리기기설치•운영규정",
+    "인사규정"
+   ],
+   "ref_hits": [
+    "복무규정",
+    "인사규정"
+   ],
+   "eligible": true
+  },
+  {
+   "org": "한국고용정보원",
+   "n_pub": 4,
+   "n_all": 26,
+   "refs": 5,
+   "refs_public": 1,
+   "R": 0.2,
+   "ref_names": [
+    "보안업무규정",
+    "보안업무규정시행규정",
+    "영상정보처리기기운영관리규정",
+    "정보보안기본규정",
+    "정보시스템보안관리규정"
+   ],
+   "ref_hits": [
+    "영상정보처리기기운영관리규정"
+   ],
+   "eligible": false
+  },
+  {
+   "org": "한국광해광업공단",
+   "n_pub": 2,
+   "n_all": 23,
+   "refs": 4,
+   "refs_public": 1,
+   "R": 0.25,
+   "ref_names": [
+    "KOMIR임직원의이해충돌방지제도운영규정",
+    "광해방지사업적격심사세부기준에관한시행규정",
+    "도급사업안전보건관리규정",
+    "수수료지급업무규정"
+   ],
+   "ref_hits": [
+    "KOMIR임직원의이해충돌방지제도운영규정"
+   ],
+   "eligible": false
+  },
+  {
+   "org": "한국교육과정평가원",
+   "n_pub": 21,
+   "n_all": 53,
+   "refs": 4,
+   "refs_public": 4,
+   "R": 1.0,
+   "ref_names": [
+    "보수규정",
+    "복무규정",
+    "원규관리규정",
+    "인사규정"
+   ],
+   "ref_hits": [
+    "보수규정",
+    "복무규정",
+    "원규관리규정",
+    "인사규정"
+   ],
+   "eligible": true
+  },
+  {
+   "org": "한국교통안전공단",
+   "n_pub": 6,
+   "n_all": 51,
+   "refs": 14,
+   "refs_public": 7,
+   "R": 0.5,
+   "ref_names": [
+    "감사규정",
+    "감사원규정",
+    "개인정보보호위원회표준개인정보보호규정",
+    "계약규정",
+    "보수규정",
+    "보안업무규정",
+    "사내벤처운영규정",
+    "실무직근로자및기간제근로자관리규정",
+    "예산회계규정",
+    "용역업무수탁에관한규정",
+    "인사관리규정",
+    "인사규정",
+    "채용업무처리규정",
+    "취업규정"
+   ],
+   "ref_hits": [
+    "감사규정",
+    "보수규정",
+    "실무직근로자및기간제근로자관리규정",
+    "예산회계규정",
+    "인사관리규정",
+    "인사규정",
+    "취업규정"
+   ],
+   "eligible": false
+  },
+  {
+   "org": "한국국제협력단",
+   "n_pub": 2,
+   "n_all": 39,
+   "refs": 1,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "보안업무규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "한국국토정보공사",
+   "n_pub": 0,
+   "n_all": 14,
+   "refs": 15,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "가명정보결합전문기관운영규정",
+    "감사원규정",
+    "개인정보보호규정",
+    "공간정보보안업무규정",
+    "공간정보업무규정",
+    "기록물관리규정",
+    "기본분류규정",
+    "디지털트윈플랫폼운영규정",
+    "문서규정",
+    "보안관리규정",
+    "보안업무규정",
+    "보안업무규정시행규정",
+    "비밀세부분류규정",
+    "정보보안업무규정",
+    "지적측량업무규정시행규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "한국기상산업기술원",
+   "n_pub": 18,
+   "n_all": 58,
+   "refs": 13,
+   "refs_public": 9,
+   "R": 0.6923,
+   "ref_names": [
+    "계약직직원등운영규정",
+    "공무직관리규정",
+    "근무성적평정규정",
+    "기록관리규정",
+    "보수규정",
+    "복무규정",
+    "예산집행규정",
+    "예산편성규정",
+    "인사규정",
+    "직무분장규정",
+    "직인관리규정",
+    "징계규정",
+    "해외사무소운영규정"
+   ],
+   "ref_hits": [
+    "계약직직원등운영규정",
+    "공무직관리규정",
+    "근무성적평정규정",
+    "기록관리규정",
+    "복무규정",
+    "인사규정",
+    "직무분장규정",
+    "징계규정",
+    "해외사무소운영규정"
+   ],
+   "eligible": true
+  },
+  {
+   "org": "한국나노기술원",
+   "n_pub": 1,
+   "n_all": 7,
+   "refs": 1,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "정원규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "한국농어촌공사",
+   "n_pub": 18,
+   "n_all": 52,
+   "refs": 6,
+   "refs_public": 5,
+   "R": 0.8333,
+   "ref_names": [
+    "사내벤처운영규정",
+    "인사규정",
+    "인재육성규정",
+    "지식제안규정",
+    "채용관리규정",
+    "취업규정"
+   ],
+   "ref_hits": [
+    "인사규정",
+    "인재육성규정",
+    "지식제안규정",
+    "채용관리규정",
+    "취업규정"
+   ],
+   "eligible": true
+  },
+  {
+   "org": "한국도로공사",
+   "n_pub": 2,
+   "n_all": 18,
+   "refs": 0,
+   "refs_public": 0,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "한국도로교통공단",
+   "n_pub": 4,
+   "n_all": 23,
+   "refs": 3,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "보수규정",
+    "인사규정",
+    "임시고용원규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "한국디자인진흥원",
+   "n_pub": 12,
+   "n_all": 42,
+   "refs": 5,
+   "refs_public": 3,
+   "R": 0.6,
+   "ref_names": [
+    "보수규정",
+    "복무규정",
+    "예산편성규정",
+    "인사규정",
+    "해외사무소운영규정"
+   ],
+   "ref_hits": [
+    "보수규정",
+    "인사규정",
+    "해외사무소운영규정"
+   ],
+   "eligible": true
+  },
+  {
+   "org": "한국마사회",
+   "n_pub": 2,
+   "n_all": 9,
+   "refs": 3,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "문서규정",
+    "예산관리규정",
+    "취업규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "한국문화예술위원회",
+   "n_pub": 20,
+   "n_all": 127,
+   "refs": 7,
+   "refs_public": 5,
+   "R": 0.7143,
+   "ref_names": [
+    "감사원규정",
+    "교육훈련규정",
+    "보수규정",
+    "보안업무규정",
+    "복무규정",
+    "사무처운영규정",
+    "적극행정운영규정"
+   ],
+   "ref_hits": [
+    "교육훈련규정",
+    "보수규정",
+    "보안업무규정",
+    "복무규정",
+    "사무처운영규정"
+   ],
+   "eligible": true
+  },
+  {
+   "org": "한국사회보장정보원",
+   "n_pub": 3,
+   "n_all": 14,
+   "refs": 3,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "감사규정시행규정",
+    "계약사무규정",
+    "조달청내자구매업무처리규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "한국산림복지진흥원",
+   "n_pub": 3,
+   "n_all": 13,
+   "refs": 3,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "건설공사안전관리업무수행규정",
+    "계약사무규정",
+    "도급사업안전관리규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "한국산업안전보건공단",
+   "n_pub": 2,
+   "n_all": 14,
+   "refs": 4,
+   "refs_public": 1,
+   "R": 0.25,
+   "ref_names": [
+    "공공구매규정",
+    "조달청입찰참가자격등록규정",
+    "회계규정",
+    "회계사무규정"
+   ],
+   "ref_hits": [
+    "회계규정"
+   ],
+   "eligible": false
+  },
+  {
+   "org": "한국산업은행",
+   "n_pub": 1,
+   "n_all": 14,
+   "refs": 0,
+   "refs_public": 0,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "한국석유관리원",
+   "n_pub": 2,
+   "n_all": 25,
+   "refs": 1,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "여비규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "한국소비자원",
+   "n_pub": 3,
+   "n_all": 18,
+   "refs": 2,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "계약사무규정",
+    "안전관리계약특수조건시행규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "한국수산자원공단",
+   "n_pub": 24,
+   "n_all": 90,
+   "refs": 5,
+   "refs_public": 3,
+   "R": 0.6,
+   "ref_names": [
+    "기록물관리규정",
+    "보안업무취급규정",
+    "실무직근로자등운영규정",
+    "인사규정",
+    "제안규정"
+   ],
+   "ref_hits": [
+    "기록물관리규정",
+    "실무직근로자등운영규정",
+    "인사규정"
+   ],
+   "eligible": true
+  },
+  {
+   "org": "한국어촌어항공단",
+   "n_pub": 21,
+   "n_all": 78,
+   "refs": 5,
+   "refs_public": 3,
+   "R": 0.6,
+   "ref_names": [
+    "계약규정",
+    "우선구매관리규정",
+    "자산관리규정",
+    "정기재물조사규정",
+    "회계규정"
+   ],
+   "ref_hits": [
+    "우선구매관리규정",
+    "자산관리규정",
+    "회계규정"
+   ],
+   "eligible": true
+  },
+  {
+   "org": "한국에너지공단",
+   "n_pub": 1,
+   "n_all": 33,
+   "refs": 0,
+   "refs_public": 0,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "한국여성과학기술인육성재단",
+   "n_pub": 15,
+   "n_all": 50,
+   "refs": 2,
+   "refs_public": 2,
+   "R": 1.0,
+   "ref_names": [
+    "복무규정",
+    "회계규정"
+   ],
+   "ref_hits": [
+    "복무규정",
+    "회계규정"
+   ],
+   "eligible": true,
+   "fmt": 1
+  },
+  {
+   "org": "한국영유아보육·교육진흥원",
+   "n_pub": 0,
+   "n_all": 6,
+   "refs": 1,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "인사규정시행규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "한국원자력안전기술원",
+   "n_pub": 1,
+   "n_all": 35,
+   "refs": 0,
+   "refs_public": 0,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "한국원자력안전재단",
+   "n_pub": 1,
+   "n_all": 26,
+   "refs": 2,
+   "refs_public": 0,
+   "R": 0.0,
+   "ref_names": [
+    "자금업무규정",
+    "자산운용규정"
+   ],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "한국지능정보사회진흥원",
+   "n_pub": 18,
+   "n_all": 92,
+   "refs": 14,
+   "refs_public": 4,
+   "R": 0.2857,
+   "ref_names": [
+    "USB메모리등휴대용저장매체보안관리규정",
+    "경조금지급규정",
+    "보안업무규정",
+    "보안업무규정시행규정",
+    "비밀세부분류규정",
+    "사이버안보업무규정",
+    "소프트웨어사업계약및관리감독에관한규정",
+    "암호모듈시험및검증규정",
+    "인사규정",
+    "자산관리규정",
+    "정보시스템저장매체불용처리규정",
+    "정보통신기기암호기술적용규정",
+    "징계규정",
+    "학자금지급규정"
+   ],
+   "ref_hits": [
+    "보안업무규정",
+    "인사규정",
+    "자산관리규정",
+    "징계규정"
+   ],
+   "eligible": true
+  },
+  {
+   "org": "한국토지주택공사",
+   "n_pub": 16,
+   "n_all": 68,
+   "refs": 3,
+   "refs_public": 3,
+   "R": 1.0,
+   "ref_names": [
+    "교육훈련규정",
+    "인사규정",
+    "취업규정"
+   ],
+   "ref_hits": [
+    "교육훈련규정",
+    "인사규정",
+    "취업규정"
+   ],
+   "eligible": true
+  },
+  {
+   "org": "한국항로표지기술원",
+   "n_pub": 3,
+   "n_all": 16,
+   "refs": 0,
+   "refs_public": 0,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "해양수산부",
+   "n_pub": 0,
+   "n_all": 0,
+   "refs": 0,
+   "refs_public": 0,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "행정안전부",
+   "n_pub": 0,
+   "n_all": 0,
+   "refs": 0,
+   "refs_public": 0,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false
+  },
+  {
+   "org": "국토교통과학기술진흥원",
+   "n_pub": 0,
+   "n_all": 7,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "국토연구원",
+   "n_pub": 0,
+   "n_all": 6,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "그랜드코리아레저(주)",
+   "n_pub": 0,
+   "n_all": 7,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "기초과학연구원",
+   "n_pub": 0,
+   "n_all": 6,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "농림수산식품교육문화정보원",
+   "n_pub": 0,
+   "n_all": 11,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "농림식품기술기획평가원",
+   "n_pub": 0,
+   "n_all": 7,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "대구경북과학기술원",
+   "n_pub": 1,
+   "n_all": 3,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "대구경북첨단의료산업진흥재단",
+   "n_pub": 0,
+   "n_all": 8,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "대한장애인체육회",
+   "n_pub": 0,
+   "n_all": 6,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "무역안보관리원",
+   "n_pub": 0,
+   "n_all": 7,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "부산대학교치과병원",
+   "n_pub": 0,
+   "n_all": 6,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "사립학교교직원연금공단",
+   "n_pub": 0,
+   "n_all": 3,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "새만금개발공사",
+   "n_pub": 2,
+   "n_all": 17,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "서민금융진흥원",
+   "n_pub": 1,
+   "n_all": 9,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "서울대학교치과병원",
+   "n_pub": 0,
+   "n_all": 13,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "세종학당재단",
+   "n_pub": 0,
+   "n_all": 6,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "시청자미디어재단",
+   "n_pub": 0,
+   "n_all": 8,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "오송첨단의료산업진흥재단",
+   "n_pub": 0,
+   "n_all": 7,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "우체국금융개발원",
+   "n_pub": 3,
+   "n_all": 14,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "우체국물류지원단",
+   "n_pub": 2,
+   "n_all": 14,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "우체국시설관리단",
+   "n_pub": 0,
+   "n_all": 7,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "의료기관평가인증원",
+   "n_pub": 1,
+   "n_all": 17,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "인천항만공사",
+   "n_pub": 1,
+   "n_all": 13,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "재단법인 한국장기조직기증원",
+   "n_pub": 0,
+   "n_all": 8,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "재단법인 한국특허정보원",
+   "n_pub": 0,
+   "n_all": 7,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "재단법인한국특허기술진흥원",
+   "n_pub": 0,
+   "n_all": 5,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "전남대학교병원",
+   "n_pub": 0,
+   "n_all": 6,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "전쟁기념사업회",
+   "n_pub": 0,
+   "n_all": 6,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "정보통신산업진흥원",
+   "n_pub": 0,
+   "n_all": 9,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "제주대학교병원",
+   "n_pub": 0,
+   "n_all": 6,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "주식회사 에스알",
+   "n_pub": 2,
+   "n_all": 6,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "주택관리공단",
+   "n_pub": 0,
+   "n_all": 6,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "중소기업은행",
+   "n_pub": 0,
+   "n_all": 7,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "창업진흥원",
+   "n_pub": 0,
+   "n_all": 8,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "충남대학교병원",
+   "n_pub": 0,
+   "n_all": 8,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "충북대학교병원",
+   "n_pub": 0,
+   "n_all": 3,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "칠곡경북대학교병원",
+   "n_pub": 0,
+   "n_all": 1,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "코레일관광개발(주)",
+   "n_pub": 0,
+   "n_all": 7,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "코레일테크(주)",
+   "n_pub": 0,
+   "n_all": 7,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "학교법인 한국기술교육대학교",
+   "n_pub": 0,
+   "n_all": 2,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국가스공사",
+   "n_pub": 0,
+   "n_all": 5,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국가스기술공사",
+   "n_pub": 1,
+   "n_all": 9,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국개발연구원",
+   "n_pub": 0,
+   "n_all": 6,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국공항공사",
+   "n_pub": 1,
+   "n_all": 10,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국교육학술정보원",
+   "n_pub": 0,
+   "n_all": 7,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국국방연구원",
+   "n_pub": 0,
+   "n_all": 6,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국국제보건의료재단",
+   "n_pub": 0,
+   "n_all": 7,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국기초과학지원연구원",
+   "n_pub": 0,
+   "n_all": 14,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국남동발전주식회사",
+   "n_pub": 2,
+   "n_all": 10,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국남부발전(주)",
+   "n_pub": 2,
+   "n_all": 11,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국노인인력개발원",
+   "n_pub": 5,
+   "n_all": 12,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국농수산식품유통공사",
+   "n_pub": 1,
+   "n_all": 10,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국농업기술진흥원",
+   "n_pub": 0,
+   "n_all": 9,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국동서발전 주식회사",
+   "n_pub": 2,
+   "n_all": 8,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국로봇산업진흥원",
+   "n_pub": 0,
+   "n_all": 6,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국발명진흥회",
+   "n_pub": 0,
+   "n_all": 7,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국방송통신전파진흥원",
+   "n_pub": 2,
+   "n_all": 13,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국보건복지인재원",
+   "n_pub": 0,
+   "n_all": 12,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국보건산업진흥원",
+   "n_pub": 0,
+   "n_all": 6,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국사학진흥재단",
+   "n_pub": 0,
+   "n_all": 22,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국산업단지공단",
+   "n_pub": 3,
+   "n_all": 21,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국산업인력공단",
+   "n_pub": 0,
+   "n_all": 17,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국서부발전(주)",
+   "n_pub": 2,
+   "n_all": 10,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국석유공사",
+   "n_pub": 2,
+   "n_all": 13,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국소방산업기술원",
+   "n_pub": 0,
+   "n_all": 15,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국수목원정원관리원",
+   "n_pub": 0,
+   "n_all": 7,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국수출입은행",
+   "n_pub": 1,
+   "n_all": 9,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국식품산업클러스터진흥원",
+   "n_pub": 0,
+   "n_all": 5,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국식품안전관리인증원",
+   "n_pub": 0,
+   "n_all": 8,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국언론진흥재단",
+   "n_pub": 0,
+   "n_all": 6,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국에너지기술평가원",
+   "n_pub": 0,
+   "n_all": 7,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국연구재단",
+   "n_pub": 2,
+   "n_all": 14,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국원자력연구원",
+   "n_pub": 1,
+   "n_all": 2,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국원자력의학원",
+   "n_pub": 0,
+   "n_all": 8,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국원자력통제기술원",
+   "n_pub": 0,
+   "n_all": 22,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국원자력환경공단",
+   "n_pub": 2,
+   "n_all": 11,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국의약품안전관리원",
+   "n_pub": 0,
+   "n_all": 10,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국인터넷진흥원",
+   "n_pub": 2,
+   "n_all": 13,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국자산관리공사",
+   "n_pub": 2,
+   "n_all": 11,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국자활복지개발원",
+   "n_pub": 0,
+   "n_all": 11,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국장애인개발원",
+   "n_pub": 0,
+   "n_all": 7,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국장애인고용공단",
+   "n_pub": 4,
+   "n_all": 28,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국장학재단",
+   "n_pub": 2,
+   "n_all": 15,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국재정정보원",
+   "n_pub": 0,
+   "n_all": 9,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국저작권보호원",
+   "n_pub": 0,
+   "n_all": 8,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국전기안전공사",
+   "n_pub": 1,
+   "n_all": 11,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국전력거래소",
+   "n_pub": 5,
+   "n_all": 15,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국제품안전관리원",
+   "n_pub": 0,
+   "n_all": 6,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국주택금융공사",
+   "n_pub": 2,
+   "n_all": 20,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국지역난방공사",
+   "n_pub": 1,
+   "n_all": 4,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국철도공사",
+   "n_pub": 9,
+   "n_all": 30,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": true,
+   "population": 2
+  },
+  {
+   "org": "한국청소년상담복지개발원",
+   "n_pub": 0,
+   "n_all": 10,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국체육산업개발주식회사",
+   "n_pub": 0,
+   "n_all": 6,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국탄소산업진흥원",
+   "n_pub": 0,
+   "n_all": 6,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국표준과학연구원",
+   "n_pub": 0,
+   "n_all": 4,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국학중앙연구원",
+   "n_pub": 0,
+   "n_all": 8,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국해양교통안전공단",
+   "n_pub": 7,
+   "n_all": 29,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국해양수산연수원",
+   "n_pub": 0,
+   "n_all": 12,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국해양진흥공사",
+   "n_pub": 0,
+   "n_all": 8,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국화학연구원",
+   "n_pub": 0,
+   "n_all": 13,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "한국환경공단",
+   "n_pub": 17,
+   "n_all": 97,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": true,
+   "population": 2
+  },
+  {
+   "org": "한식진흥원",
+   "n_pub": 13,
+   "n_all": 39,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": true,
+   "population": 2
+  },
+  {
+   "org": "한전케이피에스주식회사",
+   "n_pub": 3,
+   "n_all": 13,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "항공안전기술원",
+   "n_pub": 0,
+   "n_all": 26,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  },
+  {
+   "org": "해양환경공단",
+   "n_pub": 7,
+   "n_all": 13,
+   "refs": null,
+   "refs_public": null,
+   "R": null,
+   "ref_names": [],
+   "ref_hits": [],
+   "eligible": false,
+   "population": 2
+  }
+ ],
+ "picks": {
+  "대한적십자사": [
+   {
+    "seq": "2200000146731",
+    "title": "민원사무 처리 시행규칙",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000146657",
+    "title": "재산관리 시행규칙",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000152179",
+    "title": "명예퇴직 수당 등 지급 시행규칙",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000161045",
+    "title": "계약사무 시행규칙",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000146783",
+    "title": "기부물품 관리 및 회계처리 시행규칙",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000161061",
+    "title": "인사관리 시행규칙",
+    "why": "대상 분류(인사)"
+   },
+   {
+    "seq": "2200000152213",
+    "title": "인사위원회 시행규칙",
+    "why": "대상 분류(인사)"
+   },
+   {
+    "seq": "2200000161041",
+    "title": "직원 보수 운영규정",
+    "why": "대상 분류(보수)"
+   },
+   {
+    "seq": "2200000146781",
+    "title": "국외 파견직원 복무 지원 등에 관한 시행규칙",
+    "why": "대상 분류(복무)"
+   },
+   {
+    "seq": "2200000146641",
+    "title": "여비 운영규정",
+    "why": "대상 분류(여비)"
+   }
+  ],
+  "한국교육과정평가원": [
+   {
+    "seq": "2200000161519",
+    "title": "보수규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000161551",
+    "title": "복무규칙",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000127355",
+    "title": "원규관리규칙",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000161517",
+    "title": "인사규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000158553",
+    "title": "위임전결규칙",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000160315",
+    "title": "직제규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000140245",
+    "title": "수당지급규칙",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000161553",
+    "title": "취업규칙",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000126735",
+    "title": "인사규정시행규칙",
+    "why": "대상 분류(인사)"
+   },
+   {
+    "seq": "2200000138969",
+    "title": "보수규정시행규칙",
+    "why": "대상 분류(보수)"
+   }
+  ],
+  "한국토지주택공사": [
+   {
+    "seq": "2200000153551",
+    "title": "교육훈련규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000159359",
+    "title": "인사규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000159345",
+    "title": "취업규칙",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000159361",
+    "title": "여비규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000153507",
+    "title": "인사규정 시행세칙",
+    "why": "대상 분류(인사)"
+   },
+   {
+    "seq": "2200000124013",
+    "title": "직원보수규정",
+    "why": "대상 분류(보수)"
+   },
+   {
+    "seq": "2200000123159",
+    "title": "임원보수규정",
+    "why": "대상 분류(보수)"
+   },
+   {
+    "seq": "2200000123165",
+    "title": "임원복무규정",
+    "why": "대상 분류(복무)"
+   },
+   {
+    "seq": "2200000123157",
+    "title": "해외근무직원의 복무 등에 관한 규정",
+    "why": "대상 분류(복무)"
+   },
+   {
+    "seq": "2200000123145",
+    "title": "당직 및 비상근무 규정",
+    "why": "대상 분류(근무)"
+   }
+  ],
+  "국립공원공단": [
+   {
+    "seq": "2200000147069",
+    "title": "인사규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000153323",
+    "title": "보수규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000153325",
+    "title": "복리후생규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000160477",
+    "title": "회계감사인 선임위원회 운영규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000155187",
+    "title": "인사사무규칙",
+    "why": "대상 분류(인사)"
+   },
+   {
+    "seq": "2200000152105",
+    "title": "연봉제시행규칙",
+    "why": "대상 분류(연봉)"
+   },
+   {
+    "seq": "2200000138789",
+    "title": "복무규칙",
+    "why": "대상 분류(복무)"
+   },
+   {
+    "seq": "2200000158471",
+    "title": "상임임원복무규칙",
+    "why": "대상 분류(복무)"
+   },
+   {
+    "seq": "2200000161301",
+    "title": "근무평정규칙",
+    "why": "대상 분류(근무)"
+   },
+   {
+    "seq": "2200000158469",
+    "title": "당직 및 비상근무 규칙",
+    "why": "대상 분류(근무)"
+   }
+  ],
+  "한국여성과학기술인육성재단": [
+   {
+    "seq": "2200000151343",
+    "title": "복무 규칙",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000141587",
+    "title": "회계 규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000157003",
+    "title": "계약사무규칙",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000141623",
+    "title": "위임전결규칙",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000141627",
+    "title": "교육훈련 시행규칙",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000141675",
+    "title": "물품관리지침",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000151345",
+    "title": "취업 규칙",
+    "why": "대상 분류(취업)"
+   },
+   {
+    "seq": "2200000150859",
+    "title": "인사 규정",
+    "why": "대상 분류(인사)"
+   },
+   {
+    "seq": "2200000141593",
+    "title": "연봉제 시행규칙",
+    "why": "대상 분류(연봉)"
+   },
+   {
+    "seq": "2200000141631",
+    "title": "상임임원 복무규칙",
+    "why": "대상 분류(복무)"
+   }
+  ],
+  "한국농어촌공사": [
+   {
+    "seq": "2200000140411",
+    "title": "인사규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000140015",
+    "title": "인재육성규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000090041",
+    "title": "지식제안규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000140475",
+    "title": "채용관리세칙",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000140463",
+    "title": "취업규칙",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000124647",
+    "title": "여비규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000140457",
+    "title": "위임전결규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000140413",
+    "title": "인사규정 시행세칙",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000124633",
+    "title": "7급사원인사관리세칙",
+    "why": "대상 분류(인사)"
+   },
+   {
+    "seq": "2200000124655",
+    "title": "공무직 인사관리세칙",
+    "why": "대상 분류(인사)"
+   }
+  ],
+  "한국문화예술위원회": [
+   {
+    "seq": "2200000136931",
+    "title": "교육훈련규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000146629",
+    "title": "보수규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000137491",
+    "title": "보안업무지침",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000155169",
+    "title": "직원복무규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000155079",
+    "title": "사무처 운영규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000136871",
+    "title": "여비규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000159469",
+    "title": "인사관리규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000137553",
+    "title": "개인정보보호지침",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000134551",
+    "title": "취업규칙",
+    "why": "대상 분류(취업)"
+   },
+   {
+    "seq": "2200000152263",
+    "title": "보수규정 시행세칙",
+    "why": "대상 분류(보수)"
+   }
+  ],
+  "한국기상산업기술원": [
+   {
+    "seq": "2200000093427",
+    "title": "계약직 직원 등 운영규칙",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000139477",
+    "title": "공무직 관리규칙",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000139479",
+    "title": "근무성적평정규칙",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000132455",
+    "title": "기록관리규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000093435",
+    "title": "복무규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000139549",
+    "title": "인사규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000093045",
+    "title": "직무분장규칙",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000139595",
+    "title": "징계규칙",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000093413",
+    "title": "해외사무소운영규칙",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000139545",
+    "title": "위임전결규칙",
+    "why": "v1 재사용"
+   }
+  ],
+  "한국고용노동교육원": [
+   {
+    "seq": "2200000153471",
+    "title": "복무규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000159533",
+    "title": "인사규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000153425",
+    "title": "보수규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000153447",
+    "title": "위임전결규칙",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000159423",
+    "title": "강사 위촉 및 강사수당 지급 등에 관한 지침",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000138555",
+    "title": "개인정보보호규칙",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000159479",
+    "title": "인사규정 시행규칙",
+    "why": "대상 분류(인사)"
+   },
+   {
+    "seq": "2200000090839",
+    "title": "수당 등에 관한 규칙",
+    "why": "대상 분류(수당)"
+   },
+   {
+    "seq": "2200000153473",
+    "title": "상임임원 복무등에 관한 규정",
+    "why": "대상 분류(복무)"
+   },
+   {
+    "seq": "2200000138707",
+    "title": "비상근무 규칙",
+    "why": "대상 분류(근무)"
+   }
+  ],
+  "코레일로지스(주)": [
+   {
+    "seq": "2200000159279",
+    "title": "급여규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000159281",
+    "title": "급여규정 시행세칙",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000153073",
+    "title": "노사협의회 규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000153035",
+    "title": "인사 규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000159311",
+    "title": "인사규정 시행세칙",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000088813",
+    "title": "직무관련 범죄자체고발 지침",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000146429",
+    "title": "징계규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000153109",
+    "title": "직원채용세칙",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000159365",
+    "title": "취업규칙",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000159341",
+    "title": "임원보수 및 복무 등에 관한 규정",
+    "why": "v1 재사용"
+   }
+  ],
+  "한국수산자원공단": [
+   {
+    "seq": "2200000120311",
+    "title": "기록물관리규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000122725",
+    "title": "실무직 근로자 등 운영규칙",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000155489",
+    "title": "인사규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000120231",
+    "title": "보수규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000120225",
+    "title": "문서관리규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000119477",
+    "title": "교육훈련규칙",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000155739",
+    "title": "국외출장 규칙",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000161275",
+    "title": "인사규정 시행규칙",
+    "why": "대상 분류(인사)"
+   },
+   {
+    "seq": "2200000155583",
+    "title": "보수규정 시행규칙",
+    "why": "대상 분류(보수)"
+   },
+   {
+    "seq": "2200000120197",
+    "title": "임원 보수규정",
+    "why": "대상 분류(보수)"
+   }
+  ],
+  "한국어촌어항공단": [
+   {
+    "seq": "2200000126559",
+    "title": "우선구매 관리지침",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000092705",
+    "title": "자산관리규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000126715",
+    "title": "회계규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000161031",
+    "title": "여비규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000161217",
+    "title": "계약사무규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000161009",
+    "title": "위임전결규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000161235",
+    "title": "물품관리규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000161005",
+    "title": "취업규칙",
+    "why": "대상 분류(취업)"
+   },
+   {
+    "seq": "2200000161027",
+    "title": "인사규정",
+    "why": "대상 분류(인사)"
+   },
+   {
+    "seq": "2200000161007",
+    "title": "인사규정시행세칙",
+    "why": "대상 분류(인사)"
+   }
+  ],
+  "한국디자인진흥원": [
+   {
+    "seq": "2200000140715",
+    "title": "보수규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000161205",
+    "title": "인사규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000140883",
+    "title": "해외사무소 운영규칙",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000140797",
+    "title": "여비규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000161197",
+    "title": "보수규정시행규칙",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000148083",
+    "title": "문서관리규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000089529",
+    "title": "취업규정",
+    "why": "대상 분류(취업)"
+   },
+   {
+    "seq": "2200000154769",
+    "title": "인사규정시행규칙",
+    "why": "대상 분류(인사)"
+   },
+   {
+    "seq": "2200000140809",
+    "title": "임원 복무지침",
+    "why": "대상 분류(복무)"
+   },
+   {
+    "seq": "2200000161221",
+    "title": "재무회계규정",
+    "why": "대상 분류(회계)"
+   }
+  ],
+  "코레일네트웍스㈜": [
+   {
+    "seq": "2200000152967",
+    "title": "보수 규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000137691",
+    "title": "안전보건관리 규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000089647",
+    "title": "인사 규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000146281",
+    "title": "취업규칙",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000152973",
+    "title": "후생복지 규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000153001",
+    "title": "위임전결 규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000146279",
+    "title": "직제 규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000146277",
+    "title": "자산관리 규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000089969",
+    "title": "여비지급 규정",
+    "why": "대상 분류(여비)"
+   },
+   {
+    "seq": "2200000089977",
+    "title": "회계 규정",
+    "why": "대상 분류(회계)"
+   }
+  ],
+  "한국지능정보사회진흥원": [
+   {
+    "seq": "2200000148731",
+    "title": "보안업무규칙",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000148345",
+    "title": "인사규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000148727",
+    "title": "자산관리규칙",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000111637",
+    "title": "징계규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000148721",
+    "title": "복리후생규칙",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000150479",
+    "title": "단말기 보안관리 지침",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000150467",
+    "title": "정보보안 기본지침",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000151803",
+    "title": "취업규칙",
+    "why": "대상 분류(취업)"
+   },
+   {
+    "seq": "2200000151391",
+    "title": "인사관리규칙",
+    "why": "대상 분류(인사)"
+   },
+   {
+    "seq": "2200000150623",
+    "title": "인사교류 운영지침",
+    "why": "대상 분류(인사)"
+   }
+  ],
+  "국가철도공단": [
+   {
+    "seq": "2200000090343",
+    "title": "건축시설물 유지보수규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000156517",
+    "title": "복지후생규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000138623",
+    "title": "인사규정",
+    "why": "v1 참조 대상"
+   },
+   {
+    "seq": "2200000156513",
+    "title": "보수규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000090347",
+    "title": "전기시설물 유지보수규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000124863",
+    "title": "회계규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000124861",
+    "title": "취업규칙",
+    "why": "대상 분류(취업)"
+   },
+   {
+    "seq": "2200000124783",
+    "title": "계약직채용및운영규정",
+    "why": "대상 분류(계약)"
+   },
+   {
+    "seq": "2200000150339",
+    "title": "직제규정",
+    "why": "대상 분류(직제)"
+   }
+  ],
+  "공간정보품질관리원": [
+   {
+    "seq": "2200000150265",
+    "title": "여비규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000150205",
+    "title": "복리후생관리규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000156317",
+    "title": "인사규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000142627",
+    "title": "계약사무처리규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000142771",
+    "title": "임원추천위원회 운영규정",
+    "why": "v1 재사용"
+   },
+   {
+    "seq": "2200000127639",
+    "title": "이사회 등 회의수당 지급 지침",
+    "why": "대상 분류(수당)"
+   },
+   {
+    "seq": "2200000150207",
+    "title": "복무규정",
+    "why": "대상 분류(복무)"
+   },
+   {
+    "seq": "2200000147229",
+    "title": "유연근무제 운영지침",
+    "why": "대상 분류(근무)"
+   },
+   {
+    "seq": "2200000150267",
+    "title": "예산회계규정",
+    "why": "대상 분류(회계)"
+   },
+   {
+    "seq": "2200000127635",
+    "title": "협상에 의한 계약 제안서평가위원회 운영지침",
+    "why": "대상 분류(계약)"
+   }
+  ],
+  "한국환경공단": [
+   {
+    "seq": "2200000098827",
+    "title": "취업규정",
+    "why": "대상 분류(취업)"
+   },
+   {
+    "seq": "2200000160849",
+    "title": "인사규정",
+    "why": "대상 분류(인사)"
+   },
+   {
+    "seq": "2200000161391",
+    "title": "인사규정세칙",
+    "why": "대상 분류(인사)"
+   },
+   {
+    "seq": "2200000151037",
+    "title": "보수규정",
+    "why": "대상 분류(보수)"
+   },
+   {
+    "seq": "2200000158299",
+    "title": "보수규정세칙",
+    "why": "대상 분류(보수)"
+   },
+   {
+    "seq": "2200000157607",
+    "title": "임원 복무 등에 관한 규정",
+    "why": "대상 분류(복무)"
+   },
+   {
+    "seq": "2200000153697",
+    "title": "당직 및 비상근무세칙",
+    "why": "대상 분류(근무)"
+   },
+   {
+    "seq": "2200000125535",
+    "title": "여비규정",
+    "why": "대상 분류(여비)"
+   },
+   {
+    "seq": "2200000153139",
+    "title": "회계규정",
+    "why": "대상 분류(회계)"
+   },
+   {
+    "seq": "2200000140559",
+    "title": "회계규정세칙",
+    "why": "대상 분류(회계)"
+   }
+  ],
+  "한식진흥원": [
+   {
+    "seq": "2200000152641",
+    "title": "인사규정",
+    "why": "대상 분류(인사)"
+   },
+   {
+    "seq": "2200000152679",
+    "title": "보수규정",
+    "why": "대상 분류(보수)"
+   },
+   {
+    "seq": "2200000152677",
+    "title": "복무규정",
+    "why": "대상 분류(복무)"
+   },
+   {
+    "seq": "2200000152683",
+    "title": "당직 및 비상근무 지침",
+    "why": "대상 분류(근무)"
+   },
+   {
+    "seq": "2200000090467",
+    "title": "시간외근무 등 시행지침",
+    "why": "대상 분류(근무)"
+   },
+   {
+    "seq": "2200000090475",
+    "title": "여비규정",
+    "why": "대상 분류(여비)"
+   },
+   {
+    "seq": "2200000090453",
+    "title": "회계규정",
+    "why": "대상 분류(회계)"
+   },
+   {
+    "seq": "2200000090519",
+    "title": "계약규정",
+    "why": "대상 분류(계약)"
+   },
+   {
+    "seq": "2200000158993",
+    "title": "계약규정시행규칙",
+    "why": "대상 분류(계약)"
+   },
+   {
+    "seq": "2200000152685",
+    "title": "계약직 직원의 관리지침",
+    "why": "대상 분류(계약)"
+   }
+  ],
+  "한국철도공사": [
+   {
+    "seq": "2200000147845",
+    "title": "취업규칙",
+    "why": "대상 분류(취업)"
+   },
+   {
+    "seq": "2200000087581",
+    "title": "구분회계 운영 시행세칙",
+    "why": "대상 분류(회계)"
+   },
+   {
+    "seq": "2200000117431",
+    "title": "내부회계 관리 규정",
+    "why": "대상 분류(회계)"
+   },
+   {
+    "seq": "2200000139199",
+    "title": "회계 관리 규정",
+    "why": "대상 분류(회계)"
+   },
+   {
+    "seq": "2200000139267",
+    "title": "계약업무처리 시행세칙",
+    "why": "대상 분류(계약)"
+   },
+   {
+    "seq": "2200000103767",
+    "title": "관제교육훈련 운영 시행세칙",
+    "why": "대상 분류(교육훈련)"
+   },
+   {
+    "seq": "2200000103769",
+    "title": "운전교육훈련 운영 시행세칙",
+    "why": "대상 분류(교육훈련)"
+   },
+   {
+    "seq": "2200000153811",
+    "title": "철도 전문교육훈련기관 운영 규정",
+    "why": "대상 분류(교육훈련)"
+   },
+   {
+    "seq": "2200000089207",
+    "title": "철도차량정비기술 교육훈련 운영 시행세칙",
+    "why": "대상 분류(교육훈련)"
+   }
+  ]
+ },
+ "n_picks": 198
+}

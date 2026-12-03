@@ -1,0 +1,57 @@
+# 모든 실험이 공유하는 기본 설정. 실험 파일은 `extends: base.yaml`로 이 위에 덮어쓴다.
+# parser / chunking / embedding 섹션이 바뀌면 index_hash가 바뀌어 새 인덱스 테이블에 적재된다.
+
+parser:
+  chain: [hwpx-stdlib, pymupdf, hwp5html, hwp5txt, libreoffice->hwpx]   # 우선순위 순, 실패 시 다음 파서
+
+chunking:
+  strategy: fixed           # fixed | structure (E2에서 structure로 교체)
+  size_chars: 500
+  overlap_chars: 50
+  header_prefix: false      # E2: "문서명 > 절 제목 > 표 캡션" 머리글 부착
+
+corpus:
+  docs: data/manifests/corpus_p2.txt   # 문서 목록(내용 해시가 index_hash에 들어감, R-063). P0 57문서는 corpus_p0.txt
+
+embedding:
+  model: BAAI/bge-m3        # P2 결정(R-060)으로 유지. KURE-v1 비교는 P3 실험
+  dim: 1024
+  max_seq_len: 1024
+  device: cuda
+
+retrieval:
+  backend: pgvector         # pgvector | hybrid (E3) | inmemory(스모크 테스트)
+  top_k: 10
+  bm25:
+    enabled: false
+    candidates: 50
+    scorer: python_bm25     # ts_rank는 IDF가 없어 BM25가 아님. python_bm25 | pg_search(검토)
+  vector: {candidates: 50}
+  rrf_k: 60
+  rerank:
+    enabled: false          # E4에서 true
+    model: BAAI/bge-reranker-v2-m3
+    candidates: 20
+    keep: 5
+    max_length: 512
+
+generation:
+  provider: ollama
+  family: qwen
+  model: qwen3.6:27b
+  digest: "sha256:bcbdbd4bcf86f2c4a56cd1698fb31f9434f7dd99752f71b636c750aaa67a49a5"
+  think: false
+  context_token_budget: 3000
+  options: {num_ctx: 8192, temperature: 0, seed: 42}
+
+judge:
+  provider: openai
+  family: openai
+  model: gpt-6.1-sol
+  repeats: 1                # E0·E4·test만 3
+  use_batch: true
+
+evalset:
+  path: data/evalset/sample.jsonl
+  version: v0
+  hit_threshold: 90         # 근거 문장 부분 일치 기준(0~100)

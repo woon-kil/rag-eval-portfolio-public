@@ -1,0 +1,1767 @@
+{
+ "version": "evalset-v1",
+ "path": "data/evalset/evalset_v1.jsonl",
+ "sha256": "1c6b10750bd8517c66a03dac03d7d4e234af86a557dee851d05879eb3e61787c",
+ "n": 306,
+ "index_hash": "15fc7b013429",
+ "split_rule": {
+  "test_ratio": 0.4,
+  "seed": "evalset-v1",
+  "human_v0": "dev 고정",
+  "group": "doc_id(무답은 문항)",
+  "stratum": "qtype×source",
+  "decided": "R-070 사람 'test 약 40% (권장)'"
+ },
+ "sources_sha256": {
+  "human_v0": "54caad07196922fdb5a1615293a57b42771e0f63b807cc856c921bbf7d10d89e",
+  "human_v1": "6c56cc027d187a22200f01314796787300817eec8d8d7c4827ed7cde907dca68",
+  "synth_selected": "f435aa9b0022919a3bac94f7ba44127c73068f25a00978c306701d8161047e57",
+  "synth_review": "912b951f514e9eada4fd15f024fe3d7d30a8356e56dbdbf2efa9fc9bb422c4e7"
+ },
+ "normalize": "무답 답변을 '문서에 없음'으로 통일",
+ "report": {
+  "total": 306,
+  "by_split": {
+   "dev": 190,
+   "test": 116
+  },
+  "by_source": {
+   "human": 88,
+   "synthetic": 218
+  },
+  "by_qtype": {
+   "table": 99,
+   "fact": 177,
+   "unanswerable": 30
+  },
+  "table_ratio": 0.324,
+  "unanswerable_ratio": 0.098,
+  "by_split_stratum": {
+   "fact/human": {
+    "dev": 45,
+    "test": 6
+   },
+   "fact/synthetic": {
+    "test": 57,
+    "dev": 69
+   },
+   "table/human": {
+    "dev": 22,
+    "test": 7
+   },
+   "table/synthetic": {
+    "dev": 38,
+    "test": 32
+   },
+   "unanswerable/human": {
+    "dev": 4,
+    "test": 4
+   },
+   "unanswerable/synthetic": {
+    "dev": 12,
+    "test": 10
+   }
+  },
+  "docs_in_both_splits": 0
+ },
+ "origin": {
+  "h001": {
+   "from": "human_v0",
+   "id": "h001"
+  },
+  "h002": {
+   "from": "human_v0",
+   "id": "h002"
+  },
+  "h003": {
+   "from": "human_v0",
+   "id": "h003"
+  },
+  "h004": {
+   "from": "human_v0",
+   "id": "h004"
+  },
+  "h005": {
+   "from": "human_v0",
+   "id": "h005"
+  },
+  "h006": {
+   "from": "human_v0",
+   "id": "h006"
+  },
+  "h007": {
+   "from": "human_v0",
+   "id": "h007"
+  },
+  "h008": {
+   "from": "human_v0",
+   "id": "h008"
+  },
+  "h009": {
+   "from": "human_v0",
+   "id": "h009"
+  },
+  "h010": {
+   "from": "human_v0",
+   "id": "h010"
+  },
+  "h011": {
+   "from": "human_v0",
+   "id": "h011"
+  },
+  "h012": {
+   "from": "human_v0",
+   "id": "h012"
+  },
+  "h013": {
+   "from": "human_v0",
+   "id": "h013"
+  },
+  "h014": {
+   "from": "human_v0",
+   "id": "h014"
+  },
+  "h015": {
+   "from": "human_v0",
+   "id": "h015"
+  },
+  "h016": {
+   "from": "human_v0",
+   "id": "h016"
+  },
+  "h017": {
+   "from": "human_v0",
+   "id": "h017"
+  },
+  "h018": {
+   "from": "human_v0",
+   "id": "h018"
+  },
+  "h019": {
+   "from": "human_v0",
+   "id": "h019"
+  },
+  "h020": {
+   "from": "human_v0",
+   "id": "h020"
+  },
+  "h021": {
+   "from": "human_v0",
+   "id": "h021"
+  },
+  "h022": {
+   "from": "human_v0",
+   "id": "h022"
+  },
+  "h023": {
+   "from": "human_v0",
+   "id": "h023"
+  },
+  "h024": {
+   "from": "human_v0",
+   "id": "h024"
+  },
+  "h025": {
+   "from": "human_v0",
+   "id": "h025"
+  },
+  "h026": {
+   "from": "human_v0",
+   "id": "h026"
+  },
+  "h027": {
+   "from": "human_v0",
+   "id": "h027"
+  },
+  "h028": {
+   "from": "human_v0",
+   "id": "h028"
+  },
+  "h029": {
+   "from": "human_v0",
+   "id": "h029"
+  },
+  "h030": {
+   "from": "human_v0",
+   "id": "h030"
+  },
+  "h031": {
+   "from": "human_v0",
+   "id": "h031"
+  },
+  "h032": {
+   "from": "human_v0",
+   "id": "h032"
+  },
+  "h033": {
+   "from": "human_v0",
+   "id": "h033"
+  },
+  "h034": {
+   "from": "human_v0",
+   "id": "h034"
+  },
+  "h035": {
+   "from": "human_v0",
+   "id": "h035"
+  },
+  "h036": {
+   "from": "human_v0",
+   "id": "h036"
+  },
+  "h037": {
+   "from": "human_v0",
+   "id": "h037"
+  },
+  "h038": {
+   "from": "human_v0",
+   "id": "h038"
+  },
+  "h039": {
+   "from": "human_v0",
+   "id": "h039"
+  },
+  "h040": {
+   "from": "human_v0",
+   "id": "h040"
+  },
+  "h041": {
+   "from": "human_v0",
+   "id": "h041"
+  },
+  "h042": {
+   "from": "human_v0",
+   "id": "h042"
+  },
+  "h043": {
+   "from": "human_v0",
+   "id": "h043"
+  },
+  "h044": {
+   "from": "human_v0",
+   "id": "h044"
+  },
+  "h045": {
+   "from": "human_v0",
+   "id": "h045"
+  },
+  "h046": {
+   "from": "human_v0",
+   "id": "h046"
+  },
+  "h047": {
+   "from": "human_v0",
+   "id": "h047"
+  },
+  "h048": {
+   "from": "human_v0",
+   "id": "h048"
+  },
+  "h049": {
+   "from": "human_v0",
+   "id": "h049"
+  },
+  "h050": {
+   "from": "human_v0",
+   "id": "h050"
+  },
+  "v001": {
+   "from": "human_v1",
+   "id": "h001",
+   "card": "c-h001"
+  },
+  "v002": {
+   "from": "human_v1",
+   "id": "h002",
+   "card": "c-h007"
+  },
+  "v003": {
+   "from": "human_v1",
+   "id": "h003",
+   "card": "c-h014"
+  },
+  "v004": {
+   "from": "human_v1",
+   "id": "h004",
+   "card": "c-h031"
+  },
+  "v005": {
+   "from": "human_v1",
+   "id": "h005",
+   "card": "c-h032"
+  },
+  "v006": {
+   "from": "human_v1",
+   "id": "h006",
+   "card": "c-h034"
+  },
+  "v007": {
+   "from": "human_v1",
+   "id": "h007",
+   "card": "c-h038"
+  },
+  "v008": {
+   "from": "human_v1",
+   "id": "h008",
+   "card": "c-h042"
+  },
+  "v009": {
+   "from": "human_v1",
+   "id": "h009",
+   "card": "c-h045"
+  },
+  "v010": {
+   "from": "human_v1",
+   "id": "h010",
+   "card": "c-h050"
+  },
+  "v011": {
+   "from": "human_v1",
+   "id": "h011",
+   "card": "c-h052"
+  },
+  "v012": {
+   "from": "human_v1",
+   "id": "h012",
+   "card": "c-h053"
+  },
+  "v013": {
+   "from": "human_v1",
+   "id": "h013",
+   "card": "c-h057"
+  },
+  "v014": {
+   "from": "human_v1",
+   "id": "h014",
+   "card": "c-h060"
+  },
+  "v015": {
+   "from": "human_v1",
+   "id": "h015",
+   "card": "n01"
+  },
+  "v016": {
+   "from": "human_v1",
+   "id": "h016",
+   "card": "n02"
+  },
+  "v017": {
+   "from": "human_v1",
+   "id": "h017",
+   "card": "n03"
+  },
+  "v018": {
+   "from": "human_v1",
+   "id": "h018",
+   "card": "n04"
+  },
+  "v019": {
+   "from": "human_v1",
+   "id": "h019",
+   "card": "n05"
+  },
+  "v020": {
+   "from": "human_v1",
+   "id": "h020",
+   "card": "n06"
+  },
+  "v021": {
+   "from": "human_v1",
+   "id": "h021",
+   "card": "n07"
+  },
+  "v022": {
+   "from": "human_v1",
+   "id": "h022",
+   "card": "n08"
+  },
+  "v023": {
+   "from": "human_v1",
+   "id": "h023",
+   "card": "n09"
+  },
+  "v024": {
+   "from": "human_v1",
+   "id": "h024",
+   "card": "n10"
+  },
+  "v025": {
+   "from": "human_v1",
+   "id": "h025",
+   "card": "n11"
+  },
+  "v026": {
+   "from": "human_v1",
+   "id": "h026",
+   "card": "n12"
+  },
+  "v027": {
+   "from": "human_v1",
+   "id": "h027",
+   "card": "n13"
+  },
+  "v028": {
+   "from": "human_v1",
+   "id": "h028",
+   "card": "n14"
+  },
+  "v029": {
+   "from": "human_v1",
+   "id": "h029",
+   "card": "n15"
+  },
+  "v030": {
+   "from": "human_v1",
+   "id": "h030",
+   "card": "n16"
+  },
+  "v031": {
+   "from": "human_v1",
+   "id": "h031",
+   "card": "n17"
+  },
+  "v032": {
+   "from": "human_v1",
+   "id": "h032",
+   "card": "n18"
+  },
+  "v033": {
+   "from": "human_v1",
+   "id": "h033",
+   "card": "n19"
+  },
+  "v034": {
+   "from": "human_v1",
+   "id": "h034",
+   "card": "n20"
+  },
+  "v035": {
+   "from": "human_v1",
+   "id": "h035",
+   "card": null
+  },
+  "v036": {
+   "from": "human_v1",
+   "id": "h036",
+   "card": null
+  },
+  "v037": {
+   "from": "human_v1",
+   "id": "h037",
+   "card": null
+  },
+  "v038": {
+   "from": "human_v1",
+   "id": "h038",
+   "card": null
+  },
+  "s001": {
+   "from": "synthetic",
+   "id": "lawgo-byl3197941-163026395:2",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s002": {
+   "from": "synthetic",
+   "id": "lawgo-2200000146783-154705789:2",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s003": {
+   "from": "synthetic",
+   "id": "lawgo-2200000158477-167564481:2",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s004": {
+   "from": "synthetic",
+   "id": "lawgo-2200000160567-169655447:2",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s005": {
+   "from": "synthetic",
+   "id": "lawgo-2200000137553-146350807:2",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s006": {
+   "from": "synthetic",
+   "id": "lawgo-2200000144025-152848579:2",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s007": {
+   "from": "synthetic",
+   "id": "lawgo-2200000141675-150734797:2",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s008": {
+   "from": "synthetic",
+   "id": "lawgo-2200000159423-168755217:2",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s009": {
+   "from": "synthetic",
+   "id": "lawgo-2200000129209-140692993:2",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s010": {
+   "from": "synthetic",
+   "id": "lawgo-byl3314447-170117733:2",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s011": {
+   "from": "synthetic",
+   "id": "lawgo-2200000127927-139883425:2",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s012": {
+   "from": "synthetic",
+   "id": "lawgo-2200000135621-144744703:2",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s013": {
+   "from": "synthetic",
+   "id": "lawgo-2200000161045-170792683:2",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s014": {
+   "from": "synthetic",
+   "id": "lawgo-2200000152967-161830771:2",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s015": {
+   "from": "synthetic",
+   "id": "lawgo-2200000139591-149094169:2",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s016": {
+   "from": "synthetic",
+   "id": "lawgo-2200000119477-132916209:2",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s017": {
+   "from": "synthetic",
+   "id": "lawgo-byl3230863-164574535:2",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s018": {
+   "from": "synthetic",
+   "id": "lawgo-byl3099179-158760195:2",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s019": {
+   "from": "synthetic",
+   "id": "lawgo-byl2763207-140519511:2",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s020": {
+   "from": "synthetic",
+   "id": "lawgo-2200000151881-160919309:2",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s021": {
+   "from": "synthetic",
+   "id": "lawgo-2200000161827-171413681:2",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s022": {
+   "from": "synthetic",
+   "id": "lawgo-2200000156389-165002561:2",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s023": {
+   "from": "synthetic",
+   "id": "lawgo-2200000140797-149884465:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s024": {
+   "from": "synthetic",
+   "id": "lawgo-2200000130401-141239459:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s025": {
+   "from": "synthetic",
+   "id": "lawgo-byl3268851-167153495:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s026": {
+   "from": "synthetic",
+   "id": "lawgo-byl3226297-164259775:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s027": {
+   "from": "synthetic",
+   "id": "lawgo-2200000157853-166748193:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s028": {
+   "from": "synthetic",
+   "id": "lawgo-2200000150479-158872695:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s029": {
+   "from": "synthetic",
+   "id": "lawgo-2200000161009-170778151:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s030": {
+   "from": "synthetic",
+   "id": "lawgo-2200000157919-166803841:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s031": {
+   "from": "synthetic",
+   "id": "lawgo-2200000156513-165038765:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s032": {
+   "from": "synthetic",
+   "id": "lawgo-2200000153325-162157409:0",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s033": {
+   "from": "synthetic",
+   "id": "lawgo-2200000153001-161830791:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s034": {
+   "from": "synthetic",
+   "id": "lawgo-byl2954367-146243209:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s035": {
+   "from": "synthetic",
+   "id": "lawgo-2200000152887-161692527:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s036": {
+   "from": "synthetic",
+   "id": "lawgo-2200000146277-154395323:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s037": {
+   "from": "synthetic",
+   "id": "lawgo-2200000153393-162176623:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s038": {
+   "from": "synthetic",
+   "id": "lawgo-2200000139015-148472053:0",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s039": {
+   "from": "synthetic",
+   "id": "lawgo-2200000153825-162714621:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s040": {
+   "from": "synthetic",
+   "id": "lawgo-2200000158553-167678507:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s041": {
+   "from": "synthetic",
+   "id": "lawgo-byl3107529-159288755:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s042": {
+   "from": "synthetic",
+   "id": "lawgo-2200000137113-145961969:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s043": {
+   "from": "synthetic",
+   "id": "lawgo-2200000141483-150675899:0",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s044": {
+   "from": "synthetic",
+   "id": "lawgo-2200000159155-168277923:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s045": {
+   "from": "synthetic",
+   "id": "lawgo-2200000160477-169537719:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s046": {
+   "from": "synthetic",
+   "id": "lawgo-2200000144279-152919863:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s047": {
+   "from": "synthetic",
+   "id": "lawgo-byl3151183-161019453:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s048": {
+   "from": "synthetic",
+   "id": "lawgo-2200000146297-154413547:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s049": {
+   "from": "synthetic",
+   "id": "lawgo-2200000141623-150734523:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s050": {
+   "from": "synthetic",
+   "id": "lawgo-2200000143349-151918503:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s051": {
+   "from": "synthetic",
+   "id": "lawgo-byl3338187-170849953:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s052": {
+   "from": "synthetic",
+   "id": "lawgo-2200000157363-166355219:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s053": {
+   "from": "synthetic",
+   "id": "lawgo-2200000140457-169903335:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s054": {
+   "from": "synthetic",
+   "id": "lawgo-2200000146279-154395385:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s055": {
+   "from": "synthetic",
+   "id": "lawgo-2200000127911-139876779:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s056": {
+   "from": "synthetic",
+   "id": "lawgo-2200000159169-168321357:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s057": {
+   "from": "synthetic",
+   "id": "lawgo-2200000128623-140436163:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s058": {
+   "from": "synthetic",
+   "id": "lawgo-2200000146429-154512083:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s059": {
+   "from": "synthetic",
+   "id": "lawgo-2200000152913-161692881:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s060": {
+   "from": "synthetic",
+   "id": "lawgo-2200000157003-166145833:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s061": {
+   "from": "synthetic",
+   "id": "lawgo-byl3040573-154099377:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s062": {
+   "from": "synthetic",
+   "id": "lawgo-2200000152829-161616445:0",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s063": {
+   "from": "synthetic",
+   "id": "lawgo-2200000159053-168209945:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s064": {
+   "from": "synthetic",
+   "id": "lawgo-2200000156359-164964929:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s065": {
+   "from": "synthetic",
+   "id": "lawgo-2200000161031-170778161:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s066": {
+   "from": "synthetic",
+   "id": "lawgo-2200000102865-139718413:0",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s067": {
+   "from": "synthetic",
+   "id": "lawgo-2200000155143-168865757:0",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s068": {
+   "from": "synthetic",
+   "id": "lawgo-byl3227251-164296825:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s069": {
+   "from": "synthetic",
+   "id": "lawgo-2200000136871-145803365:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s070": {
+   "from": "synthetic",
+   "id": "lawgo-2200000120225-132942947:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s071": {
+   "from": "synthetic",
+   "id": "lawgo-byl2780879-141679693:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s072": {
+   "from": "synthetic",
+   "id": "lawgo-2200000127999-139956345:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s073": {
+   "from": "synthetic",
+   "id": "lawgo-byl3171759-161568825:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s074": {
+   "from": "synthetic",
+   "id": "lawgo-2200000161235-170958583:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s075": {
+   "from": "synthetic",
+   "id": "lawgo-2200000160295-169296245:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s076": {
+   "from": "synthetic",
+   "id": "lawgo-2200000161883-171446065:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s077": {
+   "from": "synthetic",
+   "id": "lawgo-2200000128575-140419129:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s078": {
+   "from": "synthetic",
+   "id": "lawgo-2200000146977-154811719:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s079": {
+   "from": "synthetic",
+   "id": "lawgo-2200000152723-161584437:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s080": {
+   "from": "synthetic",
+   "id": "lawgo-2200000136063-145051223:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s081": {
+   "from": "synthetic",
+   "id": "lawgo-2200000153323-162157267:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s082": {
+   "from": "synthetic",
+   "id": "lawgo-2200000151315-160222785:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s083": {
+   "from": "synthetic",
+   "id": "lawgo-2200000089661-139507571:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s084": {
+   "from": "synthetic",
+   "id": "lawgo-2200000148981-156564639:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s085": {
+   "from": "synthetic",
+   "id": "lawgo-2200000150467-164036537:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s086": {
+   "from": "synthetic",
+   "id": "lawgo-byl3350903-171299961:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s087": {
+   "from": "synthetic",
+   "id": "lawgo-2200000159469-168865499:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s088": {
+   "from": "synthetic",
+   "id": "lawgo-2200000151931-160972843:0",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s089": {
+   "from": "synthetic",
+   "id": "lawgo-byl3314449-170117739:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s090": {
+   "from": "synthetic",
+   "id": "lawgo-2200000139487-149027665:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s091": {
+   "from": "synthetic",
+   "id": "lawgo-2200000161361-171123903:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s092": {
+   "from": "synthetic",
+   "id": "lawgo-2200000150579-159062977:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s093": {
+   "from": "synthetic",
+   "id": "lawgo-2200000142771-151295553:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s094": {
+   "from": "synthetic",
+   "id": "lawgo-2200000159341-168562967:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s095": {
+   "from": "synthetic",
+   "id": "lawgo-2200000148083-155988257:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s096": {
+   "from": "synthetic",
+   "id": "lawgo-2200000136171-145134481:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s097": {
+   "from": "synthetic",
+   "id": "lawgo-byl3233177-164631433:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s098": {
+   "from": "synthetic",
+   "id": "lawgo-2200000139545-149060979:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s099": {
+   "from": "synthetic",
+   "id": "lawgo-byl3103833-158979211:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s100": {
+   "from": "synthetic",
+   "id": "lawgo-2200000155739-164628847:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s101": {
+   "from": "synthetic",
+   "id": "lawgo-byl2751735-139976321:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s102": {
+   "from": "synthetic",
+   "id": "lawgo-2200000132207-142664205:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s103": {
+   "from": "synthetic",
+   "id": "lawgo-byl3040695-154099389:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s104": {
+   "from": "synthetic",
+   "id": "lawgo-2200000152363-161329643:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s105": {
+   "from": "synthetic",
+   "id": "lawgo-2200000124647-169906319:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s106": {
+   "from": "synthetic",
+   "id": "lawgo-2200000158225-167157895:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s107": {
+   "from": "synthetic",
+   "id": "lawgo-2200000152055-161059085:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s108": {
+   "from": "synthetic",
+   "id": "lawgo-2200000159311-168562877:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s109": {
+   "from": "synthetic",
+   "id": "lawgo-2200000158557-167678521:0",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s110": {
+   "from": "synthetic",
+   "id": "lawgo-2200000143359-151956145:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s111": {
+   "from": "synthetic",
+   "id": "lawgo-2200000153035-161941487:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s112": {
+   "from": "synthetic",
+   "id": "lawgo-2200000128191-140069951:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s113": {
+   "from": "synthetic",
+   "id": "lawgo-byl3299795-169146939:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s114": {
+   "from": "synthetic",
+   "id": "lawgo-2200000152469-161437143:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s115": {
+   "from": "synthetic",
+   "id": "lawgo-byl3203995-163387153:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s116": {
+   "from": "synthetic",
+   "id": "lawgo-2200000129629-140925069:0",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s117": {
+   "from": "synthetic",
+   "id": "lawgo-2200000161637-171334235:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s118": {
+   "from": "synthetic",
+   "id": "lawgo-2200000148721-156431863:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s119": {
+   "from": "synthetic",
+   "id": "lawgo-2200000143401-152005125:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s120": {
+   "from": "synthetic",
+   "id": "lawgo-byl3221477-164150129:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s121": {
+   "from": "synthetic",
+   "id": "lawgo-2200000161889-171465507:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s122": {
+   "from": "synthetic",
+   "id": "lawgo-2200000152897-161733375:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s123": {
+   "from": "synthetic",
+   "id": "lawgo-2200000150205-158493455:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s124": {
+   "from": "synthetic",
+   "id": "lawgo-2200000160703-170108385:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s125": {
+   "from": "synthetic",
+   "id": "lawgo-2200000162025-171580345:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s126": {
+   "from": "synthetic",
+   "id": "lawgo-2200000160565-169655445:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s127": {
+   "from": "synthetic",
+   "id": "lawgo-2200000143303-151862823:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s128": {
+   "from": "synthetic",
+   "id": "lawgo-2200000161553-171299549:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s129": {
+   "from": "synthetic",
+   "id": "lawgo-2200000152205-161179211:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s130": {
+   "from": "synthetic",
+   "id": "lawgo-2200000157109-166220687:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s131": {
+   "from": "synthetic",
+   "id": "lawgo-2200000157885-166750997:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s132": {
+   "from": "synthetic",
+   "id": "lawgo-2200000157095-166220839:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s133": {
+   "from": "synthetic",
+   "id": "lawgo-byl2605041-128840957:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s134": {
+   "from": "synthetic",
+   "id": "lawgo-byl3264035-167039925:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s135": {
+   "from": "synthetic",
+   "id": "lawgo-2200000122131-134471461:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s136": {
+   "from": "synthetic",
+   "id": "lawgo-2200000157879-166750589:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s137": {
+   "from": "synthetic",
+   "id": "lawgo-2200000140245-149601769:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s138": {
+   "from": "synthetic",
+   "id": "lawgo-2200000159361-168604907:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s139": {
+   "from": "synthetic",
+   "id": "lawgo-2200000152333-161335767:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s140": {
+   "from": "synthetic",
+   "id": "lawgo-2200000128509-140317673:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s141": {
+   "from": "synthetic",
+   "id": "lawgo-2200000151933-160972919:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s142": {
+   "from": "synthetic",
+   "id": "lawgo-byl2737515-139287167:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s143": {
+   "from": "synthetic",
+   "id": "lawgo-2200000139863-149321257:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s144": {
+   "from": "synthetic",
+   "id": "lawgo-2200000160973-170763081:0",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s145": {
+   "from": "synthetic",
+   "id": "lawgo-byl3101857-158902239:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s146": {
+   "from": "synthetic",
+   "id": "lawgo-2200000090347-130696145:0",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s147": {
+   "from": "synthetic",
+   "id": "lawgo-2200000159195-168321359:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s148": {
+   "from": "synthetic",
+   "id": "lawgo-2200000157091-166220507:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s149": {
+   "from": "synthetic",
+   "id": "lawgo-2200000160315-169355075:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s150": {
+   "from": "synthetic",
+   "id": "lawgo-2200000160945-170708859:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s151": {
+   "from": "synthetic",
+   "id": "lawgo-2200000159171-168321407:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s152": {
+   "from": "synthetic",
+   "id": "lawgo-2200000137137-146025257:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s153": {
+   "from": "synthetic",
+   "id": "lawgo-2200000090343-130696147:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s154": {
+   "from": "synthetic",
+   "id": "lawgo-2200000159707-169095327:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s155": {
+   "from": "synthetic",
+   "id": "lawgo-2200000140411-169903721:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s156": {
+   "from": "synthetic",
+   "id": "lawgo-2200000109417-122214607:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s157": {
+   "from": "synthetic",
+   "id": "lawgo-byl3115931-160287111:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s158": {
+   "from": "synthetic",
+   "id": "lawgo-2200000129067-140678031:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s159": {
+   "from": "synthetic",
+   "id": "lawgo-2200000158519-167565303:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s160": {
+   "from": "synthetic",
+   "id": "lawgo-2200000137155-146019717:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s161": {
+   "from": "synthetic",
+   "id": "lawgo-2200000142627-151273705:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s162": {
+   "from": "synthetic",
+   "id": "lawgo-byl3258795-166876595:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s163": {
+   "from": "synthetic",
+   "id": "lawgo-byl2783697-141881545:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s164": {
+   "from": "synthetic",
+   "id": "lawgo-2200000150319-158621599:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s165": {
+   "from": "synthetic",
+   "id": "lawgo-2200000154223-163103047:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s166": {
+   "from": "synthetic",
+   "id": "lawgo-2200000149935-158172687:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s167": {
+   "from": "synthetic",
+   "id": "lawgo-byl3306707-169661701:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s168": {
+   "from": "synthetic",
+   "id": "lawgo-2200000161217-170958597:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s169": {
+   "from": "synthetic",
+   "id": "lawgo-2200000140293-149633657:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s170": {
+   "from": "synthetic",
+   "id": "lawgo-2200000131611-142066653:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s171": {
+   "from": "synthetic",
+   "id": "lawgo-2200000152517-161437095:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s172": {
+   "from": "synthetic",
+   "id": "lawgo-2200000140715-149835045:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s173": {
+   "from": "synthetic",
+   "id": "lawgo-2200000158485-167565419:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s174": {
+   "from": "synthetic",
+   "id": "lawgo-2200000124863-136883861:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s175": {
+   "from": "synthetic",
+   "id": "lawgo-2200000138555-148127831:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s176": {
+   "from": "synthetic",
+   "id": "lawgo-2200000160587-169745981:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s177": {
+   "from": "synthetic",
+   "id": "lawgo-2200000146659-154687055:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s178": {
+   "from": "synthetic",
+   "id": "lawgo-2200000141627-150734527:0",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s179": {
+   "from": "synthetic",
+   "id": "lawgo-byl3015711-151295255:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s180": {
+   "from": "synthetic",
+   "id": "lawgo-2200000158555-167678519:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s181": {
+   "from": "synthetic",
+   "id": "lawgo-2200000153545-162298299:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s182": {
+   "from": "synthetic",
+   "id": "lawgo-2200000157539-166475065:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s183": {
+   "from": "synthetic",
+   "id": "lawgo-byl3210447-163588873:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s184": {
+   "from": "synthetic",
+   "id": "lawgo-2200000139701-149114885:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s185": {
+   "from": "synthetic",
+   "id": "lawgo-2200000153425-162197195:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s186": {
+   "from": "synthetic",
+   "id": "lawgo-2200000161197-170942783:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s187": {
+   "from": "synthetic",
+   "id": "lawgo-2200000120231-132943265:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s188": {
+   "from": "synthetic",
+   "id": "lawgo-2200000157887-166786163:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s189": {
+   "from": "synthetic",
+   "id": "lawgo-2200000091185-104434901:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s190": {
+   "from": "synthetic",
+   "id": "lawgo-2200000139549-149061019:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s191": {
+   "from": "synthetic",
+   "id": "lawgo-2200000150603-159092517:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s192": {
+   "from": "synthetic",
+   "id": "lawgo-byl3211667-163710073:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s193": {
+   "from": "synthetic",
+   "id": "lawgo-2200000140413-169903343:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s194": {
+   "from": "synthetic",
+   "id": "lawgo-2200000130443-141205723:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s195": {
+   "from": "synthetic",
+   "id": "lawgo-2200000135147-144248009:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s196": {
+   "from": "synthetic",
+   "id": "lawgo-2200000139325-148918275:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s197": {
+   "from": "synthetic",
+   "id": "lawgo-2200000140311-149631867:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s198": {
+   "from": "synthetic",
+   "id": "lawgo-2200000141483-150675899:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s199": {
+   "from": "synthetic",
+   "id": "lawgo-byl3314449-170117739:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s200": {
+   "from": "synthetic",
+   "id": "lawgo-2200000151931-160972843:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s201": {
+   "from": "synthetic",
+   "id": "lawgo-2200000141623-150734523:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s202": {
+   "from": "synthetic",
+   "id": "lawgo-2200000153001-161830791:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s203": {
+   "from": "synthetic",
+   "id": "lawgo-2200000160567-169655447:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s204": {
+   "from": "synthetic",
+   "id": "lawgo-2200000148981-156564639:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s205": {
+   "from": "synthetic",
+   "id": "lawgo-byl3226297-164259775:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s206": {
+   "from": "synthetic",
+   "id": "lawgo-2200000137553-146350807:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s207": {
+   "from": "synthetic",
+   "id": "lawgo-2200000146297-154413547:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s208": {
+   "from": "synthetic",
+   "id": "lawgo-byl3099179-158760195:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s209": {
+   "from": "synthetic",
+   "id": "lawgo-byl2954367-146243209:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s210": {
+   "from": "synthetic",
+   "id": "lawgo-2200000161031-170778161:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s211": {
+   "from": "synthetic",
+   "id": "lawgo-2200000146279-154395385:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s212": {
+   "from": "synthetic",
+   "id": "lawgo-2200000127911-139876779:1",
+   "review": "통과",
+   "rewritten": true
+  },
+  "s213": {
+   "from": "synthetic",
+   "id": "lawgo-byl3197941-163026395:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s214": {
+   "from": "synthetic",
+   "id": "lawgo-2200000150579-159062977:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s215": {
+   "from": "synthetic",
+   "id": "lawgo-2200000152913-161692881:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s216": {
+   "from": "synthetic",
+   "id": "lawgo-2200000157853-166748193:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s217": {
+   "from": "synthetic",
+   "id": "lawgo-2200000136871-145803365:1",
+   "review": "통과",
+   "rewritten": false
+  },
+  "s218": {
+   "from": "synthetic",
+   "id": "lawgo-2200000158477-167564481:1",
+   "review": "통과",
+   "rewritten": false
+  }
+ }
+}

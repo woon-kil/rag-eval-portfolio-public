@@ -1,0 +1,24 @@
+{
+ "phase": "P3",
+ "collected_at": "2026-11-28",
+ "items": [
+  {
+   "criterion": "E4 대 E0 Recall@5 개선폭의 95% 신뢰구간 하한 > 0(dev)",
+   "met": true,
+   "measured": "E0 0.598 → E4 0.960, Δ +0.362 [+0.287, +0.437](174문항, 짝지은 부트스트랩 10,000회, run cb4510b1dee0 → a4cbf0f4fa88). 단계별 Δ: E2 +0.282 [+0.201, +0.362](대부분 머리글 효과 +0.259, 대조 3개로 분해), E3 +0.029 [−0.023, +0.080](Recall은 구별 안 됨, MRR +0.061), E4 +0.052 [+0.011, +0.092]. 생성 정확성도 E0 0.703 → E4 0.924(Δ +0.221 [+0.158, +0.287], LLM 채점, 사람 확인 결과 하한). 한계: dev 거의 포화(Recall@10 0.994), 이후 실험의 검색 지표 판별력 낮음",
+   "source": "plan/evidence/P3_e1_e2.md · P3_e3.md · P3_e4.md · P3_gen_eval.md · V72~V78"
+  },
+  {
+   "criterion": "검색+리랭크 p95 <= 500ms, 전체 응답 p95 <= 6초(예열 후, 동시 1, dev 150문항, ollama-check 통과)",
+   "met": true,
+   "measured": "검색+리랭크 p95 499ms(p50 488, 최대 502), 전체 p95 3,699ms(p50 2,913). run d20e4106838e, dev 150문항, 예열 3질문, 동시 1, RTX 3090. 측정 전후 GPU 프로세스는 이 측정과 Ollama뿐(ollama-check와 같은 점검을 스크립트가 nvidia-smi로 기록; make ollama-check 자체는 실행 안 함). 주의: 검색+리랭크는 기준과 1ms 차이로 통과 — 공용 GPU에서 다른 작업과 겹치면 넘을 수 있음(최대 502ms). 1차 측정(4,490/5,272ms)은 Kiwi 재생성 결함(I-053) 수정 전",
+   "source": "plan/evidence/P3_latency.md · results/latency/d20e4106838e.meta.json · V80·V81"
+  },
+  {
+   "criterion": "자동 실패 분류 샘플 30건을 사람이 확인해 일치율 기록",
+   "met": true,
+   "measured": "30건(자동 실패 24 전부 + 성공 6) 사람 확인: 자동 분류와 일치 26/30(86.7%). 최종(사람 기준) 실패 20/190: G2 생성 14, R1 검색 4, G1 거절 1, G3 근거 이탈 1. 사람 판정과 다르게 둔 2건(R-091)·같은 답 판정 일치 3건(R-092)은 두 값 모두 기록. 발견: 자동 R1 규칙 한계(I-054), 확인 화면이 LLM 이유를 보여 판정이 끌림(I-056)",
+   "source": "plan/evidence/P3_failures.md · P3_failure_check.json · P3_failure_final.json · V80·V82"
+  }
+ ]
+}

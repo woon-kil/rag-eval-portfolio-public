@@ -1,0 +1,8 @@
+# 생성 모델 선정(R-052): E0와 같고 생성 모델만 exaone4.0:32b로 바꾼다(qwen3.6:27b는 E0 설정 그대로).
+extends: exp_e0_baseline.yaml
+name: GEN-exaone
+notes: 생성 모델 비교 상대. 같은 Q4_K_M 양자화, think false
+generation:
+  family: exaone
+  model: ingu627/exaone4.0:32b
+  digest: "sha256:d8a3e6557c9f570436f74b39b3bba3ef35d60b38253fb51aea83f56c11bfb30b"

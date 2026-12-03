@@ -1,0 +1,14 @@
+# E4: E3(구조 청킹 800 + 머리글, Kiwi BM25 + 벡터 RRF) 상위 20을 Cross-Encoder로 다시 매김(결과 보기 전 고정).
+# 모델 BAAI/bge-reranker-v2-m3(로컬 스냅샷 953dc6f6, 오프라인), max_length 512. 평가는 다시 매긴 순서의 상위 10,
+# 생성에 넘길 keep 5 = Recall@5 범위.
+extends: exp_e3_hybrid.yaml
+name: E4
+notes: E3 + bge-reranker-v2-m3 리랭크(후보 20, keep 5)
+retrieval:
+  rerank:
+    enabled: true
+    model: BAAI/bge-reranker-v2-m3
+    candidates: 20
+    keep: 5
+    max_length: 512
+    revision: 953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e   # P620 캐시 스냅샷(model.safetensors sha256 d9e3e081…)

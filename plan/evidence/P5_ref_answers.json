@@ -1,0 +1,406 @@
+{
+ "source": "artifact 5c1c65ae answers, read 2026-11-29 (KST) after human said done",
+ "answers": {
+  "S001": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S002": {
+   "internal": "yes",
+   "target": "구분회계 운영 시행세칙"
+  },
+  "S003": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S004": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S005": {
+   "internal": "yes",
+   "target": "인사규정"
+  },
+  "S006": {
+   "internal": "yes",
+   "target": "여비규정"
+  },
+  "S007": {
+   "internal": "yes",
+   "target": "인사관리규정"
+  },
+  "S008": {
+   "internal": "yes",
+   "target": "취업규칙"
+  },
+  "S009": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S010": {
+   "internal": "yes",
+   "target": "보수규정"
+  },
+  "S011": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S012": {
+   "internal": "no",
+   "target": ""
+  },
+  "S013": {
+   "internal": "yes",
+   "target": "보수규정 시행세칙"
+  },
+  "S014": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S015": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S016": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S017": {
+   "internal": "no",
+   "target": ""
+  },
+  "S018": {
+   "internal": "yes",
+   "target": "인사규정"
+  },
+  "S019": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S020": {
+   "internal": "no",
+   "target": ""
+  },
+  "S021": {
+   "internal": "yes",
+   "target": "직원보수규정"
+  },
+  "S022": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S023": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S024": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S025": {
+   "internal": "yes",
+   "target": "인사규정"
+  },
+  "S026": {
+   "internal": "yes",
+   "target": "보수규정"
+  },
+  "S027": {
+   "internal": "no",
+   "target": "",
+   "changed": "사람 결정 2026-11-29 채팅 '1. 아니오로' — 출발 문서 자신을 가리킴(자기 참조). 원래 답: yes/해외근무직원의 복무 등에 관한 규정"
+  },
+  "S028": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S029": {
+   "internal": "yes",
+   "target": "복무 규칙"
+  },
+  "S030": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S031": {
+   "internal": "yes",
+   "target": "직원채용세칙"
+  },
+  "S032": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S033": {
+   "internal": "yes",
+   "target": "보수규정"
+  },
+  "S034": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S035": {
+   "internal": "yes",
+   "target": "계약사무규정"
+  },
+  "S036": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S037": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S038": {
+   "internal": "yes",
+   "target": "취업규칙"
+  },
+  "S039": {
+   "internal": "yes",
+   "target": "보수규정 시행세칙"
+  },
+  "S040": {
+   "internal": "no",
+   "target": ""
+  },
+  "S041": {
+   "internal": "yes",
+   "target": "인사관리규정"
+  },
+  "S042": {
+   "internal": "yes",
+   "target": "원규관리규칙"
+  },
+  "S043": {
+   "internal": "yes",
+   "target": "징계규칙"
+  },
+  "S044": {
+   "internal": "yes",
+   "target": "인사규정"
+  },
+  "S045": {
+   "internal": "yes",
+   "target": "급여규정"
+  },
+  "S046": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S047": {
+   "internal": "yes",
+   "target": "계약업무처리 시행세칙"
+  },
+  "S048": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S049": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S050": {
+   "internal": "yes",
+   "target": "자산관리규칙"
+  },
+  "S051": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S052": {
+   "internal": "yes",
+   "target": "복무규칙"
+  },
+  "S053": {
+   "internal": "yes",
+   "target": "교육훈련규정"
+  },
+  "S054": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S055": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S056": {
+   "internal": "yes",
+   "target": "복무규칙"
+  },
+  "S057": {
+   "internal": "yes",
+   "target": "인사관리규정"
+  },
+  "S058": {
+   "internal": "yes",
+   "target": "인사 규정"
+  },
+  "S059": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S060": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S061": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S062": {
+   "internal": "yes",
+   "target": "교육훈련규칙"
+  },
+  "S063": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S064": {
+   "internal": "yes",
+   "target": "원규관리규칙"
+  },
+  "S065": {
+   "internal": "no",
+   "target": ""
+  },
+  "S066": {
+   "internal": "yes",
+   "target": "직원복무규정"
+  },
+  "S067": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S068": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S069": {
+   "internal": "yes",
+   "target": "인사규정세칙"
+  },
+  "S070": {
+   "internal": "yes",
+   "target": "여비규정"
+  },
+  "S071": {
+   "internal": "yes",
+   "target": "인사규정"
+  },
+  "S072": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S073": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S074": {
+   "internal": "yes",
+   "target": "인사규정 시행규칙"
+  },
+  "S075": {
+   "internal": "no",
+   "target": ""
+  },
+  "S076": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S077": {
+   "internal": "no",
+   "target": ""
+  },
+  "S078": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S079": {
+   "internal": "yes",
+   "target": "인사규정세칙"
+  },
+  "S080": {
+   "internal": "yes",
+   "target": "인사규정"
+  },
+  "S081": {
+   "internal": "yes",
+   "target": "복무규칙"
+  },
+  "S082": {
+   "internal": "yes",
+   "target": "보수규정"
+  },
+  "S083": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S084": {
+   "internal": "yes",
+   "target": "직무관련 범죄자체고발 지침"
+  },
+  "S085": {
+   "internal": "yes",
+   "target": "보수규정시행규칙"
+  },
+  "S086": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S087": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S088": {
+   "internal": "yes",
+   "target": "인사규정"
+  },
+  "S089": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S090": {
+   "internal": "yes",
+   "target": "복무규정"
+  },
+  "S091": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S092": {
+   "internal": "yes",
+   "target": "복무규칙"
+  },
+  "S093": {
+   "internal": "yes",
+   "target": "여비규정"
+  },
+  "S094": {
+   "internal": "yes",
+   "target": "인사규정 시행세칙"
+  },
+  "S095": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S096": {
+   "internal": "yes",
+   "target": "복리후생규정"
+  },
+  "S097": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S098": {
+   "internal": "yes",
+   "target": "보수규정"
+  },
+  "S099": {
+   "internal": "yes",
+   "target": "__none__"
+  },
+  "S100": {
+   "internal": "yes",
+   "target": "여비규정"
+  }
+ }
+}

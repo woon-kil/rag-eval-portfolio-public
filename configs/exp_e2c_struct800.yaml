@@ -1,0 +1,6 @@
+# E2 대조③(R-084, 해석용·게이트 판정 제외): E2와 같은 구조 청킹 800자에서 머리글만 끔. E2와의 차이 = 머리글 단독 효과
+extends: exp_e2_structure.yaml
+name: E2c-struct800
+notes: 대조. 구조 청킹 800자, 겹침 없음, 머리글 없음
+chunking:
+  header_prefix: false

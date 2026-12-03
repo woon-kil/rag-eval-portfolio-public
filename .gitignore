@@ -1,0 +1,33 @@
+.env
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.venv/
+results/
+data/raw/
+data/parsed/
+# 정답 세트: 원문 내용은 재배포하지 않음(선정 규칙·해시만 커밋)
+data/gold/*
+!data/gold/selection.json
+!data/gold/README.md
+!data/gold/CONVENTIONS.md
+!data/gold/drafts.sha256
+!data/gold/gold.lock.json
+!data/gold/review.json
+!data/gold/drafts_v2.sha256
+!data/gold/review_v2.json
+!data/gold/gold-v2.lock.json
+data/index/
+data/evalset/work/
+
+# 결과 페이지 데이터: 문서 발췌 포함 → 커밋하지 않음(scripts/build_report.py로 재생성)
+site/report/data.json
+# 원문 발췌가 든 전체본(I-073)
+data/v2/work/
+# 변경 감지 예약 실행 결과(P620, 커밋 안 함, P-007)
+data/v2/change_log/
+data/evalset/evalset_v2.restored.jsonl
+
+# 평가셋 v1·사람 질문 초본 원본(규정 원문 포함, I-073): 공개본(*.public.jsonl)에서 make evalset-v1로 복원
+data/evalset/evalset_v1.jsonl
+data/evalset/human_v0.jsonl

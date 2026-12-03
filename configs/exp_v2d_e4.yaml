@@ -1,0 +1,8 @@
+# E4' 코퍼스 v2d: v2c에서 환경공단 개정문 13건 제외(전문은 이미 있음), 신구대조표 제거(I-077, I-078). 설정은 E4 그대로.
+extends: exp_v2c_e4.yaml
+name: E4'
+notes: E4 설정, v2 코퍼스(신구대조표·개정문 정리)
+parser:
+  drop_revision_tables: true
+corpus:
+  docs: data/manifests/corpus_v2d.txt

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>두 단계 질문 쓰기</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf8,#15161a);--card:light-dark(#fff,#1e2026);--ink:light-dark(#1b1c1f,#ecebe6);--mute:light-dark(#6b6c70,#9a9ba0);--line:light-dark(#e3e2dc,#2e3038);--hl:light-dark(#fff1a8,#5c5320);--pick:light-dark(#cfeedd,#1f4a33);--ok:#1f7a4d;--no:#a3322b;--mid:#8a6d1d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans KR",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:720px;margin:0 auto;padding:20px 16px 120px}
+h1{font-size:26px;line-height:1.2;margin:0 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-top:14px}
+.todo{font-size:17px;margin:8px 0 12px}
+.crit{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:0 0 10px}.crit summary{cursor:pointer;min-height:32px}
+.cbody{font-size:15px}.cbody h3{font-size:16px;margin:12px 0 4px}.cbody ul{margin:4px 0 8px;padding-left:20px}.cbody li{margin:3px 0}
+.y{color:var(--ok)}.n{color:var(--no)}
+.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin:8px 0 4px}.bar i{display:block;height:100%;background:var(--ok);width:0;transition:width .3s}
+.meta{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);gap:8px;flex-wrap:wrap}
+.org{font-size:14px;color:var(--mute)}
+.step{font-weight:700;margin:16px 0 4px}.step small{font-weight:400;color:var(--mute)}
+.title{font-weight:600}
+.box{border:1px solid var(--line);border-radius:8px;font-size:15px;line-height:1.65;max-height:300px;overflow:auto;background:light-dark(#fafaf6,#191a1f);margin-top:6px}
+.box.tall{max-height:380px}.box{position:relative}
+.ln{padding:5px 10px;border-bottom:1px solid var(--line);cursor:pointer;overflow-wrap:anywhere}
+.ln:last-child{border-bottom:0}.ln:hover{background:light-dark(#f2f2ec,#23252c)}
+.ln.on{background:var(--pick);font-weight:600}.ln.on::before{content:"✓ 근거  ";color:var(--ok)}
+mark{background:var(--hl);color:inherit;padding:0 2px;border-radius:2px}
+input[type=search],textarea,select{width:100%;font:inherit;font-size:16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 10px}
+textarea{min-height:64px;resize:vertical}
+label{display:block;font-weight:600;margin:12px 0 4px}
+.warn{font-size:14px;margin-top:4px;min-height:20px}.warn .n{font-weight:600}
+button{font:inherit;min-height:46px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;padding:6px 12px}
+button.pri{background:var(--ok);color:#fff;border-color:var(--ok)}
+button:focus-visible,.ln:focus-visible{outline:3px solid #3b6fd8;outline-offset:2px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.row>*{flex:1 1 140px}
+.small{font-size:14px;color:var(--mute)}
+.tabs{display:flex;gap:6px;margin-top:14px}.tabs button{min-height:38px;flex:1}.tabs button.on{border:2px solid var(--ink);font-weight:700}
+.nav{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+.nav div{max-width:720px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#status{font-size:14px;color:var(--mute);min-height:20px;margin-top:8px}
+details.list{margin-top:16px;font-size:15px}details.list summary{cursor:pointer;color:var(--mute)}
+.grid{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.grid button{min-height:36px;min-width:52px;font-size:13px;padding:2px 6px}
+.grid button.done{background:light-dark(#e6f2ea,#1f3328)}.grid button.skip{background:light-dark(#f3ece0,#3a3222)}.grid button.cur{outline:2px solid var(--ink)}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style></head><body>
+<div class="wrap">
+<h1>두 단계 질문 쓰기</h1>
+<div class="card todo"><b>할 일:</b> 출발 규정이 <b>"다른 규정에 따른다"고 넘긴 내용</b>을 묻는 질문을 쓰고, 답이 있는 줄을 <b>대상 규정에서 눌러</b> 고르세요. 대상 규정 이름은 질문에 쓰지 않습니다.</div>
+<details class="crit"><summary><b>이 작업이 무엇인지 (펼쳐 보기)</b></summary><div class="cbody">
+<ul>
+<li><b>쓰임새:</b> "규정을 하나 더 따라가야 답이 나오는 질문"에서 검색이 참조를 따라가는지 재는 평가 문항(v2의 주 지표). 결과를 보기 전에 만들고 잠급니다.</li>
+<li><b>재료:</b> P5에서 직접 확인한 위임쌍 66개. 출발 규정의 한 문장이 대상 규정을 가리키는 쌍입니다.</li>
+<li><b>목표:</b> 60문항. 쌍마다 1개가 기본이고, 건너뛴 쌍이 있으면 다른 쌍에서 2개째를 써서 채웁니다(한 쌍 최대 2개).</li>
+<li><b>시간:</b> 한 문항 약 4~5분, 전체 약 4~5시간. 여러 번 나눠 해도 답은 저장됩니다.</li>
+<li>왜 사람이 쓰나: 프로그램이 찾은 쌍으로 프로그램이 질문을 만들면 그 프로그램을 쓰는 검색(E5)에 유리하게 치우치기 때문입니다.</li>
+</ul></div></details>
+<details class="crit" id="crit"><summary><b>좋은 질문 기준과 예 (펼쳐 보기)</b></summary><div class="cbody">
+<h3 class="y">이렇게 쓰세요</h3>
+<ul>
+<li><b>답은 대상 규정에만 있어야 함</b> — 출발 규정 문장만 읽어서는 답이 안 나오는 것</li>
+<li><b>출발 규정의 주제로 묻기</b> — 사람이 실제로 물을 말로. 대상 규정의 제목은 넣지 않음</li>
+<li><b>기관 이름을 넣기</b> — 예: "국립공원공단 …"</li>
+<li><b>답이 한 줄로 확인됨</b> — 대상 규정의 한 문장이나 표 한 줄</li>
+<li><b>근거 줄을 그대로 베끼지 않기</b> — 낱말이 60% 넘게 겹치면 경고가 뜹니다</li>
+</ul>
+<h3>예 (설명용으로 지어낸 것)</h3>
+<ul>
+<li>출발: "직원의 보수는 「연봉규정」에서 정한다." · 대상(연봉규정): "3급 연봉 하한 48,000,000원"</li>
+<li class="y">좋음: "○○공단 3급 직원 연봉은 최소 얼마인가?" → 근거로 대상의 그 줄을 누름</li>
+<li class="n">나쁨: "○○공단 연봉규정상 3급 하한은?" (대상 규정 이름이 들어가 한 번에 찾아짐)</li>
+<li class="n">나쁨: "○○공단 보수는 어느 규정에서 정하나?" (출발 규정만으로 답이 나옴)</li>
+</ul>
+<h3>출발 근거 줄</h3>
+<ul><li>참조 표현이 든 줄을 미리 골라 두었습니다(초록). 다른 줄이 맞으면 그 줄을 누르세요.</li><li>처음에는 그 줄 앞뒤만 보입니다. 다른 조문은 '출발 규정 전체 보기'나 찾기로 보세요.</li></ul>
+<h3>건너뛰기</h3>
+<ul><li>자연스러운 질문이 안 되거나, 대상 규정에 넘겨받은 구체 내용이 없으면 이유를 골라 건너뜁니다.</li></ul>
+</div></details>
+<div class="bar"><i id="prog"></i></div>
+<div class="meta"><span id="count">불러오는 중…</span><span id="saved"></span></div>
+<div class="card" id="card"></div>
+<div id="status"></div>
+<details class="list"><summary>전체 목록에서 고르기 · 남은 쌍만 넘기기</summary>
+<label style="font-weight:400;font-size:15px"><input type="checkbox" id="onlyOpen"> 남은 쌍만 넘기기</label>
+<div class="grid" id="grid"></div></details>
+</div>
+<nav class="nav"><div><button id="prev">이전 쌍</button><button id="next">다음 쌍</button></div></nav>
+<script id="data" type="application/json">/*DATA*/</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent), items=D.items, docs=D.docs, R=D.rule;
+const ans={}; let db=null, i=0, slot=1, q='', sAll=false, sq='';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const norm=s=>String(s).replace(/\s/g,'');
+const terms=f=>String(f).trim().split(/\s+/).filter(Boolean);
+const hit=(x,f)=>{const n=norm(x);return terms(f).every(t=>n.includes(norm(t)))};
+const mk=(h,f)=>{for(const t of terms(f))h=h.split(esc(t)).join('<mark>'+esc(t)+'</mark>');return h};
+const key=(it,s)=>it.id+'-'+s;
+const written=()=>Object.entries(ans).filter(([k,a])=>a&&a.q&&!a.skip);
+const pairDone=it=>{const a=ans[key(it,1)];return a&&(a.skip||a.q)};
+const toks=s=>new Set((String(s).toLowerCase().match(/[가-힣A-Za-z0-9]{2,}/g)||[]));
+function overlap(qs,ev){const a=toks(qs);if(!a.size)return 0;const b=toks(ev);let n=0;a.forEach(t=>{if(b.has(t))n++});return n/a.size}
+const orgKey=it=>norm(it.org.replace(/[()（）]|\(주/g,'')).slice(0,4);
+function compCount(c){return written().filter(([k])=>{const it=items.find(x=>x.id===k.split('-')[0]);return it&&it.comp===c}).length}
+function cur(){const it=items[i];return ans[key(it,slot)]||{}}
+function lines(doc,sel,find,cls){
+  const L=docs[doc]||[];const f=find?find.trim():'';
+  return L.map((x,j)=>{if(f&&!hit(x,f))return '';let h=esc(x);if(f)h=mk(h,f);
+    return `<div class="ln ${j===sel?'on':''}" tabindex="0" data-j="${j}" data-w="${cls}">${h}</div>`}).join('')||'<div class="ln">찾는 말이 든 줄이 없습니다</div>'}
+function srcWin(it,a){
+  const L=docs[it.src]||[];const sel=a.src_i!=null?a.src_i:it.src_line;const c=sel>=0?sel:0;
+  const f=sq.trim();let lo=0,hi=L.length;if(!sAll&&!f){lo=Math.max(0,c-3);hi=Math.min(L.length,c+4)}
+  const out=[];for(let j=lo;j<hi;j++){const x=L[j];if(f&&!hit(x,f))continue;let h=esc(x);
+    if(it.surface)h=h.split(esc(it.surface)).join('<mark>'+esc(it.surface)+'</mark>');
+    if(f&&f!==it.surface)h=mk(h,f);
+    out.push(`<div class="ln ${j===sel?'on':''}" tabindex="0" data-j="${j}" data-w="src">${h}</div>`)}
+  return out.join('')||'<div class="ln">찾는 말이 든 줄이 없습니다</div>'}
+function warns(it,a){
+  const w=[];const qq=a.q||'';
+  if(qq){if(it.tgt_title&&norm(qq).includes(norm(it.tgt_title)))w.push('<span class="n">질문에 대상 규정 이름이 들어 있습니다</span>');
+    if(!norm(qq).includes(orgKey(it)))w.push('<span class="n">기관 이름을 넣어 주세요</span>');
+    if(a.tgt_ev){const o=overlap(qq,a.tgt_ev);w.push(o>R.max_overlap?`<span class="n">근거와 낱말 겹침 ${Math.round(o*100)}% (60% 이하로)</span>`:`근거와 낱말 겹침 ${Math.round(o*100)}%`)}}
+  if(!a.tgt_ev)w.push('대상 규정에서 답이 있는 줄을 눌러 주세요');
+  return w.join(' · ')}
+function render(){
+  const it=items[i];
+  if(slot===2&&!(ans[key(it,1)]&&ans[key(it,1)].q))slot=1;
+  const a=cur(), a1=ans[key(it,1)]||{}, a2=ans[key(it,2)];
+  const cc=compCount(it.comp);
+  $('card').innerHTML=`<div class="org">${esc(it.id)} · ${esc(it.org)} · 묶음 ${it.comp_no} (이 묶음 ${cc}/${R.per_component}문항)</div>
+  ${a1.q?`<div class="tabs"><button data-s="1" class="${slot===1?'on':''}">질문 1</button><button data-s="2" class="${slot===2?'on':''}">질문 2${a2&&a2.q?' ✓':' (선택)'}</button></div>`:''}
+  <div class="step">① 출발 규정 <small>참조 표현은 노란색, 출발 근거 줄은 초록</small></div>
+  <div class="title">${esc(it.src_title)}</div>
+  <div class="row" style="margin-top:6px"><input type="search" id="sfind" placeholder="출발 규정에서 찾기 (예: 보수규정)" value="${esc(sq)}"><button id="sall">${sAll?'근처 줄만 보기':'출발 규정 전체 보기'}</button></div>
+  <div class="box${sAll||sq?' tall':''}" id="srcbox">${srcWin(it,a)}</div>
+  <div class="step">② 대상 규정 <small>답이 있는 줄을 눌러 고르기</small></div>
+  <div class="title">${esc(it.tgt_title||it.surface)}</div>
+  <input type="search" id="find" placeholder="대상 규정에서 찾기 (여러 낱말은 모두 든 줄, 예: 연봉 3급)" value="${esc(q)}">
+  <div class="box tall" id="tgtbox">${lines(it.tgt,a.tgt_i,q,'tgt')}</div>
+  <label for="qq">③ 질문</label><textarea id="qq" placeholder="○○공단 …은 얼마인가?">${esc(a.q||'')}</textarea>
+  <label for="aa">④ 답 (짧게)</label><textarea id="aa" style="min-height:48px">${esc(a.answer||'')}</textarea>
+  <div class="warn" id="warn">${warns(it,a)}</div>
+  <div class="row"><button class="pri" id="save">저장하고 다음</button>${slot===1?`<select id="why"><option value="">건너뛰기 이유 고르기…</option><option>자연스러운 질문이 안 됨</option><option>대상 규정에 넘겨받은 구체 내용이 없음</option><option>대상 규정이 잘못 연결됨</option><option>기타</option></select>`:`<button id="del">질문 2 지우기</button>`}</div>
+  ${slot===1&&a1.skip?`<div class="small">건너뜀: ${esc(a1.reason||'')} — 질문을 저장하면 취소됩니다</div>`:''}
+  ${cc>=R.per_component&&!a.q?`<div class="warn"><span class="n">이 묶음은 이미 ${R.per_component}문항입니다. 다른 쌍을 써 주세요.</span></div>`:''}`;
+  const c=$('card');
+  c.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{slot=+b.dataset.s;q='';render()});
+  const pick=e=>{const d=e.target.closest('.ln');if(!d||d.dataset.j==null)return;const j=+d.dataset.j;const it=items[i];
+    const k=key(it,slot);const v={...(ans[k]||{})};
+    if(d.dataset.w==='src'){v.src_i=j;v.src_ev=docs[it.src][j]}else{v.tgt_i=j;v.tgt_ev=docs[it.tgt][j]}
+    v.q=$('qq').value;v.answer=$('aa').value;ans[k]=v;const st=$('tgtbox').scrollTop,ss=$('srcbox').scrollTop;render();if(d.dataset.w!=='src')$('tgtbox').scrollTop=st;else $('srcbox').scrollTop=ss};
+  ['srcbox','tgtbox'].forEach(b=>{$(b).onclick=pick;$(b).onkeydown=e=>{if(e.key==='Enter')pick(e)}});
+  $('sall').onclick=()=>{sAll=!sAll;render()};
+  $('sfind').oninput=e=>{sq=e.target.value;$('srcbox').innerHTML=srcWin(it,cur());$('srcbox').classList.toggle('tall',sAll||!!sq)};
+  $('find').oninput=e=>{q=e.target.value;$('tgtbox').innerHTML=lines(it.tgt,cur().tgt_i,q,'tgt')};
+  const live=()=>{const k=key(it,slot);ans[k]={...(ans[k]||{}),q:$('qq').value,answer:$('aa').value};$('warn').innerHTML=warns(it,ans[k])};
+  $('qq').oninput=live;$('aa').oninput=live;
+  $('save').onclick=()=>saveQ(it);
+  if($('why'))$('why').onchange=e=>{if(e.target.value)save(key(it,1),{skip:true,reason:e.target.value,q:'',answer:''},true)};
+  if($('del'))$('del').onclick=()=>{save(key(it,2),{deleted:true,q:'',answer:'',tgt_ev:'',src_ev:''},false);slot=1};
+  {const on=$('tgtbox').querySelector('.on');if(on&&!$('tgtbox').dataset.kept)$('tgtbox').scrollTop=Math.max(0,on.offsetTop-80)}
+  const n=written().length, pd=items.filter(pairDone).length;
+  $('count').textContent=`쌍 ${i+1} / ${items.length} · 작성 ${n} / ${R.target}문항 · 끝낸 쌍 ${pd}`;
+  $('prog').style.width=Math.min(100,n/R.target*100)+'%';
+  $('grid').innerHTML=items.map((x,j)=>{const a=ans[key(x,1)];return `<button data-j="${j}" class="${a&&a.q?'done':a&&a.skip?'skip':''} ${j===i?'cur':''}">${esc(x.id.slice(1))}${ans[key(x,2)]&&ans[key(x,2)].q?'²':''}</button>`}).join('');
+  $('grid').querySelectorAll('button').forEach(b=>b.onclick=()=>{i=+b.dataset.j;slot=1;q='';sq='';sAll=false;render();scrollTo(0,0)});
+}
+function saveQ(it){
+  const k=key(it,slot);const a={...(ans[k]||{}),q:$('qq').value.trim(),answer:$('aa').value.trim()};
+  if(!a.q||!a.answer||!a.tgt_ev){$('warn').innerHTML='<span class="n">질문·답을 쓰고 대상 규정에서 근거 줄을 골라 주세요</span>';return}
+  if(!a.src_ev){a.src_i=it.src_line;a.src_ev=(docs[it.src]||[])[it.src_line]||''}
+  a.skip=false;a.reason='';a.deleted=false;save(k,a,true)}
+async function save(k,v,go){
+  ans[k]={...(ans[k]||{}),...v,at:new Date().toISOString()};
+  if(!db){$('saved').textContent='저장 안 됨(로그인 필요)';render();return}
+  try{await db.collection('twohop').doc(k).set(ans[k]);$('saved').textContent='저장됨';
+    if(go){slot=1;q='';sq='';sAll=false;move(1)}else render()}
+  catch(e){$('saved').textContent='저장 실패: 다시 눌러 주세요';render()}}
+function move(d){const only=$('onlyOpen').checked;let j=i;for(let c=0;c<items.length;c++){j=(j+d+items.length)%items.length;if(!only||!pairDone(items[j]))break}i=j;slot=1;q='';sq='';sAll=false;render();scrollTo(0,0)}
+$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);
+render();
+const timer=setTimeout(()=>{$('status').textContent='저장소에 연결하지 못했습니다. 새로고침해 주세요.'},10000);
+(async()=>{try{db=await claude.use('db');clearTimeout(timer);if(!db){$('status').textContent='로그인해야 답이 저장됩니다.';return}
+ const snap=await db.collection('twohop').get();(snap.docs||[]).forEach(d=>{if(d.exists)ans[d.id]={...d.data()}});
+ const f=items.findIndex(x=>!pairDone(x));if(f>=0)i=f;render();$('saved').textContent='저장소 연결됨'}
+ catch(e){clearTimeout(timer);$('status').textContent='저장소 오류: '+String(e.message||e).slice(0,80)}})();
+}
+</script></body></html>

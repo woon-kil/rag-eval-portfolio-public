@@ -1,0 +1,6 @@
+# E4' 코퍼스 v2e: v2d와 같은 문서 252개. 파서 체인 끝에 관대한 HWP 읽기를 더해 파싱 실패 2건 복원(I-070, P-008).
+extends: exp_v2d_e4.yaml
+name: E4'
+notes: E4 설정, v2 코퍼스(파싱 실패 2건 복원)
+parser:
+  chain: [hwpx-stdlib, pymupdf, hwp5html, hwp5txt, libreoffice->hwpx, hwp5txt-lenient]

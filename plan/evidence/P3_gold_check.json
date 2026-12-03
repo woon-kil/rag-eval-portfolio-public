@@ -1,0 +1,53 @@
+{
+ "judge_tag": "51ac569698ea",
+ "rubric_hash": "07d2ca83c787",
+ "human_tag": "37a2fd1d55d4",
+ "groups": {
+  "flagged": {
+   "n": 18,
+   "pool": 18,
+   "llm_strict": [
+    "h005",
+    "h027",
+    "h033",
+    "s031",
+    "s081",
+    "s118",
+    "v004",
+    "v021"
+   ],
+   "llm_missed": [],
+   "agree_3level": 6
+  },
+  "ok": {
+   "n": 18,
+   "pool": 156,
+   "llm_strict": [],
+   "llm_missed": [],
+   "agree_3level": 18
+  }
+ },
+ "n": 36,
+ "kappa_binary": 0.5263,
+ "table_llm_x_human": {
+  "부분/부분": 1,
+  "부분/오답": 3,
+  "부분/정확": 8,
+  "오답/부분": 1,
+  "오답/오답": 3,
+  "정확/정확": 20
+ },
+ "missed_rate_ok_pool": [
+  0.0,
+  0,
+  0.176
+ ],
+ "missed_est_in_pool": [
+  0.0,
+  0,
+  27.4
+ ],
+ "memos": {
+  "v003": "시스템 답이 발췌보기에 없는 내용임."
+ }
+}

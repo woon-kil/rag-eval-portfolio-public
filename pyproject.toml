@@ -1,0 +1,30 @@
+[project]
+name = "ragkit"
+version = "0.1.0"
+description = "사내 문서 RAG + 자동 평가 파이프라인 (PDF·HWP/HWPX, 하이브리드 검색, 리랭킹, 평가셋 기반 개선 측정)"
+requires-python = ">=3.11"
+dependencies = [
+  "pyyaml>=6.0",
+  "numpy>=1.26",
+  "rapidfuzz>=3.0",
+  "apted>=1.0.3",
+]
+
+[project.optional-dependencies]
+pdf = ["pymupdf>=1.24"]
+hwp = ["pyhwp>=0.1b15", "olefile>=0.46", "six>=1.16"]   # hwp5txt·hwp5html, HWP 표 집계. six: pyhwp가 쓰지만 선언하지 않음(I-020)
+db = ["psycopg[binary]>=3.1", "pgvector>=0.3"]
+ml = ["sentence-transformers>=3.0", "kiwipiepy>=0.18"]
+llm = ["openai>=1.40", "httpx>=0.27"]
+dev = ["pytest>=8.0", "pypdf>=5.0"]   # pypdf: 파싱 결과 독립 검증용(scripts/verify_parse_coverage.py)
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

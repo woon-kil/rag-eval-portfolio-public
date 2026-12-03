@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>질문 작성 __VER__</title>
+<style>
+body{margin:0;font-family:-apple-system,"Apple SD Gothic Neo",sans-serif;font-size:14px;color:#1d1d1f}
+#wrap{display:grid;grid-template-columns:260px 1fr 420px;height:100vh}
+.col{overflow:auto;border-right:1px solid #ddd}
+#docs div{padding:6px 10px;border-bottom:1px solid #eee;cursor:pointer;font-size:13px}
+#docs div.cur{background:#e3f2fd}#docs div small{color:#777}#docs .n{float:right;background:#2e7d32;color:#fff;border-radius:8px;padding:0 6px;font-size:11px}
+#doc{padding:14px 18px;line-height:1.6}#doc table{border-collapse:collapse;margin:8px 0;font-size:13px}
+#doc td,#doc th{border:1px solid #999;padding:3px 6px;vertical-align:top}#doc th{background:#f2f2f2}#doc p{margin:6px 0}
+#form{padding:12px;display:flex;flex-direction:column;gap:8px}
+#form>*{flex-shrink:0} /* 없으면 칸을 키워도 열 높이에 맞춰 다시 줄어듦 */
+label{font-weight:600;font-size:13px}textarea,input,select{font-size:14px;padding:6px;border:1px solid #aaa;border-radius:6px;width:100%;box-sizing:border-box}
+textarea{resize:vertical}button{font-size:14px;padding:7px 12px;border-radius:6px;border:1px solid #aaa;background:#fff;cursor:pointer}
+button.main{background:#1565c0;color:#fff;border-color:#1565c0}.tip{background:#fff8e1;border:1px solid #ffe082;border-radius:6px;padding:8px;font-size:12px;line-height:1.5}
+#prog{font-size:13px;line-height:1.7}.ok{color:#2e7d32;font-weight:600}.no{color:#c62828;font-weight:600}
+#list div{border:1px solid #ddd;border-radius:6px;padding:6px;margin-bottom:6px;font-size:12px}#list b{font-size:13px}
+.err{color:#c62828;font-size:12px}
+#tabs{display:flex;gap:4px;padding:0 8px 6px}#tabs button{flex:1;font-size:12px;padding:4px}#tabs button.on{background:#1565c0;color:#fff}
+#docs div.done{color:#999}#docs div.done::before{content:"✓ ";color:#2e7d32}#docs div.skip{color:#bbb;text-decoration:line-through}
+.ctx{background:#f7f9fc;border:1px solid #cfd8e3;border-radius:6px;padding:10px;margin-bottom:10px}.ctx .ev{background:#fff3b0}
+.hint{font-size:12px;color:#555}
+</style></head><body><div id="wrap">
+<div class="col"><div style="padding:8px"><input id="flt" placeholder="기관·제목 찾기"></div><div id="tabs"><button id="tabC" onclick="setMode('cards')">초안 카드</button><button id="tabD" onclick="setMode('docs')">문서</button></div><div id="docs"></div></div>
+<div class="col"><div id="doc"></div></div>
+<div class="col" id="form">
+ <div class="tip">__TIP__<b>초안 카드</b>: 근거와 모범 답변은 미리 채워져 있습니다. ① 가운데 근거를 읽고 ② 직원이 실제로 물어볼 <b>질문 한 줄</b>만 쓰기(근거 단어 베끼지 말고, 여러 기관에 비슷한 규정이 있으면 기관명 넣기) ③ 답변이 근거와 안 맞으면 고치기 ④ [저장]. 근거가 질문거리로 마땅치 않으면 [건너뛰기].<br><b>무답 __UNANS__개</b>: [문서] 탭에서 유형을 '무답'으로 바꾸고 문서에 없는 질문을 직접 쓰기(예: 다른 회사·없는 제도).</div>
+ <div id="prog"></div>
+ <label>유형</label>
+ <select id="qtype"><option value="fact">사실(본문 문장)</option><option value="table">표(표 안의 값)</option><option value="multi_chunk">여러 곳 종합(한 문서)</option><option value="unanswerable">무답(문서에 답 없음)</option></select>
+ <label>문서</label><input id="docid" readonly placeholder="본문에서 근거를 선택하면 채워짐">
+ <label>근거(원문 그대로)</label><textarea id="evid" rows="3" readonly placeholder="가운데 본문에서 선택 → [선택을 근거로]"></textarea>
+ <button id="selbtn" onclick="takeSel()">선택을 근거로</button>
+ <label>질문</label><textarea id="q" rows="3" placeholder="예: 광역시로 출장 가면 숙박비는 하룻밤 얼마까지 받을 수 있나요?"></textarea>
+ <label>모범 답변</label><textarea id="ans" rows="4" placeholder="예: 광역시는 1박 8만 원 한도 안에서 실비로 받습니다."></textarea>
+ <div class="err" id="err"></div>
+ <div style="display:flex;gap:6px"><button class="main" onclick="save()">저장</button><button onclick="skip()">건너뛰기</button><button onclick="clearForm()">새 질문</button><button onclick="download()">결과 내려받기</button></div>
+ <div id="list"></div>
+</div></div>
+<script>
+const DOCS=__DOCS__;
+const CARDS=__CARDS__;
+const VER='__VER__',TG=__TARGET__;const KEY='qwrite-'+VER;let Q=[];try{Q=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){}
+let cur=null,editing=null,card=null,mode=CARDS.length?'cards':'docs';let SKIP=[];try{SKIP=JSON.parse(localStorage.getItem(KEY+'-skip')||'[]')}catch(e){}
+const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function persist(){try{localStorage.setItem(KEY,JSON.stringify(Q));localStorage.setItem(KEY+'-skip',JSON.stringify(SKIP))}catch(e){}}
+function md2html(md){const out=[];const L=md.split('\n');let i=0;
+ while(i<L.length){if(L[i].startsWith('|')){const rows=[];while(i<L.length&&L[i].startsWith('|')){if(!/^\|\s*-{3}/.test(L[i]))rows.push(L[i].slice(1,-1).split(/(?<!\\)\|/).map(c=>c.trim()));i++}
+  out.push('<table>'+rows.map((r,j)=>'<tr>'+r.map(c=>`<${j?'td':'th'}>${esc(c)}</${j?'td':'th'}>`).join('')+'</tr>').join('')+'</table>');continue}
+  if(L[i].trim())out.push('<p>'+esc(L[i].replace(/^#+\s*/,''))+'</p>');i++}return out.join('')}
+function setMode(m){mode=m;renderDocs()}
+function orgOf(id){return (DOCS.find(d=>d.doc_id===id)||{}).org||''}
+function titleOf(id){return (DOCS.find(d=>d.doc_id===id)||{}).title||''}
+function cardDone(k){return Q.some(x=>x.card===k)}
+function renderCards(){const f=document.getElementById('flt').value.trim();
+ document.getElementById('docs').innerHTML=CARDS.filter(c=>!f||(orgOf(c.doc_id)+titleOf(c.doc_id)).includes(f)).map(c=>`<div class="${cardDone(c.card)?'done':SKIP.includes(c.card)?'skip':''}${card&&card.card===c.card?' cur':''}" onclick="openCard('${c.card}')">${c.group?`<small>${esc(c.group)}</small> `:''}[${c.qtype==='table'?'표':'사실'}] ${esc(orgOf(c.doc_id))}<br><small>${esc(titleOf(c.doc_id))}</small></div>`).join('')}
+function openCard(k){card=CARDS.find(c=>c.card===k);cur=DOCS.find(d=>d.doc_id===card.doc_id);editing=null;
+ const ctx=card.qtype==='table'?md2html(card.context.join('\n')).replace('<tr><td','<tr class="ev"><td'):card.context.map(l=>`<p class="${l.trim()===card.evidence?'ev':''}">${esc(l)}</p>`).join('');
+ document.getElementById('doc').innerHTML=`<h3>${esc(cur.org)} ${esc(cur.title)}</h3><div class="ctx">${card.note?`<div class="tip" style="margin-bottom:8px">${esc(card.note)}</div>`:''}<div class="hint">근거(노란 부분)와 앞뒤 문맥</div>${ctx}</div><button onclick="openDoc('${cur.doc_id}')">문서 전체 보기</button>`;
+ qtype.value=card.qtype;docid.value=card.doc_id;evid.value=card.evidence;const old=Q.findIndex(x=>x.card===k);
+ if(old>=0){editing=old;q.value=Q[old].question;ans.value=Q[old].answer}else{q.value=card.question||'';ans.value=card.answer}err('');renderDocs();growAll();q.focus()}
+function nextCard(){const n=CARDS.find(c=>!cardDone(c.card)&&!SKIP.includes(c.card));if(n)openCard(n.card);else{card=null;clearForm();document.getElementById('doc').innerHTML='<p>남은 카드가 없습니다.</p>';renderDocs()}}
+function skip(){if(card&&!SKIP.includes(card.card)){SKIP.push(card.card);persist()}nextCard()}
+function renderDocs(){document.getElementById('tabC').className=mode==='cards'?'on':'';document.getElementById('tabD').className=mode==='docs'?'on':'';
+ document.getElementById('tabC').textContent=`초안 카드 ${CARDS.filter(c=>cardDone(c.card)).length}/${CARDS.length}`;if(mode==='cards'){renderCards();return}const f=document.getElementById('flt').value.trim();const cnt={};Q.forEach(q=>q.doc_id&&(cnt[q.doc_id]=(cnt[q.doc_id]||0)+1));
+ document.getElementById('docs').innerHTML=DOCS.filter(d=>!f||(d.org+d.title).includes(f)).map(d=>`<div class="${cur&&cur.doc_id===d.doc_id?'cur':''}" onclick="openDoc('${d.doc_id}')">${cnt[d.doc_id]?`<span class="n">${cnt[d.doc_id]}</span>`:''}${esc(d.org)}<br><small>${esc(d.title)} · ${d.ext.toUpperCase()}${d.tables?` · 표 ${d.tables}`:''}</small></div>`).join('')}
+function openDoc(id){cur=DOCS.find(d=>d.doc_id===id);document.getElementById('doc').innerHTML=`<h3>${esc(cur.org)} ${esc(cur.title)}</h3>`+md2html(cur.md);document.querySelector('#doc').parentElement.scrollTop=0;renderDocs()}
+function takeSel(){card=null;const s=window.getSelection().toString().replace(/\s+/g,' ').trim();if(!s||!cur){err('가운데 본문에서 근거를 먼저 선택하세요');return}
+ document.getElementById('evid').value=s;document.getElementById('docid').value=cur.doc_id;err('')}
+function grow(t){if(t.scrollHeight>t.clientHeight)t.style.height=(t.scrollHeight+4)+'px'}
+function growAll(){['q','ans','evid'].forEach(i=>grow(document.getElementById(i)))}
+function err(m){document.getElementById('err').textContent=m}
+function norm(s){return s.replace(/\s+/g,'')}
+function check(item){const qt=item.qtype;
+ if(!item.question.trim()||!item.answer.trim())return'질문과 모범 답변을 채우세요';
+ if(qt==='unanswerable')return(item.doc_id||item.evidence)?'무답 질문은 문서·근거를 비우세요(새 질문을 누르고 유형부터 고르세요)':'';
+ if(!item.doc_id||!item.evidence)return'근거를 본문에서 선택해 넣으세요';
+ const d=DOCS.find(x=>x.doc_id===item.doc_id);const plain=norm(d.md.replace(/\|/g,' ').replace(/-{3,}/g,''));
+ if(!plain.includes(norm(item.evidence.replace(/\|/g,' '))))return'근거가 문서 본문과 글자가 다릅니다. 직접 고치지 말고 본문에서 선택해 넣으세요';
+ const ev=new Set((item.evidence.match(/[가-힣A-Za-z0-9]{2,}/g)||[]));const qw=(item.question.match(/[가-힣A-Za-z0-9]{2,}/g)||[]);
+ const ov=qw.filter(w=>ev.has(w)).length/Math.max(1,qw.length);if(ov>0.6)return`질문 단어의 ${Math.round(ov*100)}%가 근거와 같습니다. 말을 바꿔 써 주세요(검색이 너무 쉬워짐)`;
+ return''}
+function save(){const item={question:q.value.trim(),answer:ans.value.trim(),qtype:qtype.value,doc_id:docid.value||null,evidence:evid.value.trim()||null,card:card?card.card:null};
+ const m=check(item);if(m){err(m);return}
+ if(editing!==null){Q[editing]={...Q[editing],...item};editing=null}else Q.push(item);if(item.card)SKIP=SKIP.filter(k=>k!==item.card);persist();const wasCard=!!item.card;clearForm();render();if(wasCard)nextCard()}
+function clearForm(){['q','ans','evid','docid'].forEach(i=>document.getElementById(i).value='');editing=null;card=null;err('')}
+function edit(i){const x=Q[i];if(x.card){openCard(x.card);return}editing=i;card=null;q.value=x.question;ans.value=x.answer;qtype.value=x.qtype;docid.value=x.doc_id||'';evid.value=x.evidence||'';if(x.doc_id)openDoc(x.doc_id);growAll()}
+function del(i){if(confirm('이 질문을 지울까요?')){Q.splice(i,1);persist();render()}}
+function render(){const n=Q.length,t=Q.filter(x=>x.qtype==='table').length,u=Q.filter(x=>x.qtype==='unanswerable').length,dd=new Set(Q.map(x=>x.doc_id).filter(Boolean)).size;
+ const c=(ok,s)=>`<span class="${ok?'ok':'no'}">${s}</span>`;
+ const okAll=n>=TG.total&&t>=TG.table_min&&u>=TG.unans_lo&&u<=TG.unans_hi;document.getElementById('prog').innerHTML=`전체 ${c(n>=TG.total,n+'/'+TG.total)} · 표 ${c(t>=TG.table_min,t+'/'+TG.table_min+' 이상')} · 무답 ${c(u>=TG.unans_lo&&u<=TG.unans_hi,u+'/'+TG.unans_lo+'~'+TG.unans_hi)} · 다룬 문서 ${dd}개`+(okAll?'<br><b class="ok">조건 충족 → [결과 내려받기]</b>':'');
+ const names={fact:'사실',table:'표',multi_chunk:'종합',unanswerable:'무답'};
+ document.getElementById('list').innerHTML=Q.map((x,i)=>`<div><b>${i+1}. [${names[x.qtype]}]</b> ${esc(x.question)}<br><small>${x.doc_id?esc((DOCS.find(d=>d.doc_id===x.doc_id)||{}).org||''):'답 없음'}</small> <a href="#" onclick="edit(${i});return false">고치기</a> · <a href="#" onclick="del(${i});return false">지우기</a></div>`).reverse().join('');renderDocs()}
+function download(){const lines=Q.map((x,i)=>JSON.stringify({q_id:'h'+String(i+1).padStart(3,'0'),card:x.card||null,question:x.question,doc_id:x.qtype==='unanswerable'?null:x.doc_id,evidence:x.qtype==='unanswerable'?null:x.evidence,answer:x.answer,qtype:x.qtype,split:'dev',source:'human'}));
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([lines.join('\n')+'\n'],{type:'application/json'}));a.download='questions_'+VER+'.jsonl';a.click()}
+document.getElementById('flt').oninput=renderDocs;
+['q','ans'].forEach(i=>document.getElementById(i).addEventListener('input',e=>grow(e.target)));
+qtype.onchange=()=>{if(qtype.value==='unanswerable'){docid.value='';evid.value='';card=null}};
+render();if(mode==='cards')nextCard();
+</script></body></html>

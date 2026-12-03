@@ -1,0 +1,7 @@
+# P1 E0 재현용: E0 설정 + P0 57문서 코퍼스(a04a7ff6011c와 같은 문서 묶음, R-063).
+# 해시 계산식이 바뀌어 index_hash 값은 a04a7ff6011c와 다르지만 파싱·청킹 결과(chunks.jsonl)는 같아야 한다.
+extends: exp_e0_baseline.yaml
+name: E0-p0corpus
+notes: P1 기록 재현 확인용
+corpus:
+  docs: data/manifests/corpus_p0.txt

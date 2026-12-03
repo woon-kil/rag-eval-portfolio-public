@@ -1,0 +1,7 @@
+# DB·GPU 없이 평가 파이프라인 전체를 확인하는 스모크 테스트.
+extends: base.yaml
+name: E-smoke
+notes: 샘플 청크와 샘플 평가셋으로 러너·지표·비교가 동작하는지 확인
+retrieval:
+  backend: inmemory
+  chunks_path: data/sample_chunks.jsonl

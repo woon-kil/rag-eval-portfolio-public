@@ -1,0 +1,5911 @@
+{
+ "summary": {
+  "index_hash": "1dfd72497b04",
+  "docs": 204,
+  "orgs": 20,
+  "named_mentions": 533,
+  "named_resolved_auto": 263,
+  "unnamed_total": 193,
+  "note": "auto_target은 이름 정규화가 같은 코퍼스 문서. 정밀도·충족률은 사람 확인 표본으로 잰다."
+ },
+ "docs": [
+  {
+   "doc_id": "lawgo-2200000087581-139409081",
+   "org": "한국철도공사",
+   "title": "구분회계 운영 시행세칙",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000088813-102817227",
+   "org": "코레일로지스(주)",
+   "title": "직무관련 범죄자체고발 지침",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000089207-139355789",
+   "org": "한국철도공사",
+   "title": "철도차량정비기술 교육훈련 운영 시행세칙",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000090343-130696147",
+   "org": "국가철도공단",
+   "title": "건축시설물 유지보수규정",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000090347-130696145",
+   "org": "국가철도공단",
+   "title": "전기시설물 유지보수규정",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000090453-103987367",
+   "org": "한식진흥원",
+   "title": "회계규정",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 2
+  },
+  {
+   "doc_id": "lawgo-2200000090467-103987491",
+   "org": "한식진흥원",
+   "title": "시간외근무 등 시행지침",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000090475-103987879",
+   "org": "한식진흥원",
+   "title": "여비규정",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000090519-103988905",
+   "org": "한식진흥원",
+   "title": "계약규정",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 3
+  },
+  {
+   "doc_id": "lawgo-2200000092705-138801545",
+   "org": "한국어촌어항공단",
+   "title": "자산관리규정",
+   "parsed": true,
+   "named_refs": 4,
+   "unnamed": 2
+  },
+  {
+   "doc_id": "lawgo-2200000103767-115778059",
+   "org": "한국철도공사",
+   "title": "관제교육훈련 운영 시행세칙",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000103769-115778061",
+   "org": "한국철도공사",
+   "title": "운전교육훈련 운영 시행세칙",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000111637-162036355",
+   "org": "한국지능정보사회진흥원",
+   "title": "징계규정",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000117431-129142947",
+   "org": "한국철도공사",
+   "title": "내부회계 관리 규정",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000119477-132916209",
+   "org": "한국수산자원공단",
+   "title": "교육훈련규칙",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000120197-132925795",
+   "org": "한국수산자원공단",
+   "title": "임원 보수규정",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000120225-132942947",
+   "org": "한국수산자원공단",
+   "title": "문서관리규정",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000120231-132943265",
+   "org": "한국수산자원공단",
+   "title": "보수규정",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000120311-132985287",
+   "org": "한국수산자원공단",
+   "title": "기록물관리규정",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000122725-135109227",
+   "org": "한국수산자원공단",
+   "title": "실무직 근로자 등 운영규칙",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000123145-135419209",
+   "org": "한국토지주택공사",
+   "title": "당직 및 비상근무 규정",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000123157-135422249",
+   "org": "한국토지주택공사",
+   "title": "해외근무직원의 복무 등에 관한 규정",
+   "parsed": true,
+   "named_refs": 9,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000123159-135422251",
+   "org": "한국토지주택공사",
+   "title": "임원보수규정",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000123165-135423147",
+   "org": "한국토지주택공사",
+   "title": "임원복무규정",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000124013-136267479",
+   "org": "한국토지주택공사",
+   "title": "직원보수규정",
+   "parsed": true,
+   "named_refs": 4,
+   "unnamed": 2
+  },
+  {
+   "doc_id": "lawgo-2200000124633-136775615",
+   "org": "한국농어촌공사",
+   "title": "7급사원인사관리세칙",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000124647-169906319",
+   "org": "한국농어촌공사",
+   "title": "여비규정",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000124655-169906321",
+   "org": "한국농어촌공사",
+   "title": "공무직 인사관리세칙",
+   "parsed": true,
+   "named_refs": 5,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000124783-136868607",
+   "org": "국가철도공단",
+   "title": "계약직채용및운영규정",
+   "parsed": true,
+   "named_refs": 4,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000124861-136883719",
+   "org": "국가철도공단",
+   "title": "취업규칙",
+   "parsed": true,
+   "named_refs": 7,
+   "unnamed": 2
+  },
+  {
+   "doc_id": "lawgo-2200000124863-136883861",
+   "org": "국가철도공단",
+   "title": "회계규정",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 10
+  },
+  {
+   "doc_id": "lawgo-2200000125535-138020137",
+   "org": "한국환경공단",
+   "title": "여비규정",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 3
+  },
+  {
+   "doc_id": "lawgo-2200000125535-138020139",
+   "org": "한국환경공단",
+   "title": "여비규정",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000126559-138772755",
+   "org": "한국어촌어항공단",
+   "title": "우선구매 관리지침",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000126715-138837941",
+   "org": "한국어촌어항공단",
+   "title": "회계규정",
+   "parsed": true,
+   "named_refs": 5,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000126735-138986153",
+   "org": "한국교육과정평가원",
+   "title": "인사규정시행규칙",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000127355-139637631",
+   "org": "한국교육과정평가원",
+   "title": "원규관리규칙",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000127635-139764593",
+   "org": "공간정보품질관리원",
+   "title": "협상에 의한 계약 제안서평가위원회 운영지침",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000127639-139764745",
+   "org": "공간정보품질관리원",
+   "title": "이사회 등 회의수당 지급 지침",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000132455-142977913",
+   "org": "한국기상산업기술원",
+   "title": "기록관리규정",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000134551-143956271",
+   "org": "한국문화예술위원회",
+   "title": "취업규칙",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000136871-145803365",
+   "org": "한국문화예술위원회",
+   "title": "여비규정",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000136931-145804077",
+   "org": "한국문화예술위원회",
+   "title": "교육훈련규정",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000137491-146348027",
+   "org": "한국문화예술위원회",
+   "title": "보안업무지침",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000137553-146350807",
+   "org": "한국문화예술위원회",
+   "title": "개인정보보호지침",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000137691-146529185",
+   "org": "코레일네트웍스㈜",
+   "title": "안전보건관리 규정",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000138555-148127831",
+   "org": "한국고용노동교육원",
+   "title": "개인정보보호규칙",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000138623-148121671",
+   "org": "국가철도공단",
+   "title": "인사규정",
+   "parsed": true,
+   "named_refs": 5,
+   "unnamed": 2
+  },
+  {
+   "doc_id": "lawgo-2200000138707-148163725",
+   "org": "한국고용노동교육원",
+   "title": "비상근무 규칙",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000138789-148234387",
+   "org": "국립공원공단",
+   "title": "복무규칙",
+   "parsed": true,
+   "named_refs": 6,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000138969-148384617",
+   "org": "한국교육과정평가원",
+   "title": "보수규정시행규칙",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000139199-148775367",
+   "org": "한국철도공사",
+   "title": "회계 관리 규정",
+   "parsed": true,
+   "named_refs": 11,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000139267-148837797",
+   "org": "한국철도공사",
+   "title": "계약업무처리 시행세칙",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000139477-149010133",
+   "org": "한국기상산업기술원",
+   "title": "공무직 관리규칙",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000139479-149010157",
+   "org": "한국기상산업기술원",
+   "title": "근무성적평정규칙",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000139545-149060979",
+   "org": "한국기상산업기술원",
+   "title": "위임전결규칙",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000139549-149061019",
+   "org": "한국기상산업기술원",
+   "title": "인사규정",
+   "parsed": true,
+   "named_refs": 7,
+   "unnamed": 2
+  },
+  {
+   "doc_id": "lawgo-2200000139595-149094511",
+   "org": "한국기상산업기술원",
+   "title": "징계규칙",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000140015-160918485",
+   "org": "한국농어촌공사",
+   "title": "인재육성규정",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 4
+  },
+  {
+   "doc_id": "lawgo-2200000140245-149601769",
+   "org": "한국교육과정평가원",
+   "title": "수당지급규칙",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000140411-169903721",
+   "org": "한국농어촌공사",
+   "title": "인사규정",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000140413-169903343",
+   "org": "한국농어촌공사",
+   "title": "인사규정 시행세칙",
+   "parsed": true,
+   "named_refs": 4,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000140457-169903335",
+   "org": "한국농어촌공사",
+   "title": "위임전결규정",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000140463-169903385",
+   "org": "한국농어촌공사",
+   "title": "취업규칙",
+   "parsed": true,
+   "named_refs": 4,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000140475-164853707",
+   "org": "한국농어촌공사",
+   "title": "채용관리세칙",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000140559-149686421",
+   "org": "한국환경공단",
+   "title": "회계규정세칙",
+   "parsed": true,
+   "named_refs": 5,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000140559-149686423",
+   "org": "한국환경공단",
+   "title": "회계규정세칙",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000140715-149835045",
+   "org": "한국디자인진흥원",
+   "title": "보수규정",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000140797-149884465",
+   "org": "한국디자인진흥원",
+   "title": "여비규정",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 2
+  },
+  {
+   "doc_id": "lawgo-2200000140809-149884503",
+   "org": "한국디자인진흥원",
+   "title": "임원 복무지침",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000140883-150006287",
+   "org": "한국디자인진흥원",
+   "title": "해외사무소 운영규칙",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000141587-150731249",
+   "org": "한국여성과학기술인육성재단",
+   "title": "회계 규정",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 3
+  },
+  {
+   "doc_id": "lawgo-2200000141593-150731527",
+   "org": "한국여성과학기술인육성재단",
+   "title": "연봉제 시행규칙",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000141623-150734523",
+   "org": "한국여성과학기술인육성재단",
+   "title": "위임전결규칙",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000141627-150734527",
+   "org": "한국여성과학기술인육성재단",
+   "title": "교육훈련 시행규칙",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000141631-150734607",
+   "org": "한국여성과학기술인육성재단",
+   "title": "상임임원 복무규칙",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000141675-150734797",
+   "org": "한국여성과학기술인육성재단",
+   "title": "물품관리지침",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000142627-151273705",
+   "org": "공간정보품질관리원",
+   "title": "계약사무처리규정",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000142771-151295553",
+   "org": "공간정보품질관리원",
+   "title": "임원추천위원회 운영규정",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000146277-154395323",
+   "org": "코레일네트웍스㈜",
+   "title": "자산관리 규정",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 5
+  },
+  {
+   "doc_id": "lawgo-2200000146279-154395385",
+   "org": "코레일네트웍스㈜",
+   "title": "직제 규정",
+   "parsed": true,
+   "named_refs": 11,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000146281-154395281",
+   "org": "코레일네트웍스㈜",
+   "title": "취업규칙",
+   "parsed": true,
+   "named_refs": 4,
+   "unnamed": 5
+  },
+  {
+   "doc_id": "lawgo-2200000146429-154512083",
+   "org": "코레일로지스(주)",
+   "title": "징계규정",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000146629-154681801",
+   "org": "한국문화예술위원회",
+   "title": "보수규정",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000146629-168865657",
+   "org": "한국문화예술위원회",
+   "title": "보수규정",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000146641-154685901",
+   "org": "대한적십자사",
+   "title": "여비 운영규정",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000146641-154685903",
+   "org": "대한적십자사",
+   "title": "여비 운영규정",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000146657-154687049",
+   "org": "대한적십자사",
+   "title": "재산관리 시행규칙",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000146657-154687051",
+   "org": "대한적십자사",
+   "title": "재산관리 시행규칙",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000146731-154704959",
+   "org": "대한적십자사",
+   "title": "민원사무 처리 시행규칙",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000146731-154704961",
+   "org": "대한적십자사",
+   "title": "민원사무 처리 시행규칙",
+   "parsed": false,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000146781-154705229",
+   "org": "대한적십자사",
+   "title": "국외 파견직원 복무 지원 등에 관한 시행규칙",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000146781-154705231",
+   "org": "대한적십자사",
+   "title": "국외 파견직원 복무 지원 등에 관한 시행규칙",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000146783-154705789",
+   "org": "대한적십자사",
+   "title": "기부물품 관리 및 회계처리 시행규칙",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000147069-154816705",
+   "org": "국립공원공단",
+   "title": "인사규정",
+   "parsed": true,
+   "named_refs": 5,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000147229-155241139",
+   "org": "공간정보품질관리원",
+   "title": "유연근무제 운영지침",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000147845-155838415",
+   "org": "한국철도공사",
+   "title": "취업규칙",
+   "parsed": true,
+   "named_refs": 5,
+   "unnamed": 8
+  },
+  {
+   "doc_id": "lawgo-2200000148083-155988257",
+   "org": "한국디자인진흥원",
+   "title": "문서관리규정",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000148345-166511003",
+   "org": "한국지능정보사회진흥원",
+   "title": "인사규정",
+   "parsed": true,
+   "named_refs": 7,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000148721-156431863",
+   "org": "한국지능정보사회진흥원",
+   "title": "복리후생규칙",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000148727-156431875",
+   "org": "한국지능정보사회진흥원",
+   "title": "자산관리규칙",
+   "parsed": true,
+   "named_refs": 6,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000148731-166324133",
+   "org": "한국지능정보사회진흥원",
+   "title": "보안업무규칙",
+   "parsed": true,
+   "named_refs": 7,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000150205-158493455",
+   "org": "공간정보품질관리원",
+   "title": "복리후생관리규정",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000150207-158493549",
+   "org": "공간정보품질관리원",
+   "title": "복무규정",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000150265-158542137",
+   "org": "공간정보품질관리원",
+   "title": "여비규정",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000150267-158542139",
+   "org": "공간정보품질관리원",
+   "title": "예산회계규정",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000150339-158735205",
+   "org": "국가철도공단",
+   "title": "직제규정",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000150467-164036537",
+   "org": "한국지능정보사회진흥원",
+   "title": "정보보안 기본지침",
+   "parsed": true,
+   "named_refs": 10,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000150479-158872695",
+   "org": "한국지능정보사회진흥원",
+   "title": "단말기 보안관리 지침",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000150623-159228005",
+   "org": "한국지능정보사회진흥원",
+   "title": "인사교류 운영지침",
+   "parsed": true,
+   "named_refs": 4,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000150859-159366641",
+   "org": "한국여성과학기술인육성재단",
+   "title": "인사 규정",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000151037-159496647",
+   "org": "한국환경공단",
+   "title": "보수규정",
+   "parsed": true,
+   "named_refs": 4,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000151037-159496649",
+   "org": "한국환경공단",
+   "title": "보수규정",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000151343-160246603",
+   "org": "한국여성과학기술인육성재단",
+   "title": "복무 규칙",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000151345-160246623",
+   "org": "한국여성과학기술인육성재단",
+   "title": "취업 규칙",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000151391-166323895",
+   "org": "한국지능정보사회진흥원",
+   "title": "인사관리규칙",
+   "parsed": true,
+   "named_refs": 14,
+   "unnamed": 6
+  },
+  {
+   "doc_id": "lawgo-2200000151803-166324139",
+   "org": "한국지능정보사회진흥원",
+   "title": "취업규칙",
+   "parsed": true,
+   "named_refs": 4,
+   "unnamed": 3
+  },
+  {
+   "doc_id": "lawgo-2200000152105-161120737",
+   "org": "국립공원공단",
+   "title": "연봉제시행규칙",
+   "parsed": true,
+   "named_refs": 6,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000152179-161180527",
+   "org": "대한적십자사",
+   "title": "명예퇴직 수당 등 지급 시행규칙",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000152179-161180529",
+   "org": "대한적십자사",
+   "title": "명예퇴직 수당 등 지급 시행규칙",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000152213-161180465",
+   "org": "대한적십자사",
+   "title": "인사위원회 시행규칙",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000152213-161180467",
+   "org": "대한적십자사",
+   "title": "인사위원회 시행규칙",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000152263-161180489",
+   "org": "한국문화예술위원회",
+   "title": "보수규정 시행세칙",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000152641-161549209",
+   "org": "한식진흥원",
+   "title": "인사규정",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 4
+  },
+  {
+   "doc_id": "lawgo-2200000152677-161552727",
+   "org": "한식진흥원",
+   "title": "복무규정",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000152679-161552859",
+   "org": "한식진흥원",
+   "title": "보수규정",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 9
+  },
+  {
+   "doc_id": "lawgo-2200000152683-161553097",
+   "org": "한식진흥원",
+   "title": "당직 및 비상근무 지침",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000152685-161553585",
+   "org": "한식진흥원",
+   "title": "계약직 직원의 관리지침",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000152967-161830771",
+   "org": "코레일네트웍스㈜",
+   "title": "보수 규정",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000152973-161888961",
+   "org": "코레일네트웍스㈜",
+   "title": "후생복지 규정",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000153001-161830791",
+   "org": "코레일네트웍스㈜",
+   "title": "위임전결 규정",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000153035-161941487",
+   "org": "코레일로지스(주)",
+   "title": "인사 규정",
+   "parsed": true,
+   "named_refs": 8,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000153073-161941403",
+   "org": "코레일로지스(주)",
+   "title": "노사협의회 규정",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000153109-162010631",
+   "org": "코레일로지스(주)",
+   "title": "직원채용세칙",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000153139-162037387",
+   "org": "한국환경공단",
+   "title": "회계규정",
+   "parsed": true,
+   "named_refs": 4,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000153139-162037389",
+   "org": "한국환경공단",
+   "title": "회계규정",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000153323-162157267",
+   "org": "국립공원공단",
+   "title": "보수규정",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000153325-162157409",
+   "org": "국립공원공단",
+   "title": "복리후생규정",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000153425-162197195",
+   "org": "한국고용노동교육원",
+   "title": "보수규정",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 8
+  },
+  {
+   "doc_id": "lawgo-2200000153447-162236569",
+   "org": "한국고용노동교육원",
+   "title": "위임전결규칙",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000153471-162197197",
+   "org": "한국고용노동교육원",
+   "title": "복무규정",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 6
+  },
+  {
+   "doc_id": "lawgo-2200000153473-162197199",
+   "org": "한국고용노동교육원",
+   "title": "상임임원 복무등에 관한 규정",
+   "parsed": true,
+   "named_refs": 5,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000153507-162319503",
+   "org": "한국토지주택공사",
+   "title": "인사규정 시행세칙",
+   "parsed": true,
+   "named_refs": 8,
+   "unnamed": 11
+  },
+  {
+   "doc_id": "lawgo-2200000153551-162319763",
+   "org": "한국토지주택공사",
+   "title": "교육훈련규정",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 6
+  },
+  {
+   "doc_id": "lawgo-2200000153697-162410347",
+   "org": "한국환경공단",
+   "title": "당직 및 비상근무세칙",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000153697-162410349",
+   "org": "한국환경공단",
+   "title": "당직 및 비상근무세칙",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000153811-162683617",
+   "org": "한국철도공사",
+   "title": "철도 전문교육훈련기관 운영 규정",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000154769-163704249",
+   "org": "한국디자인진흥원",
+   "title": "인사규정시행규칙",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000155079-164865605",
+   "org": "한국문화예술위원회",
+   "title": "사무처 운영규정",
+   "parsed": true,
+   "named_refs": 8,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000155169-164112451",
+   "org": "한국문화예술위원회",
+   "title": "직원복무규정",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000155187-164116303",
+   "org": "국립공원공단",
+   "title": "인사사무규칙",
+   "parsed": true,
+   "named_refs": 8,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000155489-164297429",
+   "org": "한국수산자원공단",
+   "title": "인사규정",
+   "parsed": true,
+   "named_refs": 6,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000155583-164351943",
+   "org": "한국수산자원공단",
+   "title": "보수규정 시행규칙",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000155739-164628847",
+   "org": "한국수산자원공단",
+   "title": "국외출장 규칙",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000156513-165038765",
+   "org": "국가철도공단",
+   "title": "보수규정",
+   "parsed": true,
+   "named_refs": 4,
+   "unnamed": 3
+  },
+  {
+   "doc_id": "lawgo-2200000156517-165039105",
+   "org": "국가철도공단",
+   "title": "복지후생규정",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000157003-166145833",
+   "org": "한국여성과학기술인육성재단",
+   "title": "계약사무규칙",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000157607-166541409",
+   "org": "한국환경공단",
+   "title": "임원 복무 등에 관한 규정",
+   "parsed": true,
+   "named_refs": 6,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000157607-166541411",
+   "org": "한국환경공단",
+   "title": "임원 복무 등에 관한 규정",
+   "parsed": true,
+   "named_refs": 5,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000158299-167378099",
+   "org": "한국환경공단",
+   "title": "보수규정세칙",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000158299-167378101",
+   "org": "한국환경공단",
+   "title": "보수규정세칙",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000158469-167749863",
+   "org": "국립공원공단",
+   "title": "당직 및 비상근무 규칙",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000158471-167564477",
+   "org": "국립공원공단",
+   "title": "상임임원복무규칙",
+   "parsed": true,
+   "named_refs": 5,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000158553-167678507",
+   "org": "한국교육과정평가원",
+   "title": "위임전결규칙",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000158993-167939897",
+   "org": "한식진흥원",
+   "title": "계약규정시행규칙",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000159279-168503213",
+   "org": "코레일로지스(주)",
+   "title": "급여규정",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 3
+  },
+  {
+   "doc_id": "lawgo-2200000159281-168503323",
+   "org": "코레일로지스(주)",
+   "title": "급여규정 시행세칙",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000159311-168562877",
+   "org": "코레일로지스(주)",
+   "title": "인사규정 시행세칙",
+   "parsed": true,
+   "named_refs": 8,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000159341-168562967",
+   "org": "코레일로지스(주)",
+   "title": "임원보수 및 복무 등에 관한 규정",
+   "parsed": true,
+   "named_refs": 4,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000159345-168564347",
+   "org": "한국토지주택공사",
+   "title": "취업규칙",
+   "parsed": true,
+   "named_refs": 7,
+   "unnamed": 2
+  },
+  {
+   "doc_id": "lawgo-2200000159359-168604903",
+   "org": "한국토지주택공사",
+   "title": "인사규정",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000159361-168604907",
+   "org": "한국토지주택공사",
+   "title": "여비규정",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000159365-168628241",
+   "org": "코레일로지스(주)",
+   "title": "취업규칙",
+   "parsed": true,
+   "named_refs": 7,
+   "unnamed": 3
+  },
+  {
+   "doc_id": "lawgo-2200000159423-168755217",
+   "org": "한국고용노동교육원",
+   "title": "강사 위촉 및 강사수당 지급 등에 관한 지침",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000159469-168865499",
+   "org": "한국문화예술위원회",
+   "title": "인사관리규정",
+   "parsed": true,
+   "named_refs": 5,
+   "unnamed": 2
+  },
+  {
+   "doc_id": "lawgo-2200000159479-168893967",
+   "org": "한국고용노동교육원",
+   "title": "인사규정 시행규칙",
+   "parsed": true,
+   "named_refs": 4,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000159533-168894029",
+   "org": "한국고용노동교육원",
+   "title": "인사규정",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 11
+  },
+  {
+   "doc_id": "lawgo-2200000160315-169355075",
+   "org": "한국교육과정평가원",
+   "title": "직제규정",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000160477-169537719",
+   "org": "국립공원공단",
+   "title": "회계감사인 선임위원회 운영규정",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000160849-170499513",
+   "org": "한국환경공단",
+   "title": "인사규정",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000160849-170500487",
+   "org": "한국환경공단",
+   "title": "인사규정",
+   "parsed": true,
+   "named_refs": 6,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000161005-170778013",
+   "org": "한국어촌어항공단",
+   "title": "취업규칙",
+   "parsed": true,
+   "named_refs": 6,
+   "unnamed": 2
+  },
+  {
+   "doc_id": "lawgo-2200000161007-170778015",
+   "org": "한국어촌어항공단",
+   "title": "인사규정시행세칙",
+   "parsed": true,
+   "named_refs": 4,
+   "unnamed": 4
+  },
+  {
+   "doc_id": "lawgo-2200000161009-170778151",
+   "org": "한국어촌어항공단",
+   "title": "위임전결규정",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000161027-170778145",
+   "org": "한국어촌어항공단",
+   "title": "인사규정",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 2
+  },
+  {
+   "doc_id": "lawgo-2200000161031-170778161",
+   "org": "한국어촌어항공단",
+   "title": "여비규정",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000161041-170792385",
+   "org": "대한적십자사",
+   "title": "직원 보수 운영규정",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000161041-170792387",
+   "org": "대한적십자사",
+   "title": "직원 보수 운영규정",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000161045-170792683",
+   "org": "대한적십자사",
+   "title": "계약사무 시행규칙",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000161061-170792647",
+   "org": "대한적십자사",
+   "title": "인사관리 시행규칙",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000161061-170792649",
+   "org": "대한적십자사",
+   "title": "인사관리 시행규칙",
+   "parsed": false,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000161197-170942783",
+   "org": "한국디자인진흥원",
+   "title": "보수규정시행규칙",
+   "parsed": true,
+   "named_refs": 4,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000161205-170942857",
+   "org": "한국디자인진흥원",
+   "title": "인사규정",
+   "parsed": true,
+   "named_refs": 7,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000161217-170958597",
+   "org": "한국어촌어항공단",
+   "title": "계약사무규정",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000161221-170942863",
+   "org": "한국디자인진흥원",
+   "title": "재무회계규정",
+   "parsed": true,
+   "named_refs": 10,
+   "unnamed": 6
+  },
+  {
+   "doc_id": "lawgo-2200000161235-170958583",
+   "org": "한국어촌어항공단",
+   "title": "물품관리규정",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000161275-170990793",
+   "org": "한국수산자원공단",
+   "title": "인사규정 시행규칙",
+   "parsed": true,
+   "named_refs": 5,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000161301-171004275",
+   "org": "국립공원공단",
+   "title": "근무평정규칙",
+   "parsed": true,
+   "named_refs": 5,
+   "unnamed": 3
+  },
+  {
+   "doc_id": "lawgo-2200000161391-171088273",
+   "org": "한국환경공단",
+   "title": "인사규정세칙",
+   "parsed": true,
+   "named_refs": 6,
+   "unnamed": 1
+  },
+  {
+   "doc_id": "lawgo-2200000161391-171088275",
+   "org": "한국환경공단",
+   "title": "인사규정세칙",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000161517-171299233",
+   "org": "한국교육과정평가원",
+   "title": "인사규정",
+   "parsed": true,
+   "named_refs": 2,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000161519-171299617",
+   "org": "한국교육과정평가원",
+   "title": "보수규정",
+   "parsed": true,
+   "named_refs": 3,
+   "unnamed": 3
+  },
+  {
+   "doc_id": "lawgo-2200000161551-171297357",
+   "org": "한국교육과정평가원",
+   "title": "복무규칙",
+   "parsed": true,
+   "named_refs": 0,
+   "unnamed": 0
+  },
+  {
+   "doc_id": "lawgo-2200000161553-171299549",
+   "org": "한국교육과정평가원",
+   "title": "취업규칙",
+   "parsed": true,
+   "named_refs": 1,
+   "unnamed": 1
+  }
+ ],
+ "mentions": [
+  {
+   "name": "회계관리규정",
+   "surface": "회계관리 규정",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000087581-139409081",
+   "src_title": "구분회계 운영 시행세칙",
+   "auto_target": "lawgo-2200000139199-148775367"
+  },
+  {
+   "name": "예산관리규정",
+   "surface": "예산관리 규정",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000087581-139409081",
+   "src_title": "구분회계 운영 시행세칙",
+   "auto_target": null
+  },
+  {
+   "name": "회계처리시행세칙",
+   "surface": "회계처리 시행세칙",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000087581-139409081",
+   "src_title": "구분회계 운영 시행세칙",
+   "auto_target": null
+  },
+  {
+   "name": "철도시설유지보수관리규정",
+   "surface": "철도시설 유지보수 관리규정",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000090343-130696147",
+   "src_title": "건축시설물 유지보수규정",
+   "auto_target": null
+  },
+  {
+   "name": "건축시설물유지보수시행세칙",
+   "surface": "건축시설물 유지보수 시행세칙",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000090343-130696147",
+   "src_title": "건축시설물 유지보수규정",
+   "auto_target": null
+  },
+  {
+   "name": "유지보수규정",
+   "surface": "유지보수규정",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000090343-130696147",
+   "src_title": "건축시설물 유지보수규정",
+   "auto_target": null
+  },
+  {
+   "name": "철도시설유지보수관리규정",
+   "surface": "철도시설 유지보수 관리규정",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000090347-130696145",
+   "src_title": "전기시설물 유지보수규정",
+   "auto_target": null
+  },
+  {
+   "name": "건축시설물유지보수규정",
+   "surface": "건축시설물 유지보수 규정",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000090347-130696145",
+   "src_title": "전기시설물 유지보수규정",
+   "auto_target": "lawgo-2200000090343-130696147"
+  },
+  {
+   "name": "유지보수규정",
+   "surface": "유지보수규정",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000090347-130696145",
+   "src_title": "전기시설물 유지보수규정",
+   "auto_target": null
+  },
+  {
+   "name": "예산편성규정",
+   "surface": "예산편성지침",
+   "org": "한식진흥원",
+   "src_doc": "lawgo-2200000090453-103987367",
+   "src_title": "회계규정",
+   "auto_target": null
+  },
+  {
+   "name": "복무규정",
+   "surface": "복무규정",
+   "org": "한식진흥원",
+   "src_doc": "lawgo-2200000090467-103987491",
+   "src_title": "시간외근무 등 시행지침",
+   "auto_target": "lawgo-2200000152677-161552727"
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한식진흥원",
+   "src_doc": "lawgo-2200000090467-103987491",
+   "src_title": "시간외근무 등 시행지침",
+   "auto_target": "lawgo-2200000152679-161552859"
+  },
+  {
+   "name": "물품관리규정",
+   "surface": "물품관리규정",
+   "org": "한국어촌어항공단",
+   "src_doc": "lawgo-2200000092705-138801545",
+   "src_title": "자산관리규정",
+   "auto_target": "lawgo-2200000161235-170958583"
+  },
+  {
+   "name": "회계규정",
+   "surface": "회계규정",
+   "org": "한국어촌어항공단",
+   "src_doc": "lawgo-2200000092705-138801545",
+   "src_title": "자산관리규정",
+   "auto_target": "lawgo-2200000126715-138837941"
+  },
+  {
+   "name": "계약규정",
+   "surface": "계약규정",
+   "org": "한국어촌어항공단",
+   "src_doc": "lawgo-2200000092705-138801545",
+   "src_title": "자산관리규정",
+   "auto_target": null
+  },
+  {
+   "name": "계약사무규정",
+   "surface": "계약사무규정",
+   "org": "한국어촌어항공단",
+   "src_doc": "lawgo-2200000092705-138801545",
+   "src_title": "자산관리규정",
+   "auto_target": "lawgo-2200000161217-170958597"
+  },
+  {
+   "name": "철도차량운전규정",
+   "surface": "철도차량운전규칙",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000103767-115778059",
+   "src_title": "관제교육훈련 운영 시행세칙",
+   "auto_target": null
+  },
+  {
+   "name": "도시철도운전규정",
+   "surface": "도시철도운전규칙",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000103767-115778059",
+   "src_title": "관제교육훈련 운영 시행세칙",
+   "auto_target": null
+  },
+  {
+   "name": "철도차량운전규정",
+   "surface": "철도차량운전규칙",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000103769-115778061",
+   "src_title": "운전교육훈련 운영 시행세칙",
+   "auto_target": null
+  },
+  {
+   "name": "도시철도운전규정",
+   "surface": "도시철도운전규칙",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000103769-115778061",
+   "src_title": "운전교육훈련 운영 시행세칙",
+   "auto_target": null
+  },
+  {
+   "name": "적극행정운영규정",
+   "surface": "적극행정 운영규정",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000111637-162036355",
+   "src_title": "징계규정",
+   "auto_target": null
+  },
+  {
+   "name": "감사위원회운영규정",
+   "surface": "감사위원회 운영 규정",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000117431-129142947",
+   "src_title": "내부회계 관리 규정",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국수산자원공단",
+   "src_doc": "lawgo-2200000119477-132916209",
+   "src_title": "교육훈련규칙",
+   "auto_target": "lawgo-2200000155489-164297429"
+  },
+  {
+   "name": "제안규정",
+   "surface": "제안규정",
+   "org": "한국수산자원공단",
+   "src_doc": "lawgo-2200000119477-132916209",
+   "src_title": "교육훈련규칙",
+   "auto_target": null
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한국수산자원공단",
+   "src_doc": "lawgo-2200000120197-132925795",
+   "src_title": "임원 보수규정",
+   "auto_target": "lawgo-2200000120231-132943265"
+  },
+  {
+   "name": "보안업무취급규정",
+   "surface": "보안업무취급규칙",
+   "org": "한국수산자원공단",
+   "src_doc": "lawgo-2200000120225-132942947",
+   "src_title": "문서관리규정",
+   "auto_target": null
+  },
+  {
+   "name": "기록물관리규정",
+   "surface": "기록물관리규정",
+   "org": "한국수산자원공단",
+   "src_doc": "lawgo-2200000120225-132942947",
+   "src_title": "문서관리규정",
+   "auto_target": "lawgo-2200000120311-132985287"
+  },
+  {
+   "name": "실무직근로자등운영규정",
+   "surface": "실무직 근로자 등 운영규칙",
+   "org": "한국수산자원공단",
+   "src_doc": "lawgo-2200000120231-132943265",
+   "src_title": "보수규정",
+   "auto_target": "lawgo-2200000122725-135109227"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국수산자원공단",
+   "src_doc": "lawgo-2200000120231-132943265",
+   "src_title": "보수규정",
+   "auto_target": "lawgo-2200000155489-164297429"
+  },
+  {
+   "name": "정보공개운영규정",
+   "surface": "정보공개 운영규칙",
+   "org": "한국수산자원공단",
+   "src_doc": "lawgo-2200000120311-132985287",
+   "src_title": "기록물관리규정",
+   "auto_target": null
+  },
+  {
+   "name": "보안규정",
+   "surface": "보안규칙",
+   "org": "한국수산자원공단",
+   "src_doc": "lawgo-2200000120311-132985287",
+   "src_title": "기록물관리규정",
+   "auto_target": null
+  },
+  {
+   "name": "복무규정",
+   "surface": "복무규정",
+   "org": "한국수산자원공단",
+   "src_doc": "lawgo-2200000120311-132985287",
+   "src_title": "기록물관리규정",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정시행규칙",
+   "surface": "인사규정 시행규칙",
+   "org": "한국수산자원공단",
+   "src_doc": "lawgo-2200000122725-135109227",
+   "src_title": "실무직 근로자 등 운영규칙",
+   "auto_target": "lawgo-2200000161275-170990793"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국수산자원공단",
+   "src_doc": "lawgo-2200000122725-135109227",
+   "src_title": "실무직 근로자 등 운영규칙",
+   "auto_target": "lawgo-2200000155489-164297429"
+  },
+  {
+   "name": "보수규정시행규칙",
+   "surface": "보수규정 시행규칙",
+   "org": "한국수산자원공단",
+   "src_doc": "lawgo-2200000122725-135109227",
+   "src_title": "실무직 근로자 등 운영규칙",
+   "auto_target": "lawgo-2200000155583-164351943"
+  },
+  {
+   "name": "취업규정",
+   "surface": "취업규칙",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000123145-135419209",
+   "src_title": "당직 및 비상근무 규정",
+   "auto_target": "lawgo-2200000159345-168564347"
+  },
+  {
+   "name": "복지후생규정시행세칙",
+   "surface": "복지후생규정 시행세칙",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000123157-135422249",
+   "src_title": "해외근무직원의 복무 등에 관한 규정",
+   "auto_target": null
+  },
+  {
+   "name": "학자금지급및대여규정",
+   "surface": "학자금 지급 및 대여 지침",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000123157-135422249",
+   "src_title": "해외근무직원의 복무 등에 관한 규정",
+   "auto_target": null
+  },
+  {
+   "name": "여비규정",
+   "surface": "여비규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000123157-135422249",
+   "src_title": "해외근무직원의 복무 등에 관한 규정",
+   "auto_target": "lawgo-2200000159361-168604907"
+  },
+  {
+   "name": "취업규정",
+   "surface": "취업규칙",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000123157-135422249",
+   "src_title": "해외근무직원의 복무 등에 관한 규정",
+   "auto_target": "lawgo-2200000159345-168564347"
+  },
+  {
+   "name": "보수규정",
+   "surface": "직원보수규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000123157-135422249",
+   "src_title": "해외근무직원의 복무 등에 관한 규정",
+   "auto_target": "lawgo-2200000124013-136267479"
+  },
+  {
+   "name": "복지후생규정",
+   "surface": "복지후생규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000123157-135422249",
+   "src_title": "해외근무직원의 복무 등에 관한 규정",
+   "auto_target": null
+  },
+  {
+   "name": "국외근무직원복무규정",
+   "surface": "국외근무직원복무규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000123157-135422249",
+   "src_title": "해외근무직원의 복무 등에 관한 규정",
+   "auto_target": null
+  },
+  {
+   "name": "국외근무직원복무관리규정",
+   "surface": "국외근무직원복무관리규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000123157-135422249",
+   "src_title": "해외근무직원의 복무 등에 관한 규정",
+   "auto_target": null
+  },
+  {
+   "name": "해외근무직원복무등에관한규정",
+   "surface": "해외근무직원 복무 등에 관한 규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000123157-135422249",
+   "src_title": "해외근무직원의 복무 등에 관한 규정",
+   "auto_target": null
+  },
+  {
+   "name": "보수규정",
+   "surface": "직원보수규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000123159-135422251",
+   "src_title": "임원보수규정",
+   "auto_target": "lawgo-2200000124013-136267479"
+  },
+  {
+   "name": "복지후생규정",
+   "surface": "복지후생규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000123159-135422251",
+   "src_title": "임원보수규정",
+   "auto_target": null
+  },
+  {
+   "name": "지속가능경영규정",
+   "surface": "지속가능경영규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000123159-135422251",
+   "src_title": "임원보수규정",
+   "auto_target": null
+  },
+  {
+   "name": "여비규정",
+   "surface": "여비규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000123165-135423147",
+   "src_title": "임원복무규정",
+   "auto_target": "lawgo-2200000159361-168604907"
+  },
+  {
+   "name": "국외출장운영에관한규정",
+   "surface": "국외출장 운영에 관한 지침",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000123165-135423147",
+   "src_title": "임원복무규정",
+   "auto_target": null
+  },
+  {
+   "name": "취업규정",
+   "surface": "취업규칙",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000123165-135423147",
+   "src_title": "임원복무규정",
+   "auto_target": "lawgo-2200000159345-168564347"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000124013-136267479",
+   "src_title": "직원보수규정",
+   "auto_target": "lawgo-2200000159359-168604903"
+  },
+  {
+   "name": "인사규정시행세칙",
+   "surface": "인사규정 시행세칙",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000124013-136267479",
+   "src_title": "직원보수규정",
+   "auto_target": "lawgo-2200000153507-162319503"
+  },
+  {
+   "name": "복지후생규정",
+   "surface": "복지후생규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000124013-136267479",
+   "src_title": "직원보수규정",
+   "auto_target": null
+  },
+  {
+   "name": "취업규정",
+   "surface": "취업규칙",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000124013-136267479",
+   "src_title": "직원보수규정",
+   "auto_target": "lawgo-2200000159345-168564347"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국농어촌공사",
+   "src_doc": "lawgo-2200000124633-136775615",
+   "src_title": "7급사원인사관리세칙",
+   "auto_target": "lawgo-2200000140411-169903721"
+  },
+  {
+   "name": "취업규정",
+   "surface": "취업규칙",
+   "org": "한국농어촌공사",
+   "src_doc": "lawgo-2200000124633-136775615",
+   "src_title": "7급사원인사관리세칙",
+   "auto_target": "lawgo-2200000140463-169903385"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국농어촌공사",
+   "src_doc": "lawgo-2200000124655-169906321",
+   "src_title": "공무직 인사관리세칙",
+   "auto_target": "lawgo-2200000140411-169903721"
+  },
+  {
+   "name": "취업규정",
+   "surface": "취업규칙",
+   "org": "한국농어촌공사",
+   "src_doc": "lawgo-2200000124655-169906321",
+   "src_title": "공무직 인사관리세칙",
+   "auto_target": "lawgo-2200000140463-169903385"
+  },
+  {
+   "name": "신분증관리규정",
+   "surface": "신분증 관리지침",
+   "org": "한국농어촌공사",
+   "src_doc": "lawgo-2200000124655-169906321",
+   "src_title": "공무직 인사관리세칙",
+   "auto_target": null
+  },
+  {
+   "name": "공무직연봉관리규정",
+   "surface": "공무직연봉관리세칙",
+   "org": "한국농어촌공사",
+   "src_doc": "lawgo-2200000124655-169906321",
+   "src_title": "공무직 인사관리세칙",
+   "auto_target": null
+  },
+  {
+   "name": "인사관리규정",
+   "surface": "인사관리세칙",
+   "org": "한국농어촌공사",
+   "src_doc": "lawgo-2200000124655-169906321",
+   "src_title": "공무직 인사관리세칙",
+   "auto_target": null
+  },
+  {
+   "name": "전문직직원관리및운영규정",
+   "surface": "전문직직원관리및운영지침",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000124783-136868607",
+   "src_title": "계약직채용및운영규정",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000124783-136868607",
+   "src_title": "계약직채용및운영규정",
+   "auto_target": "lawgo-2200000138623-148121671"
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000124783-136868607",
+   "src_title": "계약직채용및운영규정",
+   "auto_target": "lawgo-2200000156513-165038765"
+  },
+  {
+   "name": "여비규정",
+   "surface": "여비규정",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000124783-136868607",
+   "src_title": "계약직채용및운영규정",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000124861-136883719",
+   "src_title": "취업규칙",
+   "auto_target": "lawgo-2200000138623-148121671"
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000124861-136883719",
+   "src_title": "취업규칙",
+   "auto_target": "lawgo-2200000156513-165038765"
+  },
+  {
+   "name": "예산규정",
+   "surface": "예산지침",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000124861-136883719",
+   "src_title": "취업규칙",
+   "auto_target": null
+  },
+  {
+   "name": "여비규정",
+   "surface": "여비규정",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000124861-136883719",
+   "src_title": "취업규칙",
+   "auto_target": null
+  },
+  {
+   "name": "안전관리규정",
+   "surface": "안전관리규정",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000124861-136883719",
+   "src_title": "취업규칙",
+   "auto_target": null
+  },
+  {
+   "name": "후생복지규정",
+   "surface": "후생복지규정",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000124861-136883719",
+   "src_title": "취업규칙",
+   "auto_target": null
+  },
+  {
+   "name": "교육훈련규정",
+   "surface": "교육훈련규정",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000124861-136883719",
+   "src_title": "취업규칙",
+   "auto_target": null
+  },
+  {
+   "name": "회계사무규정",
+   "surface": "회계사무규칙",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000124863-136883861",
+   "src_title": "회계규정",
+   "auto_target": null
+  },
+  {
+   "name": "사무관리규정",
+   "surface": "사무관리규정",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000124863-136883861",
+   "src_title": "회계규정",
+   "auto_target": null
+  },
+  {
+   "name": "예산편성규정",
+   "surface": "예산편성지침",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000124863-136883861",
+   "src_title": "회계규정",
+   "auto_target": null
+  },
+  {
+   "name": "여비업무처리규정",
+   "surface": "여비업무 처리지침",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000125535-138020137",
+   "src_title": "여비규정",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000125535-138020137",
+   "src_title": "여비규정",
+   "auto_target": "lawgo-2200000160849-170500487"
+  },
+  {
+   "name": "여비업무처리규정",
+   "surface": "「여비업무 처리지침",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000125535-138020139",
+   "src_title": "여비규정",
+   "auto_target": null
+  },
+  {
+   "name": "사무관리규정",
+   "surface": "사무관리규정",
+   "org": "한국어촌어항공단",
+   "src_doc": "lawgo-2200000126715-138837941",
+   "src_title": "회계규정",
+   "auto_target": null
+  },
+  {
+   "name": "계약사무규정",
+   "surface": "계약사무규정",
+   "org": "한국어촌어항공단",
+   "src_doc": "lawgo-2200000126715-138837941",
+   "src_title": "회계규정",
+   "auto_target": "lawgo-2200000161217-170958597"
+  },
+  {
+   "name": "자산관리규정",
+   "surface": "자산관리규정",
+   "org": "한국어촌어항공단",
+   "src_doc": "lawgo-2200000126715-138837941",
+   "src_title": "회계규정",
+   "auto_target": "lawgo-2200000092705-138801545"
+  },
+  {
+   "name": "예산편성규정",
+   "surface": "예산편성지침",
+   "org": "한국어촌어항공단",
+   "src_doc": "lawgo-2200000126715-138837941",
+   "src_title": "회계규정",
+   "auto_target": null
+  },
+  {
+   "name": "자체결산규정",
+   "surface": "자체결산지침",
+   "org": "한국어촌어항공단",
+   "src_doc": "lawgo-2200000126715-138837941",
+   "src_title": "회계규정",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국교육과정평가원",
+   "src_doc": "lawgo-2200000126735-138986153",
+   "src_title": "인사규정시행규칙",
+   "auto_target": "lawgo-2200000161517-171299233"
+  },
+  {
+   "name": "계약사무처리규정",
+   "surface": "계약사무처리규정",
+   "org": "공간정보품질관리원",
+   "src_doc": "lawgo-2200000127635-139764593",
+   "src_title": "협상에 의한 계약 제안서평가위원회 운영지침",
+   "auto_target": "lawgo-2200000142627-151273705"
+  },
+  {
+   "name": "여비규정",
+   "surface": "여비규정",
+   "org": "공간정보품질관리원",
+   "src_doc": "lawgo-2200000127639-139764745",
+   "src_title": "이사회 등 회의수당 지급 지침",
+   "auto_target": "lawgo-2200000150265-158542137"
+  },
+  {
+   "name": "전문가활용수당지급규정",
+   "surface": "전문가활용수당지급규칙",
+   "org": "한국기상산업기술원",
+   "src_doc": "lawgo-2200000132455-142977913",
+   "src_title": "기록관리규정",
+   "auto_target": null
+  },
+  {
+   "name": "문서분류및보관보존규정",
+   "surface": "문서분류 및 보관·보존규칙",
+   "org": "한국기상산업기술원",
+   "src_doc": "lawgo-2200000132455-142977913",
+   "src_title": "기록관리규정",
+   "auto_target": null
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000134551-143956271",
+   "src_title": "취업규칙",
+   "auto_target": "lawgo-2200000146629-168865657"
+  },
+  {
+   "name": "인사관리규정",
+   "surface": "인사관리규정",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000134551-143956271",
+   "src_title": "취업규칙",
+   "auto_target": "lawgo-2200000159469-168865499"
+  },
+  {
+   "name": "복무규정",
+   "surface": "복무규정",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000134551-143956271",
+   "src_title": "취업규칙",
+   "auto_target": "lawgo-2200000155169-164112451"
+  },
+  {
+   "name": "인사관리규정",
+   "surface": "인사관리규정",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000136931-145804077",
+   "src_title": "교육훈련규정",
+   "auto_target": "lawgo-2200000159469-168865499"
+  },
+  {
+   "name": "보안업무규정",
+   "surface": "보안업무규정",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000137553-146350807",
+   "src_title": "개인정보보호지침",
+   "auto_target": "lawgo-2200000137491-146348027"
+  },
+  {
+   "name": "감사원규정",
+   "surface": "감사원규칙",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000137553-146350807",
+   "src_title": "개인정보보호지침",
+   "auto_target": null
+  },
+  {
+   "name": "취업규정",
+   "surface": "취업규칙",
+   "org": "코레일네트웍스㈜",
+   "src_doc": "lawgo-2200000137691-146529185",
+   "src_title": "안전보건관리 규정",
+   "auto_target": "lawgo-2200000146281-154395281"
+  },
+  {
+   "name": "영상정보처리기기설치•운영규정",
+   "surface": "영상정보처리기기 설치•운영규칙",
+   "org": "한국고용노동교육원",
+   "src_doc": "lawgo-2200000138555-148127831",
+   "src_title": "개인정보보호규칙",
+   "auto_target": null
+  },
+  {
+   "name": "채용규정",
+   "surface": "직원채용세칙",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000138623-148121671",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "교육훈련규정",
+   "surface": "교육훈련규정",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000138623-148121671",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000138623-148121671",
+   "src_title": "인사규정",
+   "auto_target": "lawgo-2200000156513-165038765"
+  },
+  {
+   "name": "여비규정",
+   "surface": "여비규정",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000138623-148121671",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "상임고문규정",
+   "surface": "상임고문규정",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000138623-148121671",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "복무규정",
+   "surface": "복무규정",
+   "org": "한국고용노동교육원",
+   "src_doc": "lawgo-2200000138707-148163725",
+   "src_title": "비상근무 규칙",
+   "auto_target": "lawgo-2200000153471-162197197"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000138789-148234387",
+   "src_title": "복무규칙",
+   "auto_target": "lawgo-2200000147069-154816705"
+  },
+  {
+   "name": "당직근무규정",
+   "surface": "당직근무규칙",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000138789-148234387",
+   "src_title": "복무규칙",
+   "auto_target": null
+  },
+  {
+   "name": "보안업무규정",
+   "surface": "보안업무규칙",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000138789-148234387",
+   "src_title": "복무규칙",
+   "auto_target": null
+  },
+  {
+   "name": "복리후생규정",
+   "surface": "복리후생규정",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000138789-148234387",
+   "src_title": "복무규칙",
+   "auto_target": "lawgo-2200000153325-162157409"
+  },
+  {
+   "name": "여비규정",
+   "surface": "여비규칙",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000138789-148234387",
+   "src_title": "복무규칙",
+   "auto_target": null
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000138789-148234387",
+   "src_title": "복무규칙",
+   "auto_target": "lawgo-2200000153323-162157267"
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한국교육과정평가원",
+   "src_doc": "lawgo-2200000138969-148384617",
+   "src_title": "보수규정시행규칙",
+   "auto_target": "lawgo-2200000161519-171299617"
+  },
+  {
+   "name": "회계규정",
+   "surface": "회계규칙",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000139199-148775367",
+   "src_title": "회계 관리 규정",
+   "auto_target": null
+  },
+  {
+   "name": "물품관리규정",
+   "surface": "물품관리규정",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000139199-148775367",
+   "src_title": "회계 관리 규정",
+   "auto_target": null
+  },
+  {
+   "name": "자산관리규정",
+   "surface": "자산관리규정",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000139199-148775367",
+   "src_title": "회계 관리 규정",
+   "auto_target": null
+  },
+  {
+   "name": "계약업무처리시행세칙",
+   "surface": "계약업무처리 시행세칙",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000139199-148775367",
+   "src_title": "회계 관리 규정",
+   "auto_target": "lawgo-2200000139267-148837797"
+  },
+  {
+   "name": "문서관리규정",
+   "surface": "문서관리규정",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000139199-148775367",
+   "src_title": "회계 관리 규정",
+   "auto_target": null
+  },
+  {
+   "name": "회계처리시행세칙",
+   "surface": "회계처리 시행세칙",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000139199-148775367",
+   "src_title": "회계 관리 규정",
+   "auto_target": null
+  },
+  {
+   "name": "내부회계관리규정",
+   "surface": "내부회계 관리 규정",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000139199-148775367",
+   "src_title": "회계 관리 규정",
+   "auto_target": "lawgo-2200000117431-129142947"
+  },
+  {
+   "name": "구분회계운영시행세칙",
+   "surface": "구분회계 운영 시행세칙",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000139199-148775367",
+   "src_title": "회계 관리 규정",
+   "auto_target": "lawgo-2200000087581-139409081"
+  },
+  {
+   "name": "기록물관리규정",
+   "surface": "기록물 관리 규정",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000139199-148775367",
+   "src_title": "회계 관리 규정",
+   "auto_target": null
+  },
+  {
+   "name": "감사원감사사무처리규정",
+   "surface": "감사원 감사사무 처리규칙",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000139199-148775367",
+   "src_title": "회계 관리 규정",
+   "auto_target": null
+  },
+  {
+   "name": "비유동자산회계처리시행세칙",
+   "surface": "비유동자산 회계처리 시행세칙",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000139199-148775367",
+   "src_title": "회계 관리 규정",
+   "auto_target": null
+  },
+  {
+   "name": "계약사무규정",
+   "surface": "계약사무규칙",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000139267-148837797",
+   "src_title": "계약업무처리 시행세칙",
+   "auto_target": null
+  },
+  {
+   "name": "입찰참가자격등록규정",
+   "surface": "입찰참가자격등록규정",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000139267-148837797",
+   "src_title": "계약업무처리 시행세칙",
+   "auto_target": null
+  },
+  {
+   "name": "물품관리규정",
+   "surface": "물품관리규정",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000139267-148837797",
+   "src_title": "계약업무처리 시행세칙",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국기상산업기술원",
+   "src_doc": "lawgo-2200000139477-149010133",
+   "src_title": "공무직 관리규칙",
+   "auto_target": "lawgo-2200000139549-149061019"
+  },
+  {
+   "name": "퇴직금지급규정",
+   "surface": "퇴직금 지급규칙",
+   "org": "한국기상산업기술원",
+   "src_doc": "lawgo-2200000139477-149010133",
+   "src_title": "공무직 관리규칙",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국기상산업기술원",
+   "src_doc": "lawgo-2200000139479-149010157",
+   "src_title": "근무성적평정규칙",
+   "auto_target": "lawgo-2200000139549-149061019"
+  },
+  {
+   "name": "계약직직원등운영규정",
+   "surface": "계약직 직원 등 운영규칙",
+   "org": "한국기상산업기술원",
+   "src_doc": "lawgo-2200000139549-149061019",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "공무직관리규정",
+   "surface": "공무직 관리규칙",
+   "org": "한국기상산업기술원",
+   "src_doc": "lawgo-2200000139549-149061019",
+   "src_title": "인사규정",
+   "auto_target": "lawgo-2200000139477-149010133"
+  },
+  {
+   "name": "복무규정",
+   "surface": "복무규정",
+   "org": "한국기상산업기술원",
+   "src_doc": "lawgo-2200000139549-149061019",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규칙",
+   "org": "한국기상산업기술원",
+   "src_doc": "lawgo-2200000139549-149061019",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "해외사무소운영규정",
+   "surface": "해외사무소 운영규칙",
+   "org": "한국기상산업기술원",
+   "src_doc": "lawgo-2200000139549-149061019",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "징계규정",
+   "surface": "징계규칙",
+   "org": "한국기상산업기술원",
+   "src_doc": "lawgo-2200000139549-149061019",
+   "src_title": "인사규정",
+   "auto_target": "lawgo-2200000139595-149094511"
+  },
+  {
+   "name": "근무성적평정규정",
+   "surface": "근무성적평정규칙",
+   "org": "한국기상산업기술원",
+   "src_doc": "lawgo-2200000139549-149061019",
+   "src_title": "인사규정",
+   "auto_target": "lawgo-2200000139479-149010157"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국기상산업기술원",
+   "src_doc": "lawgo-2200000139595-149094511",
+   "src_title": "징계규칙",
+   "auto_target": "lawgo-2200000139549-149061019"
+  },
+  {
+   "name": "차량관리규정",
+   "surface": "차량관리규칙",
+   "org": "한국기상산업기술원",
+   "src_doc": "lawgo-2200000139595-149094511",
+   "src_title": "징계규칙",
+   "auto_target": null
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한국교육과정평가원",
+   "src_doc": "lawgo-2200000140245-149601769",
+   "src_title": "수당지급규칙",
+   "auto_target": "lawgo-2200000161519-171299617"
+  },
+  {
+   "name": "복무규정",
+   "surface": "복무규칙",
+   "org": "한국교육과정평가원",
+   "src_doc": "lawgo-2200000140245-149601769",
+   "src_title": "수당지급규칙",
+   "auto_target": "lawgo-2200000161551-171297357"
+  },
+  {
+   "name": "취업규정",
+   "surface": "취업규칙",
+   "org": "한국농어촌공사",
+   "src_doc": "lawgo-2200000140411-169903721",
+   "src_title": "인사규정",
+   "auto_target": "lawgo-2200000140463-169903385"
+  },
+  {
+   "name": "사내벤처운영규정",
+   "surface": "사내벤처 운영지침",
+   "org": "한국농어촌공사",
+   "src_doc": "lawgo-2200000140411-169903721",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "채용관리규정",
+   "surface": "채용관리세칙",
+   "org": "한국농어촌공사",
+   "src_doc": "lawgo-2200000140411-169903721",
+   "src_title": "인사규정",
+   "auto_target": "lawgo-2200000140475-164853707"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국농어촌공사",
+   "src_doc": "lawgo-2200000140413-169903343",
+   "src_title": "인사규정 시행세칙",
+   "auto_target": "lawgo-2200000140411-169903721"
+  },
+  {
+   "name": "취업규정",
+   "surface": "취업규칙",
+   "org": "한국농어촌공사",
+   "src_doc": "lawgo-2200000140413-169903343",
+   "src_title": "인사규정 시행세칙",
+   "auto_target": "lawgo-2200000140463-169903385"
+  },
+  {
+   "name": "지식제안규정",
+   "surface": "지식제안규정",
+   "org": "한국농어촌공사",
+   "src_doc": "lawgo-2200000140413-169903343",
+   "src_title": "인사규정 시행세칙",
+   "auto_target": null
+  },
+  {
+   "name": "인재육성규정",
+   "surface": "인재육성규정",
+   "org": "한국농어촌공사",
+   "src_doc": "lawgo-2200000140413-169903343",
+   "src_title": "인사규정 시행세칙",
+   "auto_target": "lawgo-2200000140015-160918485"
+  },
+  {
+   "name": "사내벤처운영규정",
+   "surface": "사내벤처 운영지침",
+   "org": "한국농어촌공사",
+   "src_doc": "lawgo-2200000140463-169903385",
+   "src_title": "취업규칙",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국농어촌공사",
+   "src_doc": "lawgo-2200000140463-169903385",
+   "src_title": "취업규칙",
+   "auto_target": "lawgo-2200000140411-169903721"
+  },
+  {
+   "name": "기록물관리규정",
+   "surface": "기록물관리규정",
+   "org": "한국농어촌공사",
+   "src_doc": "lawgo-2200000140463-169903385",
+   "src_title": "취업규칙",
+   "auto_target": null
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한국농어촌공사",
+   "src_doc": "lawgo-2200000140463-169903385",
+   "src_title": "취업규칙",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국농어촌공사",
+   "src_doc": "lawgo-2200000140475-164853707",
+   "src_title": "채용관리세칙",
+   "auto_target": "lawgo-2200000140411-169903721"
+  },
+  {
+   "name": "취업규정",
+   "surface": "취업규칙",
+   "org": "한국농어촌공사",
+   "src_doc": "lawgo-2200000140475-164853707",
+   "src_title": "채용관리세칙",
+   "auto_target": "lawgo-2200000140463-169903385"
+  },
+  {
+   "name": "인사규정세칙",
+   "surface": "인사규정세칙",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000140559-149686421",
+   "src_title": "회계규정세칙",
+   "auto_target": "lawgo-2200000161391-171088275"
+  },
+  {
+   "name": "문서사무규정",
+   "surface": "문서사무규정",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000140559-149686421",
+   "src_title": "회계규정세칙",
+   "auto_target": null
+  },
+  {
+   "name": "회계규정",
+   "surface": "회계규정",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000140559-149686421",
+   "src_title": "회계규정세칙",
+   "auto_target": "lawgo-2200000153139-162037389"
+  },
+  {
+   "name": "재무관사무처리규정",
+   "surface": "재무관사무처리규칙",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000140559-149686421",
+   "src_title": "회계규정세칙",
+   "auto_target": null
+  },
+  {
+   "name": "회계규정시행세칙",
+   "surface": "회계규정 시행세칙",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000140559-149686421",
+   "src_title": "회계규정세칙",
+   "auto_target": null
+  },
+  {
+   "name": "문서규정",
+   "surface": "문서규정",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000140559-149686423",
+   "src_title": "회계규정세칙",
+   "auto_target": null
+  },
+  {
+   "name": "문서사무규정",
+   "surface": "「문서사무규정",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000140559-149686423",
+   "src_title": "회계규정세칙",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000140715-149835045",
+   "src_title": "보수규정",
+   "auto_target": "lawgo-2200000161205-170942857"
+  },
+  {
+   "name": "복무규정",
+   "surface": "복무규정",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000140715-149835045",
+   "src_title": "보수규정",
+   "auto_target": null
+  },
+  {
+   "name": "해외사무소운영규정",
+   "surface": "해외사무소 운영규칙",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000140715-149835045",
+   "src_title": "보수규정",
+   "auto_target": "lawgo-2200000140883-150006287"
+  },
+  {
+   "name": "여비규정",
+   "surface": "여비규정",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000140809-149884503",
+   "src_title": "임원 복무지침",
+   "auto_target": "lawgo-2200000140797-149884465"
+  },
+  {
+   "name": "복무규정",
+   "surface": "복무규정",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000140809-149884503",
+   "src_title": "임원 복무지침",
+   "auto_target": null
+  },
+  {
+   "name": "여비규정",
+   "surface": "여비규정",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000140883-150006287",
+   "src_title": "해외사무소 운영규칙",
+   "auto_target": "lawgo-2200000140797-149884465"
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000140883-150006287",
+   "src_title": "해외사무소 운영규칙",
+   "auto_target": "lawgo-2200000140715-149835045"
+  },
+  {
+   "name": "보수규정시행규칙",
+   "surface": "보수규정 시행규칙",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000140883-150006287",
+   "src_title": "해외사무소 운영규칙",
+   "auto_target": "lawgo-2200000161197-170942783"
+  },
+  {
+   "name": "예산편성규정",
+   "surface": "예산편성지침",
+   "org": "한국여성과학기술인육성재단",
+   "src_doc": "lawgo-2200000141587-150731249",
+   "src_title": "회계 규정",
+   "auto_target": null
+  },
+  {
+   "name": "급여규정",
+   "surface": "급여규정",
+   "org": "한국여성과학기술인육성재단",
+   "src_doc": "lawgo-2200000141593-150731527",
+   "src_title": "연봉제 시행규칙",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국여성과학기술인육성재단",
+   "src_doc": "lawgo-2200000141593-150731527",
+   "src_title": "연봉제 시행규칙",
+   "auto_target": "lawgo-2200000150859-159366641"
+  },
+  {
+   "name": "복무규정",
+   "surface": "복무규칙",
+   "org": "한국여성과학기술인육성재단",
+   "src_doc": "lawgo-2200000141627-150734527",
+   "src_title": "교육훈련 시행규칙",
+   "auto_target": "lawgo-2200000151343-160246603"
+  },
+  {
+   "name": "복무규정",
+   "surface": "복무규칙",
+   "org": "한국여성과학기술인육성재단",
+   "src_doc": "lawgo-2200000141631-150734607",
+   "src_title": "상임임원 복무규칙",
+   "auto_target": "lawgo-2200000151343-160246603"
+  },
+  {
+   "name": "회계규정",
+   "surface": "회계규정",
+   "org": "한국여성과학기술인육성재단",
+   "src_doc": "lawgo-2200000141675-150734797",
+   "src_title": "물품관리지침",
+   "auto_target": "lawgo-2200000141587-150731249"
+  },
+  {
+   "name": "계약운영규정",
+   "surface": "계약운영규정",
+   "org": "공간정보품질관리원",
+   "src_doc": "lawgo-2200000142627-151273705",
+   "src_title": "계약사무처리규정",
+   "auto_target": null
+  },
+  {
+   "name": "관리운영규정",
+   "surface": "관리운영규정",
+   "org": "코레일네트웍스㈜",
+   "src_doc": "lawgo-2200000146277-154395323",
+   "src_title": "자산관리 규정",
+   "auto_target": null
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "코레일네트웍스㈜",
+   "src_doc": "lawgo-2200000146279-154395385",
+   "src_title": "직제 규정",
+   "auto_target": "lawgo-2200000152967-161830771"
+  },
+  {
+   "name": "보수규정시행세칙",
+   "surface": "보수규정 시행세칙",
+   "org": "코레일네트웍스㈜",
+   "src_doc": "lawgo-2200000146279-154395385",
+   "src_title": "직제 규정",
+   "auto_target": null
+  },
+  {
+   "name": "정보공개규정",
+   "surface": "정보공개 지침",
+   "org": "코레일네트웍스㈜",
+   "src_doc": "lawgo-2200000146279-154395385",
+   "src_title": "직제 규정",
+   "auto_target": null
+  },
+  {
+   "name": "후생복지규정",
+   "surface": "후생복지규정",
+   "org": "코레일네트웍스㈜",
+   "src_doc": "lawgo-2200000146279-154395385",
+   "src_title": "직제 규정",
+   "auto_target": "lawgo-2200000152973-161888961"
+  },
+  {
+   "name": "안전보건관리규정",
+   "surface": "안전보건관리 규정",
+   "org": "코레일네트웍스㈜",
+   "src_doc": "lawgo-2200000146279-154395385",
+   "src_title": "직제 규정",
+   "auto_target": "lawgo-2200000137691-146529185"
+  },
+  {
+   "name": "차량유지비지원규정",
+   "surface": "차량유지비 지원세칙",
+   "org": "코레일네트웍스㈜",
+   "src_doc": "lawgo-2200000146279-154395385",
+   "src_title": "직제 규정",
+   "auto_target": null
+  },
+  {
+   "name": "계약업무처리규정",
+   "surface": "계약업무처리 지침",
+   "org": "코레일네트웍스㈜",
+   "src_doc": "lawgo-2200000146279-154395385",
+   "src_title": "직제 규정",
+   "auto_target": null
+  },
+  {
+   "name": "보관금관리규정",
+   "surface": "보관금 관리 지침",
+   "org": "코레일네트웍스㈜",
+   "src_doc": "lawgo-2200000146279-154395385",
+   "src_title": "직제 규정",
+   "auto_target": null
+  },
+  {
+   "name": "미수채권관리규정",
+   "surface": "미수채권 관리 지침",
+   "org": "코레일네트웍스㈜",
+   "src_doc": "lawgo-2200000146279-154395385",
+   "src_title": "직제 규정",
+   "auto_target": null
+  },
+  {
+   "name": "예산성과금운영규정",
+   "surface": "예산성과금 운영 지침",
+   "org": "코레일네트웍스㈜",
+   "src_doc": "lawgo-2200000146279-154395385",
+   "src_title": "직제 규정",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "코레일네트웍스㈜",
+   "src_doc": "lawgo-2200000146279-154395385",
+   "src_title": "직제 규정",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "코레일네트웍스㈜",
+   "src_doc": "lawgo-2200000146281-154395281",
+   "src_title": "취업규칙",
+   "auto_target": null
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "코레일네트웍스㈜",
+   "src_doc": "lawgo-2200000146281-154395281",
+   "src_title": "취업규칙",
+   "auto_target": "lawgo-2200000152967-161830771"
+  },
+  {
+   "name": "여비지급규정",
+   "surface": "여비지급규정",
+   "org": "코레일네트웍스㈜",
+   "src_doc": "lawgo-2200000146281-154395281",
+   "src_title": "취업규칙",
+   "auto_target": null
+  },
+  {
+   "name": "안전보건관리규정",
+   "surface": "안전보건관리규정",
+   "org": "코레일네트웍스㈜",
+   "src_doc": "lawgo-2200000146281-154395281",
+   "src_title": "취업규칙",
+   "auto_target": "lawgo-2200000137691-146529185"
+  },
+  {
+   "name": "직무관련범죄자체고발규정",
+   "surface": "직무관련범죄 자체 고발지침",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000146429-154512083",
+   "src_title": "징계규정",
+   "auto_target": "lawgo-2200000088813-102817227"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000146429-154512083",
+   "src_title": "징계규정",
+   "auto_target": "lawgo-2200000153035-161941487"
+  },
+  {
+   "name": "인사관리규정",
+   "surface": "인사관리규정",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000146629-154681801",
+   "src_title": "보수규정",
+   "auto_target": "lawgo-2200000159469-168865499"
+  },
+  {
+   "name": "보수규정시행세칙",
+   "surface": "보수규정 시행세칙",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000146629-154681801",
+   "src_title": "보수규정",
+   "auto_target": "lawgo-2200000152263-161180489"
+  },
+  {
+   "name": "인사관리규정",
+   "surface": "인사관리규정",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000146629-168865657",
+   "src_title": "보수규정",
+   "auto_target": "lawgo-2200000159469-168865499"
+  },
+  {
+   "name": "보수규정시행세칙",
+   "surface": "보수규정 시행세칙",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000146629-168865657",
+   "src_title": "보수규정",
+   "auto_target": "lawgo-2200000152263-161180489"
+  },
+  {
+   "name": "사업기관등설치운영규정",
+   "surface": "사업기관 등 설치 운영규정",
+   "org": "대한적십자사",
+   "src_doc": "lawgo-2200000146641-154685903",
+   "src_title": "여비 운영규정",
+   "auto_target": null
+  },
+  {
+   "name": "사업기관등설치운영규정",
+   "surface": "사업기관 등 설치 운영규정",
+   "org": "대한적십자사",
+   "src_doc": "lawgo-2200000146657-154687051",
+   "src_title": "재산관리 시행규칙",
+   "auto_target": null
+  },
+  {
+   "name": "기부물품관리및회계처리시행규칙",
+   "surface": "기부물품 관리 및 회계처리 시행규칙",
+   "org": "대한적십자사",
+   "src_doc": "lawgo-2200000146657-154687051",
+   "src_title": "재산관리 시행규칙",
+   "auto_target": "lawgo-2200000146783-154705789"
+  },
+  {
+   "name": "운영규정",
+   "surface": "직원운영규정",
+   "org": "대한적십자사",
+   "src_doc": "lawgo-2200000146731-154704959",
+   "src_title": "민원사무 처리 시행규칙",
+   "auto_target": null
+  },
+  {
+   "name": "여비운영규정",
+   "surface": "여비 운영규정",
+   "org": "대한적십자사",
+   "src_doc": "lawgo-2200000146781-154705229",
+   "src_title": "국외 파견직원 복무 지원 등에 관한 시행규칙",
+   "auto_target": "lawgo-2200000146641-154685903"
+  },
+  {
+   "name": "여비운영규정",
+   "surface": "여비 운영규정",
+   "org": "대한적십자사",
+   "src_doc": "lawgo-2200000146781-154705231",
+   "src_title": "국외 파견직원 복무 지원 등에 관한 시행규칙",
+   "auto_target": "lawgo-2200000146641-154685903"
+  },
+  {
+   "name": "해외장기파견및단기출장직원의보험가입규정",
+   "surface": "해외장기파견 및 단기출장 직원의 보험가입 지침",
+   "org": "대한적십자사",
+   "src_doc": "lawgo-2200000146781-154705231",
+   "src_title": "국외 파견직원 복무 지원 등에 관한 시행규칙",
+   "auto_target": null
+  },
+  {
+   "name": "재산관리시행규칙",
+   "surface": "재산관리 시행규칙",
+   "org": "대한적십자사",
+   "src_doc": "lawgo-2200000146783-154705789",
+   "src_title": "기부물품 관리 및 회계처리 시행규칙",
+   "auto_target": "lawgo-2200000146657-154687051"
+  },
+  {
+   "name": "근무평정규정",
+   "surface": "근무평정규칙",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000147069-154816705",
+   "src_title": "인사규정",
+   "auto_target": "lawgo-2200000161301-171004275"
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000147069-154816705",
+   "src_title": "인사규정",
+   "auto_target": "lawgo-2200000153323-162157267"
+  },
+  {
+   "name": "교육규정",
+   "surface": "교육규칙",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000147069-154816705",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "복무규정",
+   "surface": "복무규칙",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000147069-154816705",
+   "src_title": "인사규정",
+   "auto_target": "lawgo-2200000138789-148234387"
+  },
+  {
+   "name": "인사사무규정",
+   "surface": "인사사무규칙",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000147069-154816705",
+   "src_title": "인사규정",
+   "auto_target": "lawgo-2200000155187-164116303"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000147845-155838415",
+   "src_title": "취업규칙",
+   "auto_target": null
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000147845-155838415",
+   "src_title": "취업규칙",
+   "auto_target": null
+  },
+  {
+   "name": "보수규정시행세칙",
+   "surface": "보수규정 시행세칙",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000147845-155838415",
+   "src_title": "취업규칙",
+   "auto_target": null
+  },
+  {
+   "name": "여비및시험수당지급규정",
+   "surface": "여비 및 시험수당 지급 세칙",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000147845-155838415",
+   "src_title": "취업규칙",
+   "auto_target": null
+  },
+  {
+   "name": "교육훈련규정",
+   "surface": "교육훈련 규정",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000147845-155838415",
+   "src_title": "취업규칙",
+   "auto_target": null
+  },
+  {
+   "name": "징계규정",
+   "surface": "징계규정",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000148345-166511003",
+   "src_title": "인사규정",
+   "auto_target": "lawgo-2200000111637-162036355"
+  },
+  {
+   "name": "인사관리규정",
+   "surface": "인사관리규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000148345-166511003",
+   "src_title": "인사규정",
+   "auto_target": "lawgo-2200000151391-166323895"
+  },
+  {
+   "name": "급여규정",
+   "surface": "급여규정",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000148345-166511003",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "퇴직금규정",
+   "surface": "퇴직금규정",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000148345-166511003",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "감사규정",
+   "surface": "감사규정",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000148345-166511003",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "근무성적평정규정",
+   "surface": "근무성적평정규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000148345-166511003",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "급여지급규정",
+   "surface": "급여지급규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000148345-166511003",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000148721-156431863",
+   "src_title": "복리후생규칙",
+   "auto_target": "lawgo-2200000148345-166511003"
+  },
+  {
+   "name": "학자금지급규정",
+   "surface": "학자금지급규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000148721-156431863",
+   "src_title": "복리후생규칙",
+   "auto_target": null
+  },
+  {
+   "name": "경조금지급규정",
+   "surface": "경조금지급지침",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000148721-156431863",
+   "src_title": "복리후생규칙",
+   "auto_target": null
+  },
+  {
+   "name": "회계규정",
+   "surface": "회계규정",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000148727-156431875",
+   "src_title": "자산관리규칙",
+   "auto_target": null
+  },
+  {
+   "name": "구매계약업무규정",
+   "surface": "구매계약업무규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000148727-156431875",
+   "src_title": "자산관리규칙",
+   "auto_target": null
+  },
+  {
+   "name": "원내위원회운영규정",
+   "surface": "원내위원회운영규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000148727-156431875",
+   "src_title": "자산관리규칙",
+   "auto_target": null
+  },
+  {
+   "name": "근무성적평정규정",
+   "surface": "근무성적평정규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000148727-156431875",
+   "src_title": "자산관리규칙",
+   "auto_target": null
+  },
+  {
+   "name": "교육훈련규정",
+   "surface": "교육훈련규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000148727-156431875",
+   "src_title": "자산관리규칙",
+   "auto_target": null
+  },
+  {
+   "name": "보안업무규정",
+   "surface": "보안업무규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000148727-156431875",
+   "src_title": "자산관리규칙",
+   "auto_target": "lawgo-2200000148731-166324133"
+  },
+  {
+   "name": "보안업무규정시행규칙",
+   "surface": "보안업무규정 시행규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000148731-166324133",
+   "src_title": "보안업무규칙",
+   "auto_target": null
+  },
+  {
+   "name": "비밀세부분류규정",
+   "surface": "비밀세부분류지침",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000148731-166324133",
+   "src_title": "보안업무규칙",
+   "auto_target": null
+  },
+  {
+   "name": "원내위원회운영규정",
+   "surface": "원내위원회운영규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000148731-166324133",
+   "src_title": "보안업무규칙",
+   "auto_target": null
+  },
+  {
+   "name": "근무성적평정규정",
+   "surface": "근무성적평정규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000148731-166324133",
+   "src_title": "보안업무규칙",
+   "auto_target": null
+  },
+  {
+   "name": "교육훈련규정",
+   "surface": "교육훈련규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000148731-166324133",
+   "src_title": "보안업무규칙",
+   "auto_target": null
+  },
+  {
+   "name": "구매계약업무규정",
+   "surface": "구매계약업무규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000148731-166324133",
+   "src_title": "보안업무규칙",
+   "auto_target": null
+  },
+  {
+   "name": "자산관리규정",
+   "surface": "자산관리규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000148731-166324133",
+   "src_title": "보안업무규칙",
+   "auto_target": "lawgo-2200000148727-156431875"
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "공간정보품질관리원",
+   "src_doc": "lawgo-2200000150205-158493455",
+   "src_title": "복리후생관리규정",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "공간정보품질관리원",
+   "src_doc": "lawgo-2200000150207-158493549",
+   "src_title": "복무규정",
+   "auto_target": null
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "공간정보품질관리원",
+   "src_doc": "lawgo-2200000150207-158493549",
+   "src_title": "복무규정",
+   "auto_target": null
+  },
+  {
+   "name": "측량성과심사수탁기관의심사업무및지정절차등에관한규정",
+   "surface": "측량성과 심사수탁기관의 심사업무 및 지정절차 등에 관한 규정",
+   "org": "공간정보품질관리원",
+   "src_doc": "lawgo-2200000150267-158542139",
+   "src_title": "예산회계규정",
+   "auto_target": null
+  },
+  {
+   "name": "보안업무규정",
+   "surface": "보안업무규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000150467-164036537",
+   "src_title": "정보보안 기본지침",
+   "auto_target": "lawgo-2200000148731-166324133"
+  },
+  {
+   "name": "보안업무규정시행규칙",
+   "surface": "보안업무규정 시행규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000150467-164036537",
+   "src_title": "정보보안 기본지침",
+   "auto_target": null
+  },
+  {
+   "name": "사이버안보업무규정",
+   "surface": "사이버안보 업무규정",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000150467-164036537",
+   "src_title": "정보보안 기본지침",
+   "auto_target": null
+  },
+  {
+   "name": "암호모듈시험및검증규정",
+   "surface": "암호모듈 시험 및 검증지침",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000150467-164036537",
+   "src_title": "정보보안 기본지침",
+   "auto_target": null
+  },
+  {
+   "name": "소프트웨어사업계약및관리감독에관한규정",
+   "surface": "소프트웨어사업 계약 및 관리감독에 관한 지침",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000150467-164036537",
+   "src_title": "정보보안 기본지침",
+   "auto_target": null
+  },
+  {
+   "name": "정보통신기기암호기술적용규정",
+   "surface": "정보통신기기 암호기술 적용지침",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000150467-164036537",
+   "src_title": "정보보안 기본지침",
+   "auto_target": null
+  },
+  {
+   "name": "정보시스템저장매체불용처리규정",
+   "surface": "정보시스템 저장매체 불용처리지침",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000150467-164036537",
+   "src_title": "정보보안 기본지침",
+   "auto_target": null
+  },
+  {
+   "name": "비밀세부분류규정",
+   "surface": "비밀세부분류지침",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000150467-164036537",
+   "src_title": "정보보안 기본지침",
+   "auto_target": null
+  },
+  {
+   "name": "USB메모리등휴대용저장매체보안관리규정",
+   "surface": "USB메모리 등 휴대용 저장매체 보안관리지침",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000150467-164036537",
+   "src_title": "정보보안 기본지침",
+   "auto_target": null
+  },
+  {
+   "name": "징계규정",
+   "surface": "징계규정",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000150467-164036537",
+   "src_title": "정보보안 기본지침",
+   "auto_target": "lawgo-2200000111637-162036355"
+  },
+  {
+   "name": "자산관리규정",
+   "surface": "자산관리규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000150479-158872695",
+   "src_title": "단말기 보안관리 지침",
+   "auto_target": "lawgo-2200000148727-156431875"
+  },
+  {
+   "name": "USB메모리등휴대용저장매체보안관리규정",
+   "surface": "USB메모리 등 휴대용 저장매체 보안관리지침",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000150479-158872695",
+   "src_title": "단말기 보안관리 지침",
+   "auto_target": null
+  },
+  {
+   "name": "정보시스템저장매체불용처리규정",
+   "surface": "정보시스템 저장매체 불용처리지침",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000150479-158872695",
+   "src_title": "단말기 보안관리 지침",
+   "auto_target": null
+  },
+  {
+   "name": "인사관리규정",
+   "surface": "인사관리규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000150623-159228005",
+   "src_title": "인사교류 운영지침",
+   "auto_target": "lawgo-2200000151391-166323895"
+  },
+  {
+   "name": "징계규정",
+   "surface": "징계규정",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000150623-159228005",
+   "src_title": "인사교류 운영지침",
+   "auto_target": "lawgo-2200000111637-162036355"
+  },
+  {
+   "name": "출장규정",
+   "surface": "출장규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000150623-159228005",
+   "src_title": "인사교류 운영지침",
+   "auto_target": null
+  },
+  {
+   "name": "근무성적평정규정",
+   "surface": "근무성적평정규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000150623-159228005",
+   "src_title": "인사교류 운영지침",
+   "auto_target": null
+  },
+  {
+   "name": "급여규정",
+   "surface": "급여 규정",
+   "org": "한국여성과학기술인육성재단",
+   "src_doc": "lawgo-2200000150859-159366641",
+   "src_title": "인사 규정",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000151037-159496647",
+   "src_title": "보수규정",
+   "auto_target": "lawgo-2200000160849-170500487"
+  },
+  {
+   "name": "퇴직급여규정",
+   "surface": "퇴직급여규정",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000151037-159496647",
+   "src_title": "보수규정",
+   "auto_target": null
+  },
+  {
+   "name": "명예퇴직수당등지급규정",
+   "surface": "명예퇴직수당 등 지급규정",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000151037-159496647",
+   "src_title": "보수규정",
+   "auto_target": null
+  },
+  {
+   "name": "해외근무직원보수규정",
+   "surface": "해외근무직원 보수규정",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000151037-159496647",
+   "src_title": "보수규정",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국여성과학기술인육성재단",
+   "src_doc": "lawgo-2200000151343-160246603",
+   "src_title": "복무 규칙",
+   "auto_target": "lawgo-2200000150859-159366641"
+  },
+  {
+   "name": "급여규정",
+   "surface": "급여규정",
+   "org": "한국여성과학기술인육성재단",
+   "src_doc": "lawgo-2200000151343-160246603",
+   "src_title": "복무 규칙",
+   "auto_target": null
+  },
+  {
+   "name": "여비지급규정",
+   "surface": "여비지급규칙",
+   "org": "한국여성과학기술인육성재단",
+   "src_doc": "lawgo-2200000151343-160246603",
+   "src_title": "복무 규칙",
+   "auto_target": null
+  },
+  {
+   "name": "급여규정",
+   "surface": "급여규정",
+   "org": "한국여성과학기술인육성재단",
+   "src_doc": "lawgo-2200000151345-160246623",
+   "src_title": "취업 규칙",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국여성과학기술인육성재단",
+   "src_doc": "lawgo-2200000151345-160246623",
+   "src_title": "취업 규칙",
+   "auto_target": "lawgo-2200000150859-159366641"
+  },
+  {
+   "name": "복무규정",
+   "surface": "복무규정",
+   "org": "한국여성과학기술인육성재단",
+   "src_doc": "lawgo-2200000151345-160246623",
+   "src_title": "취업 규칙",
+   "auto_target": "lawgo-2200000151343-160246603"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000151391-166323895",
+   "src_title": "인사관리규칙",
+   "auto_target": "lawgo-2200000148345-166511003"
+  },
+  {
+   "name": "교육훈련규정",
+   "surface": "교육훈련규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000151391-166323895",
+   "src_title": "인사관리규칙",
+   "auto_target": null
+  },
+  {
+   "name": "징계규정",
+   "surface": "징계규정",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000151391-166323895",
+   "src_title": "인사관리규칙",
+   "auto_target": "lawgo-2200000111637-162036355"
+  },
+  {
+   "name": "원내위원회운영규정",
+   "surface": "원내위원회운영규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000151391-166323895",
+   "src_title": "인사관리규칙",
+   "auto_target": null
+  },
+  {
+   "name": "취업규정",
+   "surface": "취업규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000151391-166323895",
+   "src_title": "인사관리규칙",
+   "auto_target": "lawgo-2200000151803-166324139"
+  },
+  {
+   "name": "출장규정",
+   "surface": "출장규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000151391-166323895",
+   "src_title": "인사관리규칙",
+   "auto_target": null
+  },
+  {
+   "name": "인사고과규정",
+   "surface": "인사고과규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000151391-166323895",
+   "src_title": "인사관리규칙",
+   "auto_target": null
+  },
+  {
+   "name": "대외출강규정",
+   "surface": "직원대외출강규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000151391-166323895",
+   "src_title": "인사관리규칙",
+   "auto_target": null
+  },
+  {
+   "name": "임시직및별정직직원관리규정",
+   "surface": "임시직및별정직직원관리규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000151391-166323895",
+   "src_title": "인사관리규칙",
+   "auto_target": null
+  },
+  {
+   "name": "근무성적평정규정",
+   "surface": "근무성적평정규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000151391-166323895",
+   "src_title": "인사관리규칙",
+   "auto_target": null
+  },
+  {
+   "name": "보안업무규정",
+   "surface": "보안업무규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000151391-166323895",
+   "src_title": "인사관리규칙",
+   "auto_target": "lawgo-2200000148731-166324133"
+  },
+  {
+   "name": "구매계약업무규정",
+   "surface": "구매계약업무규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000151391-166323895",
+   "src_title": "인사관리규칙",
+   "auto_target": null
+  },
+  {
+   "name": "자산관리규정",
+   "surface": "자산관리규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000151391-166323895",
+   "src_title": "인사관리규칙",
+   "auto_target": "lawgo-2200000148727-156431875"
+  },
+  {
+   "name": "급여지급규정",
+   "surface": "급여지급규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000151391-166323895",
+   "src_title": "인사관리규칙",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000151803-166324139",
+   "src_title": "취업규칙",
+   "auto_target": "lawgo-2200000148345-166511003"
+  },
+  {
+   "name": "인사관리규정",
+   "surface": "인사관리규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000151803-166324139",
+   "src_title": "취업규칙",
+   "auto_target": "lawgo-2200000151391-166323895"
+  },
+  {
+   "name": "출장규정",
+   "surface": "출장규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000151803-166324139",
+   "src_title": "취업규칙",
+   "auto_target": null
+  },
+  {
+   "name": "급여지급규정",
+   "surface": "급여지급규칙",
+   "org": "한국지능정보사회진흥원",
+   "src_doc": "lawgo-2200000151803-166324139",
+   "src_title": "취업규칙",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000152105-161120737",
+   "src_title": "연봉제시행규칙",
+   "auto_target": "lawgo-2200000147069-154816705"
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000152105-161120737",
+   "src_title": "연봉제시행규칙",
+   "auto_target": "lawgo-2200000153323-162157267"
+  },
+  {
+   "name": "복리후생규정",
+   "surface": "복리후생규정",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000152105-161120737",
+   "src_title": "연봉제시행규칙",
+   "auto_target": "lawgo-2200000153325-162157409"
+  },
+  {
+   "name": "근무평정규정",
+   "surface": "근무평정규칙",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000152105-161120737",
+   "src_title": "연봉제시행규칙",
+   "auto_target": "lawgo-2200000161301-171004275"
+  },
+  {
+   "name": "복무규정",
+   "surface": "복무규칙",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000152105-161120737",
+   "src_title": "연봉제시행규칙",
+   "auto_target": "lawgo-2200000138789-148234387"
+  },
+  {
+   "name": "회계규정",
+   "surface": "회계규정",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000152105-161120737",
+   "src_title": "연봉제시행규칙",
+   "auto_target": null
+  },
+  {
+   "name": "고용원운영규정",
+   "surface": "고용원 운영규정",
+   "org": "대한적십자사",
+   "src_doc": "lawgo-2200000152213-161180465",
+   "src_title": "인사위원회 시행규칙",
+   "auto_target": null
+  },
+  {
+   "name": "무기계약직원운영규정",
+   "surface": "무기계약직원 운영규정",
+   "org": "대한적십자사",
+   "src_doc": "lawgo-2200000152213-161180465",
+   "src_title": "인사위원회 시행규칙",
+   "auto_target": null
+  },
+  {
+   "name": "고용원운영규정",
+   "surface": "고용원 운영규정",
+   "org": "대한적십자사",
+   "src_doc": "lawgo-2200000152213-161180467",
+   "src_title": "인사위원회 시행규칙",
+   "auto_target": null
+  },
+  {
+   "name": "무기계약직원운영규정",
+   "surface": "무기계약직원 운영규정",
+   "org": "대한적십자사",
+   "src_doc": "lawgo-2200000152213-161180467",
+   "src_title": "인사위원회 시행규칙",
+   "auto_target": null
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000152263-161180489",
+   "src_title": "보수규정 시행세칙",
+   "auto_target": "lawgo-2200000146629-168865657"
+  },
+  {
+   "name": "인사관리규정",
+   "surface": "인사관리규정",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000152263-161180489",
+   "src_title": "보수규정 시행세칙",
+   "auto_target": "lawgo-2200000159469-168865499"
+  },
+  {
+   "name": "예산운용규정",
+   "surface": "예산운용지침",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000152263-161180489",
+   "src_title": "보수규정 시행세칙",
+   "auto_target": null
+  },
+  {
+   "name": "복무규정",
+   "surface": "복무규정",
+   "org": "한식진흥원",
+   "src_doc": "lawgo-2200000152641-161549209",
+   "src_title": "인사규정",
+   "auto_target": "lawgo-2200000152677-161552727"
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한식진흥원",
+   "src_doc": "lawgo-2200000152641-161549209",
+   "src_title": "인사규정",
+   "auto_target": "lawgo-2200000152679-161552859"
+  },
+  {
+   "name": "취업규정",
+   "surface": "취업규칙",
+   "org": "한식진흥원",
+   "src_doc": "lawgo-2200000152641-161549209",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한식진흥원",
+   "src_doc": "lawgo-2200000152677-161552727",
+   "src_title": "복무규정",
+   "auto_target": "lawgo-2200000152679-161552859"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한식진흥원",
+   "src_doc": "lawgo-2200000152677-161552727",
+   "src_title": "복무규정",
+   "auto_target": "lawgo-2200000152641-161549209"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한식진흥원",
+   "src_doc": "lawgo-2200000152679-161552859",
+   "src_title": "보수규정",
+   "auto_target": "lawgo-2200000152641-161549209"
+  },
+  {
+   "name": "복무규정",
+   "surface": "복무규정",
+   "org": "한식진흥원",
+   "src_doc": "lawgo-2200000152679-161552859",
+   "src_title": "보수규정",
+   "auto_target": "lawgo-2200000152677-161552727"
+  },
+  {
+   "name": "복무규정",
+   "surface": "복무규정",
+   "org": "한식진흥원",
+   "src_doc": "lawgo-2200000152683-161553097",
+   "src_title": "당직 및 비상근무 지침",
+   "auto_target": "lawgo-2200000152677-161552727"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한식진흥원",
+   "src_doc": "lawgo-2200000152683-161553097",
+   "src_title": "당직 및 비상근무 지침",
+   "auto_target": "lawgo-2200000152641-161549209"
+  },
+  {
+   "name": "비상근무규정",
+   "surface": "비상근무지침",
+   "org": "한식진흥원",
+   "src_doc": "lawgo-2200000152683-161553097",
+   "src_title": "당직 및 비상근무 지침",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한식진흥원",
+   "src_doc": "lawgo-2200000152685-161553585",
+   "src_title": "계약직 직원의 관리지침",
+   "auto_target": "lawgo-2200000152641-161549209"
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한식진흥원",
+   "src_doc": "lawgo-2200000152685-161553585",
+   "src_title": "계약직 직원의 관리지침",
+   "auto_target": "lawgo-2200000152679-161552859"
+  },
+  {
+   "name": "취업규정",
+   "surface": "취업규칙",
+   "org": "한식진흥원",
+   "src_doc": "lawgo-2200000152685-161553585",
+   "src_title": "계약직 직원의 관리지침",
+   "auto_target": null
+  },
+  {
+   "name": "후생복지규정",
+   "surface": "후생복지규정",
+   "org": "코레일네트웍스㈜",
+   "src_doc": "lawgo-2200000152967-161830771",
+   "src_title": "보수 규정",
+   "auto_target": "lawgo-2200000152973-161888961"
+  },
+  {
+   "name": "취업규정",
+   "surface": "취업규칙",
+   "org": "코레일네트웍스㈜",
+   "src_doc": "lawgo-2200000152967-161830771",
+   "src_title": "보수 규정",
+   "auto_target": "lawgo-2200000146281-154395281"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "코레일네트웍스㈜",
+   "src_doc": "lawgo-2200000152967-161830771",
+   "src_title": "보수 규정",
+   "auto_target": null
+  },
+  {
+   "name": "취업규정",
+   "surface": "취업규칙",
+   "org": "코레일네트웍스㈜",
+   "src_doc": "lawgo-2200000152973-161888961",
+   "src_title": "후생복지 규정",
+   "auto_target": "lawgo-2200000146281-154395281"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "코레일네트웍스㈜",
+   "src_doc": "lawgo-2200000152973-161888961",
+   "src_title": "후생복지 규정",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정시행세칙",
+   "surface": "인사규정 시행세칙",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000153035-161941487",
+   "src_title": "인사 규정",
+   "auto_target": "lawgo-2200000159311-168562877"
+  },
+  {
+   "name": "채용규정",
+   "surface": "직원채용세칙",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000153035-161941487",
+   "src_title": "인사 규정",
+   "auto_target": "lawgo-2200000153109-162010631"
+  },
+  {
+   "name": "징계규정",
+   "surface": "징계 규정",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000153035-161941487",
+   "src_title": "인사 규정",
+   "auto_target": "lawgo-2200000146429-154512083"
+  },
+  {
+   "name": "급여규정시행세칙",
+   "surface": "급여규정 시행세칙",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000153035-161941487",
+   "src_title": "인사 규정",
+   "auto_target": "lawgo-2200000159281-168503323"
+  },
+  {
+   "name": "급여규정",
+   "surface": "급여 규정",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000153035-161941487",
+   "src_title": "인사 규정",
+   "auto_target": "lawgo-2200000159279-168503213"
+  },
+  {
+   "name": "취업규정",
+   "surface": "취업규칙",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000153035-161941487",
+   "src_title": "인사 규정",
+   "auto_target": "lawgo-2200000159365-168628241"
+  },
+  {
+   "name": "평정규정",
+   "surface": "직원평정세칙",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000153035-161941487",
+   "src_title": "인사 규정",
+   "auto_target": null
+  },
+  {
+   "name": "노사협의회규정",
+   "surface": "노사협의회규정",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000153035-161941487",
+   "src_title": "인사 규정",
+   "auto_target": "lawgo-2200000153073-161941403"
+  },
+  {
+   "name": "인사규정시행세칙",
+   "surface": "인사규정 시행세칙",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000153109-162010631",
+   "src_title": "직원채용세칙",
+   "auto_target": "lawgo-2200000159311-168562877"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000153109-162010631",
+   "src_title": "직원채용세칙",
+   "auto_target": "lawgo-2200000153035-161941487"
+  },
+  {
+   "name": "회계규정세칙",
+   "surface": "회계규정세칙",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000153139-162037387",
+   "src_title": "회계규정",
+   "auto_target": "lawgo-2200000140559-149686423"
+  },
+  {
+   "name": "재활용사업규정",
+   "surface": "재활용사업규정",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000153139-162037387",
+   "src_title": "회계규정",
+   "auto_target": null
+  },
+  {
+   "name": "예산운용규정",
+   "surface": "예산운용지침",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000153139-162037387",
+   "src_title": "회계규정",
+   "auto_target": null
+  },
+  {
+   "name": "예산편성규정",
+   "surface": "예산편성지침",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000153139-162037387",
+   "src_title": "회계규정",
+   "auto_target": null
+  },
+  {
+   "name": "예산편성규정",
+   "surface": "예산편성지침",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000153139-162037389",
+   "src_title": "회계규정",
+   "auto_target": null
+  },
+  {
+   "name": "예산운용규정",
+   "surface": "예산운용지침",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000153139-162037389",
+   "src_title": "회계규정",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000153323-162157267",
+   "src_title": "보수규정",
+   "auto_target": "lawgo-2200000147069-154816705"
+  },
+  {
+   "name": "인사규정",
+   "surface": "직원인사규정",
+   "org": "한국고용노동교육원",
+   "src_doc": "lawgo-2200000153425-162197195",
+   "src_title": "보수규정",
+   "auto_target": "lawgo-2200000159533-168894029"
+  },
+  {
+   "name": "복무규정",
+   "surface": "복무규정",
+   "org": "한국고용노동교육원",
+   "src_doc": "lawgo-2200000153425-162197195",
+   "src_title": "보수규정",
+   "auto_target": "lawgo-2200000153471-162197197"
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한국고용노동교육원",
+   "src_doc": "lawgo-2200000153471-162197197",
+   "src_title": "복무규정",
+   "auto_target": "lawgo-2200000153425-162197195"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국고용노동교육원",
+   "src_doc": "lawgo-2200000153471-162197197",
+   "src_title": "복무규정",
+   "auto_target": "lawgo-2200000159533-168894029"
+  },
+  {
+   "name": "복무규정",
+   "surface": "복무규정",
+   "org": "한국고용노동교육원",
+   "src_doc": "lawgo-2200000153473-162197199",
+   "src_title": "상임임원 복무등에 관한 규정",
+   "auto_target": "lawgo-2200000153471-162197197"
+  },
+  {
+   "name": "여비지급규정",
+   "surface": "여비지급규칙",
+   "org": "한국고용노동교육원",
+   "src_doc": "lawgo-2200000153473-162197199",
+   "src_title": "상임임원 복무등에 관한 규정",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국고용노동교육원",
+   "src_doc": "lawgo-2200000153473-162197199",
+   "src_title": "상임임원 복무등에 관한 규정",
+   "auto_target": "lawgo-2200000159533-168894029"
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한국고용노동교육원",
+   "src_doc": "lawgo-2200000153473-162197199",
+   "src_title": "상임임원 복무등에 관한 규정",
+   "auto_target": "lawgo-2200000153425-162197195"
+  },
+  {
+   "name": "인사규정시행규칙",
+   "surface": "인사규정 시행규칙",
+   "org": "한국고용노동교육원",
+   "src_doc": "lawgo-2200000153473-162197199",
+   "src_title": "상임임원 복무등에 관한 규정",
+   "auto_target": "lawgo-2200000159479-168893967"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000153507-162319503",
+   "src_title": "인사규정 시행세칙",
+   "auto_target": "lawgo-2200000159359-168604903"
+  },
+  {
+   "name": "교육훈련규정",
+   "surface": "교육훈련규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000153507-162319503",
+   "src_title": "인사규정 시행세칙",
+   "auto_target": "lawgo-2200000153551-162319763"
+  },
+  {
+   "name": "경영계획및관리에관한규정",
+   "surface": "경영계획 및 관리에 관한 규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000153507-162319503",
+   "src_title": "인사규정 시행세칙",
+   "auto_target": null
+  },
+  {
+   "name": "감사기준시행세칙",
+   "surface": "감사기준 시행세칙",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000153507-162319503",
+   "src_title": "인사규정 시행세칙",
+   "auto_target": null
+  },
+  {
+   "name": "보수규정",
+   "surface": "직원보수규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000153507-162319503",
+   "src_title": "인사규정 시행세칙",
+   "auto_target": "lawgo-2200000124013-136267479"
+  },
+  {
+   "name": "제안규정",
+   "surface": "제안규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000153507-162319503",
+   "src_title": "인사규정 시행세칙",
+   "auto_target": null
+  },
+  {
+   "name": "문서규정",
+   "surface": "문서규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000153507-162319503",
+   "src_title": "인사규정 시행세칙",
+   "auto_target": null
+  },
+  {
+   "name": "회계기준시행세칙",
+   "surface": "회계기준 시행세칙",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000153507-162319503",
+   "src_title": "인사규정 시행세칙",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000153551-162319763",
+   "src_title": "교육훈련규정",
+   "auto_target": "lawgo-2200000159359-168604903"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000153697-162410347",
+   "src_title": "당직 및 비상근무세칙",
+   "auto_target": "lawgo-2200000160849-170500487"
+  },
+  {
+   "name": "비상근무규정",
+   "surface": "비상근무세칙",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000153697-162410347",
+   "src_title": "당직 및 비상근무세칙",
+   "auto_target": null
+  },
+  {
+   "name": "철도종사자등에관한교육훈련시행규정",
+   "surface": "철도종사자 등에 관한 교육훈련 시행지침",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000153811-162683617",
+   "src_title": "철도 전문교육훈련기관 운영 규정",
+   "auto_target": null
+  },
+  {
+   "name": "기록물관리규정",
+   "surface": "기록물관리규정",
+   "org": "한국철도공사",
+   "src_doc": "lawgo-2200000153811-162683617",
+   "src_title": "철도 전문교육훈련기관 운영 규정",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000154769-163704249",
+   "src_title": "인사규정시행규칙",
+   "auto_target": "lawgo-2200000161205-170942857"
+  },
+  {
+   "name": "교육훈련대상자의선발및이수자의복무규정",
+   "surface": "교육훈련 대상자의 선발 및 이수자의 복무규정",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000154769-163704249",
+   "src_title": "인사규정시행규칙",
+   "auto_target": null
+  },
+  {
+   "name": "휴직관리규정",
+   "surface": "휴직관리지침",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000154769-163704249",
+   "src_title": "인사규정시행규칙",
+   "auto_target": null
+  },
+  {
+   "name": "사무기구운영규정",
+   "surface": "사무기구 운영규정",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000155079-164865605",
+   "src_title": "사무처 운영규정",
+   "auto_target": null
+  },
+  {
+   "name": "사무처운영규정시행세칙",
+   "surface": "사무처운영규정 시행세칙",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000155079-164865605",
+   "src_title": "사무처 운영규정",
+   "auto_target": null
+  },
+  {
+   "name": "사무기구운영규정시행세칙",
+   "surface": "사무기구운영규정 시행세칙",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000155079-164865605",
+   "src_title": "사무처 운영규정",
+   "auto_target": null
+  },
+  {
+   "name": "자산운용규정",
+   "surface": "자산운용지침",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000155079-164865605",
+   "src_title": "사무처 운영규정",
+   "auto_target": null
+  },
+  {
+   "name": "정보화업무규정",
+   "surface": "정보화업무규정",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000155079-164865605",
+   "src_title": "사무처 운영규정",
+   "auto_target": null
+  },
+  {
+   "name": "취업규정",
+   "surface": "취업규칙",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000155079-164865605",
+   "src_title": "사무처 운영규정",
+   "auto_target": "lawgo-2200000134551-143956271"
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000155079-164865605",
+   "src_title": "사무처 운영규정",
+   "auto_target": "lawgo-2200000146629-168865657"
+  },
+  {
+   "name": "제규정관리규정",
+   "surface": "제규정관리규정",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000155079-164865605",
+   "src_title": "사무처 운영규정",
+   "auto_target": null
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000155169-164112451",
+   "src_title": "직원복무규정",
+   "auto_target": "lawgo-2200000146629-168865657"
+  },
+  {
+   "name": "인사관리규정",
+   "surface": "인사관리규정",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000155169-164112451",
+   "src_title": "직원복무규정",
+   "auto_target": "lawgo-2200000159469-168865499"
+  },
+  {
+   "name": "여비규정",
+   "surface": "직원여비규정",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000155169-164112451",
+   "src_title": "직원복무규정",
+   "auto_target": "lawgo-2200000136871-145803365"
+  },
+  {
+   "name": "공무직직원등운영규정",
+   "surface": "공무직 직원 등 운영규칙",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000155187-164116303",
+   "src_title": "인사사무규칙",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000155187-164116303",
+   "src_title": "인사사무규칙",
+   "auto_target": "lawgo-2200000147069-154816705"
+  },
+  {
+   "name": "근무평정규정",
+   "surface": "근무평정규칙",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000155187-164116303",
+   "src_title": "인사사무규칙",
+   "auto_target": "lawgo-2200000161301-171004275"
+  },
+  {
+   "name": "보안업무규정",
+   "surface": "보안업무규칙",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000155187-164116303",
+   "src_title": "인사사무규칙",
+   "auto_target": null
+  },
+  {
+   "name": "기록물관리규정",
+   "surface": "기록물관리규칙",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000155187-164116303",
+   "src_title": "인사사무규칙",
+   "auto_target": null
+  },
+  {
+   "name": "복무규정",
+   "surface": "복무규칙",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000155187-164116303",
+   "src_title": "인사사무규칙",
+   "auto_target": "lawgo-2200000138789-148234387"
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000155187-164116303",
+   "src_title": "인사사무규칙",
+   "auto_target": "lawgo-2200000153323-162157267"
+  },
+  {
+   "name": "취업규정",
+   "surface": "취업규칙",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000155187-164116303",
+   "src_title": "인사사무규칙",
+   "auto_target": null
+  },
+  {
+   "name": "복무규정",
+   "surface": "복무규정",
+   "org": "한국수산자원공단",
+   "src_doc": "lawgo-2200000155489-164297429",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "제안제도운영규정",
+   "surface": "제안제도 운영규칙",
+   "org": "한국수산자원공단",
+   "src_doc": "lawgo-2200000155489-164297429",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "교육훈련규정",
+   "surface": "교육훈련규칙",
+   "org": "한국수산자원공단",
+   "src_doc": "lawgo-2200000155489-164297429",
+   "src_title": "인사규정",
+   "auto_target": "lawgo-2200000119477-132916209"
+  },
+  {
+   "name": "휴직자복무관리규정",
+   "surface": "휴직자 복무관리규칙",
+   "org": "한국수산자원공단",
+   "src_doc": "lawgo-2200000155489-164297429",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정시행규칙",
+   "surface": "인사규정 시행규칙",
+   "org": "한국수산자원공단",
+   "src_doc": "lawgo-2200000155489-164297429",
+   "src_title": "인사규정",
+   "auto_target": "lawgo-2200000161275-170990793"
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한국수산자원공단",
+   "src_doc": "lawgo-2200000155489-164297429",
+   "src_title": "인사규정",
+   "auto_target": "lawgo-2200000120231-132943265"
+  },
+  {
+   "name": "직무관리운영규정",
+   "surface": "직무관리 운영규칙",
+   "org": "한국수산자원공단",
+   "src_doc": "lawgo-2200000155583-164351943",
+   "src_title": "보수규정 시행규칙",
+   "auto_target": null
+  },
+  {
+   "name": "업무대행수당세부규정",
+   "surface": "업무대행수당 세부 지침",
+   "org": "한국수산자원공단",
+   "src_doc": "lawgo-2200000155583-164351943",
+   "src_title": "보수규정 시행규칙",
+   "auto_target": null
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한국수산자원공단",
+   "src_doc": "lawgo-2200000155583-164351943",
+   "src_title": "보수규정 시행규칙",
+   "auto_target": "lawgo-2200000120231-132943265"
+  },
+  {
+   "name": "직무관리규정",
+   "surface": "직무관리지침",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000156513-165038765",
+   "src_title": "보수규정",
+   "auto_target": null
+  },
+  {
+   "name": "예산운용규정",
+   "surface": "예산운용지침",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000156513-165038765",
+   "src_title": "보수규정",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000156513-165038765",
+   "src_title": "보수규정",
+   "auto_target": "lawgo-2200000138623-148121671"
+  },
+  {
+   "name": "복지후생규정",
+   "surface": "복지후생규정",
+   "org": "국가철도공단",
+   "src_doc": "lawgo-2200000156513-165038765",
+   "src_title": "보수규정",
+   "auto_target": "lawgo-2200000156517-165039105"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000157607-166541409",
+   "src_title": "임원 복무 등에 관한 규정",
+   "auto_target": "lawgo-2200000160849-170500487"
+  },
+  {
+   "name": "여비규정",
+   "surface": "여비규정",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000157607-166541409",
+   "src_title": "임원 복무 등에 관한 규정",
+   "auto_target": "lawgo-2200000125535-138020139"
+  },
+  {
+   "name": "여비업무처리규정",
+   "surface": "여비업무 처리지침",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000157607-166541409",
+   "src_title": "임원 복무 등에 관한 규정",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정세칙",
+   "surface": "인사규정세칙",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000157607-166541409",
+   "src_title": "임원 복무 등에 관한 규정",
+   "auto_target": "lawgo-2200000161391-171088275"
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000157607-166541409",
+   "src_title": "임원 복무 등에 관한 규정",
+   "auto_target": "lawgo-2200000151037-159496649"
+  },
+  {
+   "name": "국외출장규정",
+   "surface": "국외출장규정",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000157607-166541409",
+   "src_title": "임원 복무 등에 관한 규정",
+   "auto_target": null
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000157607-166541411",
+   "src_title": "임원 복무 등에 관한 규정",
+   "auto_target": "lawgo-2200000151037-159496649"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000157607-166541411",
+   "src_title": "임원 복무 등에 관한 규정",
+   "auto_target": "lawgo-2200000160849-170500487"
+  },
+  {
+   "name": "여비규정",
+   "surface": "여비규정",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000157607-166541411",
+   "src_title": "임원 복무 등에 관한 규정",
+   "auto_target": "lawgo-2200000125535-138020139"
+  },
+  {
+   "name": "여비업무처리규정",
+   "surface": "여비업무처리지침",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000157607-166541411",
+   "src_title": "임원 복무 등에 관한 규정",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정세칙",
+   "surface": "인사규정세칙",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000157607-166541411",
+   "src_title": "임원 복무 등에 관한 규정",
+   "auto_target": "lawgo-2200000161391-171088275"
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000158299-167378099",
+   "src_title": "보수규정세칙",
+   "auto_target": "lawgo-2200000151037-159496649"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000158299-167378099",
+   "src_title": "보수규정세칙",
+   "auto_target": "lawgo-2200000160849-170500487"
+  },
+  {
+   "name": "복무규정",
+   "surface": "복무규칙",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000158469-167749863",
+   "src_title": "당직 및 비상근무 규칙",
+   "auto_target": "lawgo-2200000138789-148234387"
+  },
+  {
+   "name": "복무규정",
+   "surface": "복무규칙",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000158471-167564477",
+   "src_title": "상임임원복무규칙",
+   "auto_target": "lawgo-2200000138789-148234387"
+  },
+  {
+   "name": "여비규정",
+   "surface": "여비규칙",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000158471-167564477",
+   "src_title": "상임임원복무규칙",
+   "auto_target": null
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000158471-167564477",
+   "src_title": "상임임원복무규칙",
+   "auto_target": "lawgo-2200000153323-162157267"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000158471-167564477",
+   "src_title": "상임임원복무규칙",
+   "auto_target": "lawgo-2200000147069-154816705"
+  },
+  {
+   "name": "인사사무규정",
+   "surface": "인사사무규칙",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000158471-167564477",
+   "src_title": "상임임원복무규칙",
+   "auto_target": "lawgo-2200000155187-164116303"
+  },
+  {
+   "name": "계약규정",
+   "surface": "계약규정",
+   "org": "한식진흥원",
+   "src_doc": "lawgo-2200000158993-167939897",
+   "src_title": "계약규정시행규칙",
+   "auto_target": "lawgo-2200000090519-103988905"
+  },
+  {
+   "name": "취업규정",
+   "surface": "취업규칙",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000159279-168503213",
+   "src_title": "급여규정",
+   "auto_target": "lawgo-2200000159365-168628241"
+  },
+  {
+   "name": "급여규정시행세칙",
+   "surface": "급여 규정 시행세칙",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000159279-168503213",
+   "src_title": "급여규정",
+   "auto_target": "lawgo-2200000159281-168503323"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사 규정",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000159279-168503213",
+   "src_title": "급여규정",
+   "auto_target": "lawgo-2200000153035-161941487"
+  },
+  {
+   "name": "급여규정",
+   "surface": "급여 규정",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000159281-168503323",
+   "src_title": "급여규정 시행세칙",
+   "auto_target": "lawgo-2200000159279-168503213"
+  },
+  {
+   "name": "취업규정",
+   "surface": "취업규칙",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000159281-168503323",
+   "src_title": "급여규정 시행세칙",
+   "auto_target": "lawgo-2200000159365-168628241"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사 규정",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000159281-168503323",
+   "src_title": "급여규정 시행세칙",
+   "auto_target": "lawgo-2200000153035-161941487"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000159311-168562877",
+   "src_title": "인사규정 시행세칙",
+   "auto_target": "lawgo-2200000153035-161941487"
+  },
+  {
+   "name": "평정규정",
+   "surface": "직원평정세칙",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000159311-168562877",
+   "src_title": "인사규정 시행세칙",
+   "auto_target": null
+  },
+  {
+   "name": "급여규정",
+   "surface": "급여규정",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000159311-168562877",
+   "src_title": "인사규정 시행세칙",
+   "auto_target": "lawgo-2200000159279-168503213"
+  },
+  {
+   "name": "노사협의회규정",
+   "surface": "노사협의회규정",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000159311-168562877",
+   "src_title": "인사규정 시행세칙",
+   "auto_target": "lawgo-2200000153073-161941403"
+  },
+  {
+   "name": "복무규정",
+   "surface": "복무규정",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000159311-168562877",
+   "src_title": "인사규정 시행세칙",
+   "auto_target": null
+  },
+  {
+   "name": "징계규정",
+   "surface": "징계규정",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000159311-168562877",
+   "src_title": "인사규정 시행세칙",
+   "auto_target": "lawgo-2200000146429-154512083"
+  },
+  {
+   "name": "취업규정",
+   "surface": "취업규칙",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000159311-168562877",
+   "src_title": "인사규정 시행세칙",
+   "auto_target": "lawgo-2200000159365-168628241"
+  },
+  {
+   "name": "교육훈련규정",
+   "surface": "교육훈련규정",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000159311-168562877",
+   "src_title": "인사규정 시행세칙",
+   "auto_target": null
+  },
+  {
+   "name": "급여규정",
+   "surface": "급여규정",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000159341-168562967",
+   "src_title": "임원보수 및 복무 등에 관한 규정",
+   "auto_target": "lawgo-2200000159279-168503213"
+  },
+  {
+   "name": "취업규정",
+   "surface": "취업규칙",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000159341-168562967",
+   "src_title": "임원보수 및 복무 등에 관한 규정",
+   "auto_target": "lawgo-2200000159365-168628241"
+  },
+  {
+   "name": "여비지급규정",
+   "surface": "여비지급규정",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000159341-168562967",
+   "src_title": "임원보수 및 복무 등에 관한 규정",
+   "auto_target": null
+  },
+  {
+   "name": "임원보수규정",
+   "surface": "임원보수규정",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000159341-168562967",
+   "src_title": "임원보수 및 복무 등에 관한 규정",
+   "auto_target": null
+  },
+  {
+   "name": "보수규정",
+   "surface": "직원보수규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000159345-168564347",
+   "src_title": "취업규칙",
+   "auto_target": "lawgo-2200000124013-136267479"
+  },
+  {
+   "name": "복지후생규정",
+   "surface": "복지후생규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000159345-168564347",
+   "src_title": "취업규칙",
+   "auto_target": null
+  },
+  {
+   "name": "성희롱성폭력예방및고충처리규정",
+   "surface": "성희롱·성폭력 예방 및 고충처리 지침",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000159345-168564347",
+   "src_title": "취업규칙",
+   "auto_target": null
+  },
+  {
+   "name": "재해보상및배상규정",
+   "surface": "재해보상 및 배상 규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000159345-168564347",
+   "src_title": "취업규칙",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000159345-168564347",
+   "src_title": "취업규칙",
+   "auto_target": "lawgo-2200000159359-168604903"
+  },
+  {
+   "name": "여비규정",
+   "surface": "여비규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000159345-168564347",
+   "src_title": "취업규칙",
+   "auto_target": "lawgo-2200000159361-168604907"
+  },
+  {
+   "name": "교육훈련규정",
+   "surface": "교육훈련규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000159345-168564347",
+   "src_title": "취업규칙",
+   "auto_target": "lawgo-2200000153551-162319763"
+  },
+  {
+   "name": "제안규정",
+   "surface": "제안규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000159359-168604903",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "취업규정",
+   "surface": "취업규칙",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000159359-168604903",
+   "src_title": "인사규정",
+   "auto_target": "lawgo-2200000159345-168564347"
+  },
+  {
+   "name": "보수규정",
+   "surface": "직원보수규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000159359-168604903",
+   "src_title": "인사규정",
+   "auto_target": "lawgo-2200000124013-136267479"
+  },
+  {
+   "name": "취업규정",
+   "surface": "취업규칙",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000159361-168604907",
+   "src_title": "여비규정",
+   "auto_target": "lawgo-2200000159345-168564347"
+  },
+  {
+   "name": "교육훈련규정",
+   "surface": "교육훈련규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000159361-168604907",
+   "src_title": "여비규정",
+   "auto_target": "lawgo-2200000153551-162319763"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국토지주택공사",
+   "src_doc": "lawgo-2200000159361-168604907",
+   "src_title": "여비규정",
+   "auto_target": "lawgo-2200000159359-168604903"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000159365-168628241",
+   "src_title": "취업규칙",
+   "auto_target": "lawgo-2200000153035-161941487"
+  },
+  {
+   "name": "여비지급규정",
+   "surface": "여비지급규정",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000159365-168628241",
+   "src_title": "취업규칙",
+   "auto_target": null
+  },
+  {
+   "name": "관공서공휴일에관한규정",
+   "surface": "관공서 공휴일에 관한 규정",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000159365-168628241",
+   "src_title": "취업규칙",
+   "auto_target": null
+  },
+  {
+   "name": "급여규정",
+   "surface": "급여규정",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000159365-168628241",
+   "src_title": "취업규칙",
+   "auto_target": "lawgo-2200000159279-168503213"
+  },
+  {
+   "name": "징계규정",
+   "surface": "징계규정",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000159365-168628241",
+   "src_title": "취업규칙",
+   "auto_target": "lawgo-2200000146429-154512083"
+  },
+  {
+   "name": "선택적복리후생운영규정",
+   "surface": "선택적복리후생 운영 지침",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000159365-168628241",
+   "src_title": "취업규칙",
+   "auto_target": null
+  },
+  {
+   "name": "안전보건관리규정",
+   "surface": "안전보건관리규정",
+   "org": "코레일로지스(주)",
+   "src_doc": "lawgo-2200000159365-168628241",
+   "src_title": "취업규칙",
+   "auto_target": null
+  },
+  {
+   "name": "적극행정운영규정",
+   "surface": "적극행정 운영규정",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000159469-168865499",
+   "src_title": "인사관리규정",
+   "auto_target": null
+  },
+  {
+   "name": "복무규정",
+   "surface": "직원복무규정",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000159469-168865499",
+   "src_title": "인사관리규정",
+   "auto_target": "lawgo-2200000155169-164112451"
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000159469-168865499",
+   "src_title": "인사관리규정",
+   "auto_target": "lawgo-2200000146629-168865657"
+  },
+  {
+   "name": "사무처운영규정",
+   "surface": "사무처운영규정",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000159469-168865499",
+   "src_title": "인사관리규정",
+   "auto_target": "lawgo-2200000155079-164865605"
+  },
+  {
+   "name": "교육훈련규정",
+   "surface": "교육훈련규정",
+   "org": "한국문화예술위원회",
+   "src_doc": "lawgo-2200000159469-168865499",
+   "src_title": "인사관리규정",
+   "auto_target": "lawgo-2200000136931-145804077"
+  },
+  {
+   "name": "인사규정",
+   "surface": "직원인사규정",
+   "org": "한국고용노동교육원",
+   "src_doc": "lawgo-2200000159479-168893967",
+   "src_title": "인사규정 시행규칙",
+   "auto_target": "lawgo-2200000159533-168894029"
+  },
+  {
+   "name": "성희롱,성폭력예방및2차피해방지규정",
+   "surface": "성희롱, 성폭력 예방 및 2차피해 방지규칙",
+   "org": "한국고용노동교육원",
+   "src_doc": "lawgo-2200000159479-168893967",
+   "src_title": "인사규정 시행규칙",
+   "auto_target": null
+  },
+  {
+   "name": "취업규정",
+   "surface": "취업규칙",
+   "org": "한국고용노동교육원",
+   "src_doc": "lawgo-2200000159479-168893967",
+   "src_title": "인사규정 시행규칙",
+   "auto_target": null
+  },
+  {
+   "name": "복무규정",
+   "surface": "복무규정",
+   "org": "한국고용노동교육원",
+   "src_doc": "lawgo-2200000159479-168893967",
+   "src_title": "인사규정 시행규칙",
+   "auto_target": "lawgo-2200000153471-162197197"
+  },
+  {
+   "name": "인사규정시행규칙",
+   "surface": "직원인사규정 시행규칙",
+   "org": "한국고용노동교육원",
+   "src_doc": "lawgo-2200000159533-168894029",
+   "src_title": "인사규정",
+   "auto_target": "lawgo-2200000159479-168893967"
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한국고용노동교육원",
+   "src_doc": "lawgo-2200000159533-168894029",
+   "src_title": "인사규정",
+   "auto_target": "lawgo-2200000153425-162197195"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국교육과정평가원",
+   "src_doc": "lawgo-2200000160315-169355075",
+   "src_title": "직제규정",
+   "auto_target": "lawgo-2200000161517-171299233"
+  },
+  {
+   "name": "원규관리규정",
+   "surface": "원규관리규칙",
+   "org": "한국교육과정평가원",
+   "src_doc": "lawgo-2200000160315-169355075",
+   "src_title": "직제규정",
+   "auto_target": "lawgo-2200000127355-139637631"
+  },
+  {
+   "name": "인사규정세칙",
+   "surface": "인사규정세칙",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000160849-170500487",
+   "src_title": "인사규정",
+   "auto_target": "lawgo-2200000161391-171088275"
+  },
+  {
+   "name": "종합평정규정",
+   "surface": "직원종합평정세칙",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000160849-170500487",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000160849-170500487",
+   "src_title": "인사규정",
+   "auto_target": "lawgo-2200000151037-159496649"
+  },
+  {
+   "name": "여비규정",
+   "surface": "여비규정",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000160849-170500487",
+   "src_title": "인사규정",
+   "auto_target": "lawgo-2200000125535-138020139"
+  },
+  {
+   "name": "직무청렴계약운영규정",
+   "surface": "직무청렴계약 운영규정",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000160849-170500487",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "취업규정",
+   "surface": "취업규정",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000160849-170500487",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "성희롱예방규정",
+   "surface": "성희롱 예방지침",
+   "org": "한국어촌어항공단",
+   "src_doc": "lawgo-2200000161005-170778013",
+   "src_title": "취업규칙",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국어촌어항공단",
+   "src_doc": "lawgo-2200000161005-170778013",
+   "src_title": "취업규칙",
+   "auto_target": "lawgo-2200000161027-170778145"
+  },
+  {
+   "name": "여비규정",
+   "surface": "여비규정",
+   "org": "한국어촌어항공단",
+   "src_doc": "lawgo-2200000161005-170778013",
+   "src_title": "취업규칙",
+   "auto_target": "lawgo-2200000161031-170778161"
+  },
+  {
+   "name": "보수규정",
+   "surface": "직원보수규정",
+   "org": "한국어촌어항공단",
+   "src_doc": "lawgo-2200000161005-170778013",
+   "src_title": "취업규칙",
+   "auto_target": null
+  },
+  {
+   "name": "감사규정",
+   "surface": "감사규정",
+   "org": "한국어촌어항공단",
+   "src_doc": "lawgo-2200000161005-170778013",
+   "src_title": "취업규칙",
+   "auto_target": null
+  },
+  {
+   "name": "기간제및무기계약근로직원운영규정",
+   "surface": "기간제및무기계약근로직원운영세칙",
+   "org": "한국어촌어항공단",
+   "src_doc": "lawgo-2200000161005-170778013",
+   "src_title": "취업규칙",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국어촌어항공단",
+   "src_doc": "lawgo-2200000161007-170778015",
+   "src_title": "인사규정시행세칙",
+   "auto_target": "lawgo-2200000161027-170778145"
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한국어촌어항공단",
+   "src_doc": "lawgo-2200000161007-170778015",
+   "src_title": "인사규정시행세칙",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정세칙",
+   "surface": "인사규정세칙",
+   "org": "한국어촌어항공단",
+   "src_doc": "lawgo-2200000161007-170778015",
+   "src_title": "인사규정시행세칙",
+   "auto_target": null
+  },
+  {
+   "name": "인사관리규정",
+   "surface": "인사관리규정",
+   "org": "한국어촌어항공단",
+   "src_doc": "lawgo-2200000161007-170778015",
+   "src_title": "인사규정시행세칙",
+   "auto_target": null
+  },
+  {
+   "name": "취업규정",
+   "surface": "취업규칙",
+   "org": "한국어촌어항공단",
+   "src_doc": "lawgo-2200000161027-170778145",
+   "src_title": "인사규정",
+   "auto_target": "lawgo-2200000161005-170778013"
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한국어촌어항공단",
+   "src_doc": "lawgo-2200000161027-170778145",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "인사관리시행규칙",
+   "surface": "인사관리 시행규칙",
+   "org": "대한적십자사",
+   "src_doc": "lawgo-2200000161041-170792385",
+   "src_title": "직원 보수 운영규정",
+   "auto_target": "lawgo-2200000161061-170792649"
+  },
+  {
+   "name": "인사관리시행규칙",
+   "surface": "인사관리 시행규칙",
+   "org": "대한적십자사",
+   "src_doc": "lawgo-2200000161041-170792387",
+   "src_title": "직원 보수 운영규정",
+   "auto_target": "lawgo-2200000161061-170792649"
+  },
+  {
+   "name": "의료원및병원운영규정",
+   "surface": "의료원 및 병원 운영규정",
+   "org": "대한적십자사",
+   "src_doc": "lawgo-2200000161041-170792387",
+   "src_title": "직원 보수 운영규정",
+   "auto_target": null
+  },
+  {
+   "name": "민원사무처리시행규칙",
+   "surface": "민원사무 처리 시행규칙",
+   "org": "대한적십자사",
+   "src_doc": "lawgo-2200000161045-170792683",
+   "src_title": "계약사무 시행규칙",
+   "auto_target": "lawgo-2200000146731-154704961"
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000161197-170942783",
+   "src_title": "보수규정시행규칙",
+   "auto_target": "lawgo-2200000140715-149835045"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000161197-170942783",
+   "src_title": "보수규정시행규칙",
+   "auto_target": "lawgo-2200000161205-170942857"
+  },
+  {
+   "name": "복무규정",
+   "surface": "복무규정",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000161197-170942783",
+   "src_title": "보수규정시행규칙",
+   "auto_target": null
+  },
+  {
+   "name": "예산편성규정",
+   "surface": "예산편성지침",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000161197-170942783",
+   "src_title": "보수규정시행규칙",
+   "auto_target": null
+  },
+  {
+   "name": "복무규정",
+   "surface": "복무규정",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000161205-170942857",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "채용업무규정",
+   "surface": "채용업무지침",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000161205-170942857",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000161205-170942857",
+   "src_title": "인사규정",
+   "auto_target": "lawgo-2200000140715-149835045"
+  },
+  {
+   "name": "노사협의회운영규정",
+   "surface": "노사협의회 운영규정",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000161205-170942857",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "여비규정",
+   "surface": "여비규정",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000161205-170942857",
+   "src_title": "인사규정",
+   "auto_target": "lawgo-2200000140797-149884465"
+  },
+  {
+   "name": "전환단시간근로자관리규정",
+   "surface": "전환단시간근로자관리지침",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000161205-170942857",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "계약직관리규정",
+   "surface": "계약직관리지침",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000161205-170942857",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "우선구매관리규정",
+   "surface": "한국어촌어항공단 우선구매 관리지침",
+   "org": "한국어촌어항공단",
+   "src_doc": "lawgo-2200000161217-170958597",
+   "src_title": "계약사무규정",
+   "auto_target": "lawgo-2200000126559-138772755"
+  },
+  {
+   "name": "회계규정",
+   "surface": "회계규정",
+   "org": "한국어촌어항공단",
+   "src_doc": "lawgo-2200000161217-170958597",
+   "src_title": "계약사무규정",
+   "auto_target": "lawgo-2200000126715-138837941"
+  },
+  {
+   "name": "계약규정",
+   "surface": "계약규정",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000161221-170942863",
+   "src_title": "재무회계규정",
+   "auto_target": null
+  },
+  {
+   "name": "자산관리규정",
+   "surface": "자산관리규정",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000161221-170942863",
+   "src_title": "재무회계규정",
+   "auto_target": null
+  },
+  {
+   "name": "자금운용규정",
+   "surface": "자금운용지침",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000161221-170942863",
+   "src_title": "재무회계규정",
+   "auto_target": null
+  },
+  {
+   "name": "해외사무소운영규정",
+   "surface": "해외사무소 운영규칙",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000161221-170942863",
+   "src_title": "재무회계규정",
+   "auto_target": "lawgo-2200000140883-150006287"
+  },
+  {
+   "name": "문서인장관리규정",
+   "surface": "문서·인장관리규정",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000161221-170942863",
+   "src_title": "재무회계규정",
+   "auto_target": null
+  },
+  {
+   "name": "일반출연금사업예산집행규정",
+   "surface": "일반출연금사업 예산집행지침",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000161221-170942863",
+   "src_title": "재무회계규정",
+   "auto_target": null
+  },
+  {
+   "name": "기부금품접수및관리에관한규정",
+   "surface": "기부금품 접수 및 관리에 관한 지침",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000161221-170942863",
+   "src_title": "재무회계규정",
+   "auto_target": null
+  },
+  {
+   "name": "회계규정",
+   "surface": "회계규정",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000161221-170942863",
+   "src_title": "재무회계규정",
+   "auto_target": null
+  },
+  {
+   "name": "예산편성규정",
+   "surface": "예산편성지침",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000161221-170942863",
+   "src_title": "재무회계규정",
+   "auto_target": null
+  },
+  {
+   "name": "자체결산규정",
+   "surface": "자체결산지침",
+   "org": "한국디자인진흥원",
+   "src_doc": "lawgo-2200000161221-170942863",
+   "src_title": "재무회계규정",
+   "auto_target": null
+  },
+  {
+   "name": "자산관리규정",
+   "surface": "자산관리규정",
+   "org": "한국어촌어항공단",
+   "src_doc": "lawgo-2200000161235-170958583",
+   "src_title": "물품관리규정",
+   "auto_target": "lawgo-2200000092705-138801545"
+  },
+  {
+   "name": "정기재물조사규정",
+   "surface": "정기재물조사지침",
+   "org": "한국어촌어항공단",
+   "src_doc": "lawgo-2200000161235-170958583",
+   "src_title": "물품관리규정",
+   "auto_target": null
+  },
+  {
+   "name": "계약규정",
+   "surface": "계약규정",
+   "org": "한국어촌어항공단",
+   "src_doc": "lawgo-2200000161235-170958583",
+   "src_title": "물품관리규정",
+   "auto_target": null
+  },
+  {
+   "name": "근무평정제도운영규정",
+   "surface": "근무평정제도 운영규칙",
+   "org": "한국수산자원공단",
+   "src_doc": "lawgo-2200000161275-170990793",
+   "src_title": "인사규정 시행규칙",
+   "auto_target": null
+  },
+  {
+   "name": "교육훈련규정",
+   "surface": "교육훈련규칙",
+   "org": "한국수산자원공단",
+   "src_doc": "lawgo-2200000161275-170990793",
+   "src_title": "인사규정 시행규칙",
+   "auto_target": "lawgo-2200000119477-132916209"
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한국수산자원공단",
+   "src_doc": "lawgo-2200000161275-170990793",
+   "src_title": "인사규정 시행규칙",
+   "auto_target": "lawgo-2200000120231-132943265"
+  },
+  {
+   "name": "보수규정시행규칙",
+   "surface": "보수규정 시행규칙",
+   "org": "한국수산자원공단",
+   "src_doc": "lawgo-2200000161275-170990793",
+   "src_title": "인사규정 시행규칙",
+   "auto_target": "lawgo-2200000155583-164351943"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국수산자원공단",
+   "src_doc": "lawgo-2200000161275-170990793",
+   "src_title": "인사규정 시행규칙",
+   "auto_target": "lawgo-2200000155489-164297429"
+  },
+  {
+   "name": "공무직직원등관리규정",
+   "surface": "공무직 직원 등 관리규칙",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000161301-171004275",
+   "src_title": "근무평정규칙",
+   "auto_target": null
+  },
+  {
+   "name": "조직성과관리규정",
+   "surface": "조직성과관리규칙",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000161301-171004275",
+   "src_title": "근무평정규칙",
+   "auto_target": null
+  },
+  {
+   "name": "인사사무규정",
+   "surface": "인사사무규칙",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000161301-171004275",
+   "src_title": "근무평정규칙",
+   "auto_target": "lawgo-2200000155187-164116303"
+  },
+  {
+   "name": "교육규정",
+   "surface": "교육규칙",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000161301-171004275",
+   "src_title": "근무평정규칙",
+   "auto_target": null
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "국립공원공단",
+   "src_doc": "lawgo-2200000161301-171004275",
+   "src_title": "근무평정규칙",
+   "auto_target": "lawgo-2200000147069-154816705"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000161391-171088273",
+   "src_title": "인사규정세칙",
+   "auto_target": "lawgo-2200000160849-170500487"
+  },
+  {
+   "name": "직제규정세칙",
+   "surface": "직제규정세칙",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000161391-171088273",
+   "src_title": "인사규정세칙",
+   "auto_target": null
+  },
+  {
+   "name": "종합평정규정",
+   "surface": "직원종합평정세칙",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000161391-171088273",
+   "src_title": "인사규정세칙",
+   "auto_target": null
+  },
+  {
+   "name": "직무수당및직무수행경비지급규정",
+   "surface": "직무수당 및 직무수행경비 지급지침",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000161391-171088273",
+   "src_title": "인사규정세칙",
+   "auto_target": null
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000161391-171088273",
+   "src_title": "인사규정세칙",
+   "auto_target": "lawgo-2200000151037-159496649"
+  },
+  {
+   "name": "교육훈련규정",
+   "surface": "교육훈련규정",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000161391-171088273",
+   "src_title": "인사규정세칙",
+   "auto_target": null
+  },
+  {
+   "name": "복무관리규정",
+   "surface": "복무관리지침",
+   "org": "한국환경공단",
+   "src_doc": "lawgo-2200000161391-171088275",
+   "src_title": "인사규정세칙",
+   "auto_target": null
+  },
+  {
+   "name": "평정규정",
+   "surface": "직원평정규칙",
+   "org": "한국교육과정평가원",
+   "src_doc": "lawgo-2200000161517-171299233",
+   "src_title": "인사규정",
+   "auto_target": null
+  },
+  {
+   "name": "보수규정",
+   "surface": "보수규정",
+   "org": "한국교육과정평가원",
+   "src_doc": "lawgo-2200000161517-171299233",
+   "src_title": "인사규정",
+   "auto_target": "lawgo-2200000161519-171299617"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국교육과정평가원",
+   "src_doc": "lawgo-2200000161519-171299617",
+   "src_title": "보수규정",
+   "auto_target": "lawgo-2200000161517-171299233"
+  },
+  {
+   "name": "퇴직급여규정",
+   "surface": "퇴직급여규정",
+   "org": "한국교육과정평가원",
+   "src_doc": "lawgo-2200000161519-171299617",
+   "src_title": "보수규정",
+   "auto_target": null
+  },
+  {
+   "name": "원규관리규정",
+   "surface": "원규관리규칙",
+   "org": "한국교육과정평가원",
+   "src_doc": "lawgo-2200000161519-171299617",
+   "src_title": "보수규정",
+   "auto_target": "lawgo-2200000127355-139637631"
+  },
+  {
+   "name": "인사규정",
+   "surface": "인사규정",
+   "org": "한국교육과정평가원",
+   "src_doc": "lawgo-2200000161553-171299549",
+   "src_title": "취업규칙",
+   "auto_target": "lawgo-2200000161517-171299233"
+  }
+ ]
+}

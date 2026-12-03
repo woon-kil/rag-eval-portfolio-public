@@ -1,0 +1,6 @@
+{"q_id": "q001", "question": "부산으로 출장 가면 하룻밤 숙박비는 얼마까지 받을 수 있나요?", "doc_id": "demo-travel", "evidence": "| 광역시 | 80,000원 | 25,000원 |", "answer": "광역시 기준 1박 80,000원까지 실비로 지급됩니다.", "qtype": "table", "split": "dev", "source": "human"}
+{"q_id": "q002", "question": "출근 시간을 유연하게 고르려면 몇 시부터 몇 시 사이에서 고를 수 있어?", "doc_id": "demo-duty", "evidence": "07:30부터 10:30 사이에서 30분 단위로 출근 시각을 선택할 수 있다", "answer": "07:30~10:30 사이에서 30분 단위로 선택할 수 있습니다.", "qtype": "fact", "split": "dev", "source": "human"}
+{"q_id": "q003", "question": "출장 다녀온 뒤 여비 정산 기한은 며칠 이내인가요?", "doc_id": "demo-travel", "evidence": "출장을 마친 날부터 7일 이내에 증빙서류를 첨부하여 여비를 정산하여야 한다", "answer": "출장을 마친 날부터 7일 이내입니다.", "qtype": "fact", "split": "dev", "source": "synthetic"}
+{"q_id": "q004", "question": "연가는 반일 단위로 사용할 수 있는가?", "doc_id": "demo-duty", "evidence": "연가는 반일 단위로 사용할 수 있으며", "answer": "네, 반일 단위로 사용할 수 있습니다.", "qtype": "fact", "split": "test", "source": "synthetic"}
+{"q_id": "q005", "question": "3급 승진에 필요한 최소 재직 기간은?", "doc_id": "demo-hr", "evidence": "4급으로 3년 이상 재직하여야 한다", "answer": "4급으로 3년 이상 재직해야 합니다.", "qtype": "fact", "split": "test", "source": "human"}
+{"q_id": "q006", "question": "해외 출장 항공권 등급 기준은 어떻게 되나요?", "doc_id": null, "evidence": null, "answer": "문서에 없음", "qtype": "unanswerable", "split": "dev", "source": "human"}

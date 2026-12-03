@@ -1,0 +1,7 @@
+# E4' 코퍼스 v2b: v2 코퍼스 + 참조 대상 전용 추가 수집(P5_hop1_protocol.md). 설정은 E4 그대로.
+extends: exp_v2_e4.yaml
+name: E4'
+notes: E4 설정, v2 코퍼스 + 참조 대상 69건
+corpus:
+  docs: data/manifests/corpus_v2b.txt
+  manifests: [data/manifests/lawgo.csv, data/manifests/lawgo_v2.csv, data/manifests/lawgo_v2b.csv]

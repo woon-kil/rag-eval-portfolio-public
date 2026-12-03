@@ -1,0 +1,9 @@
+# KURE-v1 비교①(R-060·R-093, 해석용): E2(구조 청킹 800 + 머리글, 벡터 검색만)에서 임베딩만 bge-m3 → KURE-v1.
+# 비교 대상 E2 bge-m3 Recall@5 0.879. 결과 보기 전 고정.
+extends: exp_e2_structure.yaml
+name: K2-KURE
+notes: E2 + 임베딩 nlpai-lab/KURE-v1(커밋 고정)
+embedding:
+  model: nlpai-lab/KURE-v1
+  revision: 444abe2a0ef1d6fd226b31de0b94133430b4de8e   # HF 2026-11-16 커밋, MIT, bge-m3 기반
+  dim: 1024

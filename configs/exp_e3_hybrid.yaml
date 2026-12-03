@@ -1,0 +1,13 @@
+# E3: E2(구조 청킹 800 + 머리글) 위에 Kiwi 형태소 BM25를 더해 RRF로 융합(결과 보기 전 고정).
+# 벡터 상위 50 + BM25 상위 50 → RRF(k=60) → 상위 10. BM25 토큰: 색인 때 저장한 Kiwi 명사·동사·형용사·외국어·숫자·어근.
+extends: exp_e2_structure.yaml
+name: E3
+notes: E2 + Kiwi BM25 하이브리드(RRF k=60, 후보 50/50)
+retrieval:
+  backend: hybrid
+  bm25:
+    enabled: true
+    candidates: 50
+    scorer: python_bm25
+  vector: {candidates: 50}
+  rrf_k: 60

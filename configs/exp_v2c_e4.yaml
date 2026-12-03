@@ -1,0 +1,7 @@
+# E4' 코퍼스 v2c: v2b에서 신구대조·개정이유 첨부 8건을 뺀 코퍼스(I-077, P-004). 설정은 E4 그대로.
+extends: exp_v2b_e4.yaml
+name: E4'
+notes: E4 설정, v2 코퍼스 + 참조 대상, 신구대조표 제외
+corpus:
+  docs: data/manifests/corpus_v2c.txt
+  manifests: [data/manifests/lawgo.csv, data/manifests/lawgo_v2.csv, data/manifests/lawgo_v2b.csv]

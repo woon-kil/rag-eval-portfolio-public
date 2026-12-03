@@ -1,0 +1,8 @@
+# E4' (v2 기준선): v1 최종 설정 E4를 그대로 v2 코퍼스에 적용한다(플랜 v2 rev 51 '비교 기준').
+# 코퍼스만 바꾼다: v1 재사용 문서 + v2 수집 문서, 수집 목록 두 개를 합친다.
+extends: exp_e4_rerank.yaml
+name: E4'
+notes: E4 설정, v2 코퍼스(20개 기관)
+corpus:
+  docs: data/manifests/corpus_v2.txt
+  manifests: [data/manifests/lawgo.csv, data/manifests/lawgo_v2.csv]

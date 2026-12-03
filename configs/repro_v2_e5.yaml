@@ -1,0 +1,5 @@
+# 재현(v2): E5-org를 공개본에서 복원한 평가셋으로(make evalset-v2 뒤).
+extends: exp_v2f_e5_org.yaml
+evalset:
+  path: data/evalset/evalset_v2.restored.jsonl
+  lock: data/evalset/evalset_v2.public.lock.json

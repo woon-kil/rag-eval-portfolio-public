@@ -1,0 +1,7 @@
+# E0 베이스라인: 단순 텍스트 추출 + 고정 길이 청킹 + 벡터 검색만.
+extends: base.yaml
+name: E0
+notes: 베이스라인. P1에서 사람 작성 50문항(v0)으로 동작 확인, P2에서 동결 셋으로 재측정
+evalset:
+  path: data/evalset/human_v0.jsonl   # 사람 작성 질문 v0(동결, 태그 evalset-human-v0, sha256 54caad07…)
+  version: human-v0

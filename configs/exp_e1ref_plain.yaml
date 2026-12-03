@@ -1,0 +1,8 @@
+# E1 참고 행(R-081, 게이트 판정 제외): 표 구조를 지운 '단순 텍스트 추출'. 같은 파서 출력에서 표 Markdown만 셀 글자를
+# 공백으로 이은 줄로 바꿈(chunking.flatten_tables). 나머지는 E0와 같음 → E0와의 차이 = 구조 보존 파싱의 효과.
+extends: exp_e0_v1.yaml
+name: E1-ref
+notes: 참고 행. 단순 텍스트 추출(표 구조 제거) + 고정 500/50 + bge-m3 벡터
+parser:
+  chain: [hwpx-stdlib, pymupdf, hwp5html, hwp5txt, libreoffice->hwpx]
+  flatten_tables: true

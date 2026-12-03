@@ -1,0 +1,5 @@
+# 재현(v2): E4'를 공개본에서 복원한 평가셋으로(make evalset-v2 뒤). 원 실행과 run_hash는 다르지만 지표는 같아야 함.
+extends: exp_v2f_e4.yaml
+evalset:
+  path: data/evalset/evalset_v2.restored.jsonl
+  lock: data/evalset/evalset_v2.public.lock.json

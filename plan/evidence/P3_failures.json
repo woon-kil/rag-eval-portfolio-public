@@ -1,0 +1,1740 @@
+{
+ "rule": "- 입력: E4 검색 run a4cbf0f4fa88(results/a4cbf0f4fa88_dev/retrieval.jsonl, 답 있는 174문항), E4 생성 답(results/gen/e4),\n  E4 채점(results/gen/judge/047813af4b45).\n- 실패 = 채점이 correct가 아니거나 grounded false인 답.\n- 자동 분류(앞에서부터 첫 해당):\n  U1 무답 문항에 구체적 답을 냄 / R1 검색 실패: 정답 청크가 생성 문맥(상위 5)에 없음 /\n  G1 잘못된 거절: 정답 청크가 문맥에 있는데 '문서에 없음' / G2 생성 오답·부분: 정답 청크가 문맥에 있는데 correct 아님 /\n  G3 근거 이탈: correct지만 grounded false.\n  R1은 상위 1위 청크가 정답 문서인지(같은 문서의 다른 부분) 다른 문서인지 함께 적는다.\n- 사람 확인: 실패 전부 + 성공(OK) 무작위로 30건을 채움(SEED). 사람은 자동 분류를 보고 '맞음/다른 분류/실패 아님'을 고르고,\n  다른 분류면 고른다. 보고: 자동 분류 일치율, 사람 기준 분류 분포, 'LLM이 엄격해서 실패로 잡힌 건'(사람: 실패 아님) 수.",
+ "n": 190,
+ "counts": {
+  "OK": 166,
+  "G3": 1,
+  "R1": 6,
+  "G2": 17
+ },
+ "rows": [
+  {
+   "q_id": "h001",
+   "qtype": "table",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "부장 이상 직원에게 지급하는 관리업무수당이 기본급의 12.8%임을 정확히 답했으며, 이는 문서 발췌 [1]에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h002",
+   "qtype": "table",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": false,
+   "judge_reason": "4급 11호봉 금액 2,627,580은 참고 답과 일치하지만, 발췌 표에 단위가 없는데도 '원'으로 단정했습니다.",
+   "cat": "G3"
+  },
+  {
+   "q_id": "h003",
+   "qtype": "table",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "8급에서 7급으로 승진 시 기본연봉 인상률이 3%라고 정확히 답했으며, 이는 문서 발췌의 별표 4에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h004",
+   "qtype": "table",
+   "source": "human",
+   "correctness": "incorrect",
+   "grounded": true,
+   "judge_reason": "시스템 답의 126,128,000원은 발췌 [3]에 근거하지만 참고 답의 핵심 금액인 112,809,000과 다릅니다.",
+   "cat": "R1",
+   "rank": 6,
+   "gold_doc_in_context": true,
+   "top1_title": "국립공원공단 보수규정"
+  },
+  {
+   "q_id": "h005",
+   "qtype": "table",
+   "source": "human",
+   "correctness": "partial",
+   "grounded": false,
+   "judge_reason": "초·중학교의 월평균 700달러 한도와 이사장 사전승인 시 초과액의 65% 지급은 맞지만, 초과 지급 예외가 없는 유치원에도 해당 예외가 적용되는 것처럼 서술했습니다.",
+   "cat": "G2"
+  },
+  {
+   "q_id": "h006",
+   "qtype": "table",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "지휘자 연봉의 하한액과 상한액이 참고 답과 일치하며, 원 단위도 문서 발췌에 명시되어 있습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h007",
+   "qtype": "table",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "정액급식비가 매월 14만 원이라는 답변이 참고 답 및 문서 발췌 [1], [2]의 지급 기준과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h008",
+   "qtype": "table",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "만 16세 미만의 제3국 출생 자녀에게 1명당 450을 최대 2명까지 지급한다는 핵심이 일치하며, 만 원 단위도 문서 발췌에 명시되어 있습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h009",
+   "qtype": "table",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 참고 답의 시간외근무수당 산식과 가산 지급 방식을 정확히 제시했으며 문서 발췌 [1]에서 확인된다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h010",
+   "qtype": "table",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "첫째 자녀의 가족수당이 월 50,000원이라는 답은 참고 답과 일치하며 문서 발췌 [1]의 가족수당지급 구분표에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h011",
+   "qtype": "table",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답의 청사운영원 정원 27명은 참고 답 및 문서 발췌의 정원표와 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h012",
+   "qtype": "table",
+   "source": "human",
+   "correctness": "incorrect",
+   "grounded": true,
+   "judge_reason": "참고 답에 일비·식비 및 숙박비 상한액이 제시되어 있는데도 문서에 없다고 답하여 부정확하지만, 제공된 발췌에 해당 지급 기준이 없다는 설명은 발췌에 충실합니다.",
+   "cat": "R1",
+   "rank": null,
+   "gold_doc_in_context": true,
+   "top1_title": "한국어촌어항공단 여비규정"
+  },
+  {
+   "q_id": "h013",
+   "qtype": "table",
+   "source": "human",
+   "correctness": "incorrect",
+   "grounded": true,
+   "judge_reason": "국외 항공운임 1등석 정액은 발췌에서 확인되지만, 참고 답의 핵심인 임원 일비·식비 각 25,000원과 숙박비 실비 및 철도 특실 실비를 전혀 제시하지 않았습니다.",
+   "cat": "R1",
+   "rank": 6,
+   "gold_doc_in_context": true,
+   "top1_title": "공간정보품질관리원 여비규정"
+  },
+  {
+   "q_id": "h014",
+   "qtype": "table",
+   "source": "human",
+   "correctness": "partial",
+   "grounded": true,
+   "judge_reason": "수행능력 평가 항목과 절대평가 방식은 발췌에서 확인되지만, 참고 답의 핵심인 총괄 제외 공인회계사 5인 이상 투입 시 A등급 5점이라는 기준을 누락했다.",
+   "cat": "R1",
+   "rank": 6,
+   "gold_doc_in_context": true,
+   "top1_title": "국립공원공단 회계감사인 선임위원회 운영규정"
+  },
+  {
+   "q_id": "h015",
+   "qtype": "table",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "입찰금액 배점 60점이 참고 답과 일치하며, 추가로 설명한 단가 -4점과 하도급계획 -2점의 감점도 문서 발췌에서 확인된다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h016",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 발췌문 부칙에 명시된 2017년 기본연봉 대비 2018년 기본연봉 인상률 2.0%를 정확히 제시했다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h017",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "직위해제처분으로 직무에 종사하지 못하는 기간에는 식대보조비와 직무급을 지급하지 않는다는 핵심을 정확히 답했으며, 문서 발췌의 제9조제3항에 근거한다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h018",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "partial",
+   "grounded": true,
+   "judge_reason": "연속 3개 회계연도의 업무수행 기간과 동일 감사인의 6개 회계연도 초과 수행 금지는 발췌에 부합하지만, 매 회계연도마다 1년 단위로 계약을 체결해야 한다는 핵심 조건이 누락되었습니다.",
+   "cat": "G2"
+  },
+  {
+   "q_id": "h019",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "운영계획을 예산 확정 후 2개월 이내에 보건복지부장관에게 제출해야 한다고 답하여 참고 답과 일치하며 문서 제62조제2항에 근거합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h020",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "대부제한대상자의 대부 사실 확인 시 통보일로부터 30일 이내에 대부원금을 상환해야 한다는 답변이 참고 답 및 발췌의 제11조와 일치한다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h021",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "등급구분에 없는 국가에는 여행 또는 근무예정지에서 등급표상 국가의 수도까지 거리가 가장 가까운 국가의 등급을 적용한다는 핵심을 정확히 답했으며, 문서 발췌 [1]에 근거한다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h022",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "4급~7급 신규채용자의 시보임용 기간 6개월과 경력 등을 고려한 감면 조건을 정확히 제시했으며, 정규직원 임용 조건도 문서 발췌에 근거한다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h023",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "partial",
+   "grounded": false,
+   "judge_reason": "손해보험 가입 원칙과 토지 예외는 맞지만, 보험 가입 불필요 여부를 인정하는 권한자를 문서의 '이사장'이 아닌 '이사'로 잘못 기재했다.",
+   "cat": "G2"
+  },
+  {
+   "q_id": "h024",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 발췌 [2]의 안전점검 정의를 그대로 제시하여 점검자의 자격, 검사 방법 및 위험요인 조사라는 핵심 내용이 모두 참고 답과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h025",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "partial",
+   "grounded": true,
+   "judge_reason": "정년 잔여월수가 6개월 미만일 때의 산식은 맞지만, 잔여일수 15일 이상은 1개월로 계산하고 15일 미만은 버리는 핵심 산정 조건을 누락했다.",
+   "cat": "G2"
+  },
+  {
+   "q_id": "h026",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "partial",
+   "grounded": true,
+   "judge_reason": "사용개시 전후 신설·증설·개량·교체 설비를 점검한다는 내용은 맞고 발췌에 근거하지만, 참고 답의 핵심인 열차통과 상태와 사용개시 전후 변화상태 확인을 누락했습니다.",
+   "cat": "G2"
+  },
+  {
+   "q_id": "h027",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "소멸시효가 완성되는 사업연도에 채권을 소멸처리해야 한다는 핵심이 참고 답과 일치하며, 시효 완성 전 대손처리 사유도 발췌된 제54조에 근거하여 요약하였다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h028",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 문서 제6조제3항에 근거하여 재적위원 3분의 2 이상 출석과 출석위원 과반수 찬성이라는 개의·의결 요건을 모두 정확히 제시했다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h029",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "출석한 외부위원에게 예산 범위 내에서 수당을 지급한다는 핵심 내용을 정확히 답했으며 문서 발췌 제32조제2항에 근거합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h030",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "만 1년 이상 근속 후 퇴직 시 근속년수에 따라 지급한다는 핵심이 참고 답과 일치하고, 추가한 퇴직금 계산 방식도 문서 발췌에 명시되어 있다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h031",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 실제 필요한 일수로 계산하고 업무 형편·천재지변 등 부득이한 사유로 늘어난 일수도 포함한다는 제15조의 내용을 빠짐없이 정확하게 제시했다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h032",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 이행 완료 여부를 확인한 후 사업담당자가 별지 제9호서식의 검수 및 인수증을 계약담당자에게 제출해야 한다는 핵심을 정확히 담고 있으며, 문서 발췌 제56조 제3항에서 모두 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h033",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "partial",
+   "grounded": true,
+   "judge_reason": "본인 직접 지급 원칙과 계좌이체·현금 지급 조건은 발췌에 부합하지만, 법령·다른 규정에서 정한 경우 외에는 본인 동의 없이 타인에게 지급하거나 일부를 공제할 수 없다는 핵심 조건이 빠졌습니다.",
+   "cat": "G2"
+  },
+  {
+   "q_id": "h034",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "최고호봉 및 근무성적 양호라는 대상 조건과 승급기간 초과 시 정기승급일이 속하는 달부터 근속가봉을 가산할 수 있다는 내용을 문서 제19조와 일치하게 제시했다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h035",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "유효기간이 정해지지 않은 경우 최근 2년 이내 지정된 것만 평가한다는 핵심 조건이 참고 답 및 문서 발췌와 일치한다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h036",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "감봉 기간인 1개월 이상 3개월 이하와 해당 기간 중 신분 유지·직무 종사 가능 및 보수 감액을 모두 정확히 제시했으며 문서 발췌 제36조 제2호에 근거합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h037",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "가족의 범위와 생계를 같이해야 한다는 조건을 참고 답 및 문서 발췌의 정의와 동일하게 설명했다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h038",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "일비 50% 추가 지급과 추가 지급 총액의 절약 항공운임 1/2 한도를 정확히 제시했으며, 우선 사용·사적 마일리지 합산·감액 및 별도 관리에 관한 설명도 문서 발췌에 근거한다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h039",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "incorrect",
+   "grounded": false,
+   "judge_reason": "제18조 제2항은 국내 이전자로 한정하지 않고 이전비 신청기한을 이전한 다음 날부터 6개월 이내로 규정하는데도 이를 국내에만 적용된다고 단정하여 문서에 답이 없다고 잘못 답했습니다.",
+   "cat": "G2"
+  },
+  {
+   "q_id": "h040",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "허위·부정한 방법으로 지급받은 학자금의 전액 환수와 이후 학자금 지급 금지를 모두 정확히 답했으며 문서 발췌 제8조 제4항에 근거합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h041",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "근무지부터 출장목적지까지의 이동거리가 왕복 80km 미만이라는 핵심 기준을 정확히 답했으며 문서 제12조제1항에서 확인된다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h042",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 문서 제3조에 명시된 여비의 일곱 가지 구분을 빠짐없이 제시하여 참고 답과 일치한다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h043",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "제척 사유에 해당하는 위원의 자발적 심의 회피 의무를 정확히 답했으며, 추가한 회피 신청서 제출 절차도 발췌 제6조의2 제4항에 근거합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h044",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 하수급 예정자가 인감증명서상의 인감 또는 사용인감 신고서상의 사용인감을 날인해야 한다는 핵심 규정을 문서 발췌와 일치하게 제시했습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h045",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "경쟁입찰 시 구매규격 사전공개 의무와 해당 연도 1회 이상 공개한 물품·용역의 생략 가능 조건을 모두 정확히 설명했으며, 문서 발췌 [2]에 근거한다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h046",
+   "qtype": "unanswerable",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "제공된 발췌에는 한국전력공사의 출장 숙박비 한도가 없으며, 시스템이 참고 답과 동일하게 문서에 없다고 답했다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h047",
+   "qtype": "unanswerable",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "재택근무 수당 금액은 제공된 문서에 없으며, 시스템도 구체적인 금액을 지어내지 않고 문서에 없다고 답했다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h048",
+   "qtype": "table",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "셋째 이후 자녀의 가족수당이 월 120,000원이라는 답변은 참고 답 및 문서 발췌의 별표 3과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h049",
+   "qtype": "unanswerable",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "문서에 재택근무 수당의 금액이나 지급기준이 없어 시스템이 '문서에 없음'으로 답한 것은 참고 답과 일치한다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "h050",
+   "qtype": "unanswerable",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "문서에는 사료평가 S·A·B급 지급기준만 있고 C급 지급기준은 없어, 시스템의 '문서에 없음' 답변은 참고 답과 일치한다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s001",
+   "qtype": "unanswerable",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "제공된 발췌에는 일반단원의 연봉 상한액이 없으므로 '문서에 없음'이라는 답은 참고 답과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s002",
+   "qtype": "unanswerable",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "문서에는 멸균 우유의 기준만 있고 냉장 우유의 최소 잔존일은 명시되어 있지 않으므로 '문서에 없음'이라는 답은 참고 답과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s007",
+   "qtype": "unanswerable",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "문서 발췌에 물품 분실 시 신고기한이 규정되어 있지 않으며, 시스템이 참고 답과 동일하게 문서에 없다고 답했습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s009",
+   "qtype": "unanswerable",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "제공된 문서에는 안전보건 제안 채택자에 대한 포상 가능성과 관련 내규 준용만 있고 구체적인 포상금 액수는 없어 참고 답과 일치한다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s010",
+   "qtype": "unanswerable",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "해당 기관 공무직의 가족수당 월 지급액은 문서 발췌에 없으며, 시스템도 문서에 없다고 답하여 참고 답과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s012",
+   "qtype": "unanswerable",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "지게차의 안전검사 주기가 문서에 없다고 답하여 참고 답과 일치하며, 별표 4의 13종 검사대상에 지게차가 없다는 설명도 발췌에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s014",
+   "qtype": "unanswerable",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "문서의 일반직 기본급밴드에는 1급부터 6급까지만 제시되어 있고 7급 금액은 없어, 시스템의 '문서에 없음' 답변은 참고 답과 일치한다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s016",
+   "qtype": "unanswerable",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "재교육 시 직원의 교육비 부담 비율은 문서에 명시되어 있지 않으며, 시스템도 문서에 없다고 답하여 참고 답과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s017",
+   "qtype": "unanswerable",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템이 적합 판정에 필요한 위원 수가 문서에 없다고 답하여 무답인 참고 답과 일치하며 구체적인 기준을 지어내지 않았습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s018",
+   "qtype": "unanswerable",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "발췌에는 1차 공모의 배점만 있고 2차 공모의 주요 계획 배점은 없어, 문서에 없다는 답변이 참고 답과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s020",
+   "qtype": "unanswerable",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템은 문서에 감사수당의 월 최대 금액이 명시되어 있지 않음을 정확히 밝혔으며 구체적인 금액을 지어내지 않았습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s021",
+   "qtype": "unanswerable",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "발췌에는 과징금 납부기한 입력란만 있고 통보일부터의 구체적인 납부일수는 없어, '문서에 없음'이라는 답이 참고 답과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s023",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "서울 출장의 직원 숙박비 상한액인 1박당 100,000원을 정확히 답했으며, 해당 금액은 발췌된 국내 여비 지급표에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s024",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 성명란에 날인 또는 서명을 해야 한다는 참고 답과 일치하며, 발췌 서식의 '(인 또는 서명)'에 근거합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s027",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답이 별지 제11호서식에 명시된 추가 기재 항목인 전공분야·선정사유·비고를 모두 정확히 제시했습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s028",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "비공개 자료가 담긴 SSD·USB는 완전삭제 제품으로 삭제해야 한다고 답하여 참고 답 및 문서의 삭제방법과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s031",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "partial",
+   "grounded": false,
+   "judge_reason": "5급(갑) 10호봉의 금액 2,643,100은 맞지만, 해당 표에 표시되지 않은 단위인 '원'을 단정하여 덧붙였습니다.",
+   "cat": "G2"
+  },
+  {
+   "q_id": "s032",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "사전승인권자가 이사장이고 초과액의 65퍼센트까지 지급 가능하다는 답변이 참고 답 및 문서 발췌와 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s034",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답의 연 3회 및 4월·7월·10월 조사 내용이 참고 답과 일치하고 문서 발췌 [1]에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s037",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답의 보관기간 1년은 참고 답과 일치하며, 한국건강증진개발원 규정 발췌 [1]에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s038",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답의 규정 제74호는 참고 답과 일치하며 문서 발췌 [1]의 2024년 8월 21일 개정 이력에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s039",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 문서 발췌 [2]에 명시된 주민등록등본 1부와 기타 증빙서류(육아휴직 대상 자녀의 출생(예정)증명서 등) 1부를 빠짐없이 정확하게 제시했습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s040",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "추가경정예산 편성의 결재권자가 원장이고 이사회 의결이 필요하다는 답변이 참고 답 및 문서 발췌 [2]와 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s041",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "신설 교량의 표준건설단가를 참고 답 및 문서 발췌 [1]과 동일하게 km당 235.8억원으로 답했습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s042",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 [원문 30자 생략: lawgo-2200000089661-139507571@26530]의 보유기간을 1년으로 정확히 제시했으며, 문서 발췌 [1]에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s044",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 발췌문 별표 1의 두 번째 항목인 ‘해당 업체를 계약상대자로 선정한 사유’를 정확히 제시하여 참고 답과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s045",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "감사 투입 시간 항목의 B등급 평가점수 22.5를 정확히 답했으며, 이는 문서 발췌의 B(22.5)에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s049",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "접대성 경비 10만원은 별표의 10만원 이상에 해당하여 이사장의 결재가 필요하므로 참고 답 및 문서 발췌와 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s050",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답의 최근 3년간이라는 평가 기간이 참고 답 및 문서 발췌의 경영상태 세부평가요소와 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s053",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답의 합계 기준 추정가격 5천만원 미만은 참고 답과 일치하며 문서 발췌 [1]에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s055",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "전부개정 날짜를 참고 답과 일치하는 2018년 11월 1일로 답했으며, 문서 발췌 [1]에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s056",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "오프라인 평가과제 6개는 문서의 5~8개 구간에 해당하며 기본 수당 25만원이 참고 답 및 발췌와 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s057",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 문서 [2]의 별표에 명시된 전시·체험관리 영역의 관리감독자2인 도급사업 현장책임자를 정확히 답했습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s060",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "용역표준계약서의 계약금액란에 ‘VAT포함’이라고 명시된 문서 [3]에 근거하여 부가가치세 포함 금액이라고 정확히 답했습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s064",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답의 '전산직'은 참고 답과 일치하며 공무원연금공단 인사규정 별표 1의 전산 직렬 5급 명칭에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s065",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "보직자의 나등급 국외출장 숙박비 정액을 참고 답 및 문서의 별표 5와 일치하는 165달러로 답했습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s067",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "면허가 정지 또는 취소된 상태에서 다시 음주운전을 한 경우 파면이라는 참고 답 및 문서 [3]의 기준과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s069",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "특별시 출장 시 숙박비의 1박당 상한액을 100,000원으로 정확히 답했으며, 이는 발췌된 국내 여비 지급표에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s070",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답의 세로 치수 3cm는 참고 답 및 문서 발췌 [2]의 문서 처리인 서식에 표시된 치수와 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s077",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "일반직 직원의 안전보건 정기교육은 매분기 3시간 이상이라는 참고 답 및 문서 발췌의 내용과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s079",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "처리기한을 참고 답과 동일한 10일 이내로 답했으며, 문서 발췌 [1]의 청구서 처리기한에 근거합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s080",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "partial",
+   "grounded": false,
+   "judge_reason": "물품운용담당자의 직위와 성명을 기재한다는 핵심은 맞지만, 해당 보고서의 기재 항목을 별지 제6호서식인 물품변상명령의 내용으로 잘못 설명했습니다.",
+   "cat": "G2"
+  },
+  {
+   "q_id": "s081",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "partial",
+   "grounded": false,
+   "judge_reason": "연봉액 142,985,000은 일치하지만, 2023년 특례표에는 단위가 명시되어 있지 않은데도 원으로 단정했습니다.",
+   "cat": "G2"
+  },
+  {
+   "q_id": "s083",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 상급기관(부서)의 요구에 따른 단순 보고용 개인정보파일의 보유기간을 1년으로 제시하여 참고 답 및 문서 발췌와 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s084",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답의 처리기간 7일은 참고 답 및 문서 발췌 [1]의 신청서에 명시된 처리기간과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s086",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "완성도와 적시성이 각각 20점이라는 답이 참고 답 및 문서 발췌 [1]의 배점과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s089",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답의 교통비 매월 7.5만원은 참고 답 및 문서 [1]의 기간제근로자 보수표와 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s090",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "폐기사유의 선택지인 마멸, 분실, 기타를 모두 정확히 제시했고 문서 발췌에서도 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s091",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "partial",
+   "grounded": true,
+   "judge_reason": "소속 외 기재사항인 직위와 성명은 정확하고 발췌에 근거하지만, 참고 답의 날인 사항을 누락했습니다.",
+   "cat": "G2"
+  },
+  {
+   "q_id": "s092",
+   "qtype": "table",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "감사 투입 시간 항목의 B등급 점수 22.5를 정확히 답했으며, 이는 발췌문 [5]의 B(22.5)와 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s094",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "대표이사의 외부강의 신고 대상이 감사실장임을 정확히 답하였고, 이는 제공된 문서 제11조 제2항에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s095",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 신청서가 별지 제2호 서식이라고 정확히 답했으며, 이는 참고 답과 문서 발췌 제23조 및 별지 제2호 서식에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s096",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 참고 답과 동일하게 출석현황을 재적 인원수와 참석 인원수로 구분한다고 답했으며, 인용한 발췌 [1]에서 해당 표현이 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s097",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "하루 한도를 150,000원 이내로 답하여 참고 답과 일치하며, 문서 발췌 [1]의 위탁수집비 지급기준에 근거합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s098",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "부서 명칭을 참고 답과 동일한 ‘R&D기획실’로 답했으며, 해당 명칭은 제공된 문서 발췌에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s101",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 등급 결정기준의 대상이 ‘행정 업무 개선’임을 정확히 밝혔으며 이는 문서 발췌 [1]에 명시되어 있습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s104",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "개정규정의 적용일인 2025년 2월 23일과 시행 당시 종전 규정에 따라 육아휴직을 사용했거나 사용 중인 근로자도 적용 대상이라는 내용을 문서 발췌에 근거하여 정확히 답했습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s105",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "에어컨 설치비와 도시가스 설치비용은 옵션사항으로 실비에서 제외된다고 정확히 답했으며 문서 발췌의 지급기준과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s108",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "1년 미만 근로자가 1개월 개근하면 유급휴가 1일을 부여한다는 참고 답 및 문서 [1]의 규정과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s109",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "임원의 국외출장에는 문화체육관광부 장관의 승인이 필요하다고 답하여 참고 답 및 발췌의 제8조와 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s110",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "질문에서 요구한 공학적·관리적·개인위생적 측면을 모두 정확히 제시했고, 해당 내용은 문서 발췌 [1]에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s111",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "기본 파견근무기간 2년 이내와 필요한 경우 1년 범위 내 연장이라는 핵심 내용이 참고 답 및 문서 발췌의 제19조 제2항과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s112",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "선임한 날부터 14일 이내에 관할 소방서장 및 한국소방안전원의 장에게 통보해야 한다는 핵심 내용이 참고 답 및 문서 제68조제2항과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s113",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "사회적책임 항목 합산점수가 음수이면 0점으로 처리한다는 참고 답 및 문서 [1]의 주석과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s114",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "위임받은 업무를 수행할 수 없을 때 감사부서의 장이 직무를 수행한다는 답이 참고 답 및 제16조 제3항과 일치하며, 감사실장이라는 명칭도 발췌에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s116",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "결산 확정일부터 10일 이내에 결산서와 첨부서류를 기획재정부장관에게 제출해야 한다는 답변이 참고 답 및 발췌 문서 제33조제3항과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s118",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "partial",
+   "grounded": true,
+   "judge_reason": "자녀 1인당 월평균 미화 600달러 이내라는 한도는 맞지만, 참고 답과 근거 문장에 명시된 예산의 범위 내에서 지급한다는 조건이 빠졌습니다.",
+   "cat": "G2"
+  },
+  {
+   "q_id": "s119",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 제33조에 명시된 2인 이상의 직원 수행 및 비상연락체계 구축 요건을 모두 정확히 제시하였으며 문서 발췌에 근거합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s120",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 기획예산처의 '수' 등급 기준을 종합평가점수 90점 이상으로 정확히 제시했으며 문서 발췌 [1]에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s122",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시행일을 2026년 1월 1일로 정확히 답했으며, 문서 발췌 [1]의 부칙에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s123",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 발췌문 제11조에 명시된 통보일로부터 30일 이내 대부원금 상환 의무를 정확하게 제시했습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s124",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "위원장이 미리 지명한 위원이 직무를 대행한다는 답변은 참고 답과 일치하며 문서 발췌 [1]의 제8조제3항에 근거합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s126",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "제공 데이터 항목을 요약하는 양식이라고 정확히 답했으며, 이는 발췌된 별지 제11호서식의 제목에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s127",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 질문서 원안을 답변서와 함께 감사실로 반송해야 한다는 핵심 내용을 정확히 담고 있으며 문서 발췌 [1]에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s128",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 부득이한 사유로 조퇴할 때 사전에 상사의 허락을 받아야 한다는 핵심을 정확히 제시하며, 문서 발췌의 취업규칙 제6조 제2호에 근거합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s130",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 해당하는 [ ]에 √ 표시를 한다는 참고 답과 일치하며, 국립생태원 문서 발췌 [2]에서 직접 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s133",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 발췌문 [1]에 명시된 지급 제외 대상인 보행이 불가능하거나 발에 변형이 없는 사람을 정확히 제시했습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s134",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "제외 대상인 위험회피수단으로 지정되어 위험회피회계처리가 적용되는 파생상품을 정확히 답했으며 문서 [1]의 주석 6)에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s135",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "매월 말 거래점의 잔액증명을 받아 예금원장과 대조해야 한다는 답변이 참고 답 및 문서 제41조와 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s136",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 이해가 상반되는 소송에서 감사가 국토안전원을 대표한다는 참고 답 및 발췌의 감사규정 제10조와 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s137",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "질문에서 요구한 가족수당 지급 정지의 최대 기간을 1년으로 답하여 참고 답 및 문서의 제8조제9항과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s138",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "호송이 필요한 경우 가족 또는 그 밖의 자 1명에게 본인과 같은 등급의 여비를 지급한다는 핵심 내용이 참고 답 및 발췌의 제24조와 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s139",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "연간 6일 이내 사용 및 최초 2일 유급이라는 핵심 내용이 참고 답과 일치하고 문서 발췌 [1], [2]에서 모두 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s140",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "사고보고서 관리기간을 3년으로 정확히 답했으며, 이는 발췌문 제51조에 명시되어 있습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s146",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "incorrect",
+   "grounded": true,
+   "judge_reason": "참고 답과 근거 문장에는 매년 2월 15일까지 수립하여 유지보수 이력관리정보망에 등록하도록 명시되어 있으므로 답변 거절은 오답이나, 문서 발췌에 근거한 답변 거절이므로 근거 충실성은 인정됩니다.",
+   "cat": "R1",
+   "rank": 6,
+   "gold_doc_in_context": true,
+   "top1_title": "국가철도공단 전기시설물 유지보수규정"
+  },
+  {
+   "q_id": "s147",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "서식명인 안전·보건 교육일지를 정확히 답했으며, 덧붙인 교육결과보고서도 발췌 제26조에 명시되어 있습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s148",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "사고 보고서와 재해 분석 통계의 유지·관리 기간을 문서 제48조 제5항 및 참고 답과 일치하는 3년으로 정확히 답했습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s149",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "감사가 비상임이며 정원에 포함되지 않는다는 핵심을 정확히 답했고, 두 내용 모두 문서 발췌에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s153",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 발췌의 제11조 제3항 제1호에 명시된 준공 후 90일 이내라는 기한을 정확히 제시했습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s154",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 전년도 또는 최근 3개월 평균자료가 없으면 평가에서 제외한다는 참고 답 및 문서 발췌 [1]의 규정과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s157",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 금액 단위를 ‘만원’으로 정확히 밝혔으며, 이는 문서 [1]의 ‘(단위: 만원)’에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s162",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 발췌 [1]의 '(단위: 원)'에 근거하여 금액의 화폐 단위를 원으로 정확하게 답했습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s163",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "평지에 존재하는 검증대상 10점을 기준으로 산출했다는 답변이 참고 답 및 문서 발췌 [1]과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s164",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 무상 취득 자산을 취득 당시의 공정가액으로 수익 처리한다고 명시하여 참고 답과 일치하며 문서 발췌 [2]에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s166",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 발췌문 제41조제1항에 명시된 안전경영위원회 검토, 이사회 의결, 과학기술정보통신부장관 승인 절차를 모두 정확히 제시했습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s167",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 문서 [1]에 명시된 피보호감호자의 1일 근로지원 지급기준액 20,000원과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s172",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 퇴직금 지급을 위한 최소 근속기간을 1년 이상으로 정확히 제시했으며, 이는 문서 발췌의 보수규정 제18조에 근거합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s173",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 발췌의 제35조 제3항에 따라 미결산계정 처리 후 3개월 경과 시 사장에게 보고하고 기타손익으로 처리한다는 핵심 내용을 모두 정확히 제시했습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s174",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "순공정가치와 장부금액 중 작은 금액으로 측정한다는 답변이 참고 답 및 발췌문 제65조의2와 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s175",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답의 서식명과 별지 번호가 참고 답 및 문서 발췌의 '[별지 제5호서식] 개인정보파일 파기 관리대장'과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s177",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "외부 전문기관 검수 의뢰 비용을 해당 수요부서가 부담한다는 답변이 참고 답 및 발췌문 제10조 제3항과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s180",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 문서 발췌에 명시된 대로 이사장과 감사의 직무수행경비가 거마비를 포함하여 연 30백만원을 상한으로 한다고 정확히 답했습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s185",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 승인일인 2025년 12월 26일부터 시행하되 실제 적용일은 2026년 1월 1일이라는 문서 발췌의 내용을 정확히 제시했습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s186",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 부칙 제2조에 명시된 적용 대상과 기준일인 2024년 10월 25일 이후 임금피크제를 실시하는 직원을 정확히 제시했습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s189",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "구두 신고가 가능한 조건인 ‘정당한 사유가 있는 경우’를 정확히 답했으며 문서 제4조 제2항에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s190",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "질문의 중단 없는 계속 근무 조건에서 근속기간을 최초 임용일부터 기산한다는 답은 참고 답 및 문서 제71조와 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s192",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "별표 3이 간접비의 세부 산정기준을 다룬다고 정확히 답했으며, 이는 제공된 문서 발췌에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s196",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "최소 글자 크기를 9포인트 이상으로 정확히 답했으며, 이는 참고 답 및 문서 발췌 [1]에 명시된 내용과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s199",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "개인별 근로계약에서 약정한 보수를 지급한다는 핵심이 참고 답과 일치하며 문서 발췌 [1], [2]에 명시되어 있습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s201",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "부서장 유고 또는 부재 시 다음 상위직위자가 위임전결권한을 가진다는 답이 참고 답 및 문서의 제3조제2항과 일치한다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s203",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "담당자는 비밀취급인가를 받은 실무자여야 한다고 정확히 답했으며, 이는 문서 발췌 [1]에 명시되어 있습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s204",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "이론과정과 실습과정에서 각각 60점 이상을 받아야 한다는 핵심 기준이 참고 답 및 문서 발췌와 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s209",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "라이시미터의 용기 재질을 콘크리트나 금속성으로 정확히 답했으며, 모든 내용이 문서 발췌 [1]에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s210",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "incorrect",
+   "grounded": true,
+   "judge_reason": "참고 답에는 절약된 항공운임의 범위에서 일비의 2분의 1을 추가 지급한다고 명시되어 있으므로 답변 거절은 오답이나, 거절한 답변의 근거 충실성은 true이다.",
+   "cat": "R1",
+   "rank": 6,
+   "gold_doc_in_context": true,
+   "top1_title": "한국어촌어항공단 여비규정"
+  },
+  {
+   "q_id": "s212",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "보건관리대행기관에 보건관리자의 업무를 위탁한 경우 산업보건의를 별도로 두지 않는다는 핵심을 정확히 답했으며 문서 제12조에 근거합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s213",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 일반단원을 겸하지 않아야 한다는 핵심 조건을 정확히 제시했으며, 이는 문서 발췌 [1]의 주석에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s214",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "선정한 날로부터 7일 이내에 감사원에 통보해야 한다는 핵심 내용이 참고 답과 일치하고 문서 제12조에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s216",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 발췌 [1]에 근거하여 노무비 지급 시 반드시 사용해야 하는 기능을 참고 답과 동일하게 ‘인출 제한’으로 정확히 제시했습니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "s217",
+   "qtype": "fact",
+   "source": "synthetic",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "외국 기관으로부터 지급받은 여비를 규정상 여비에서 차감하여 지급한다는 핵심 내용이 참고 답 및 문서 제25조 제2항과 일치합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "v001",
+   "qtype": "table",
+   "source": "human",
+   "correctness": "partial",
+   "grounded": false,
+   "judge_reason": "비상임 임원의 월 직무수당 1,000,000원은 맞지만, 상임이사의 연간 기본급을 직무수당으로 잘못 설명하여 문서에 없는 주장을 덧붙였습니다.",
+   "cat": "G2"
+  },
+  {
+   "q_id": "v003",
+   "qtype": "table",
+   "source": "human",
+   "correctness": "partial",
+   "grounded": true,
+   "judge_reason": "행정제도·운영의 효율성 제고가 35점이라는 점은 맞지만 핵심인 수 35·우 28·미 21·양 14·가 7점의 항목별 배점을 누락했으며, 제시한 내용 자체는 모두 문서에서 확인된다.",
+   "cat": "G2"
+  },
+  {
+   "q_id": "v004",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "partial",
+   "grounded": true,
+   "judge_reason": "기본 산정식은 문서와 일치하지만, 강임 등으로 평균임금이 감액된 뒤 1년 이내 퇴직사유가 발생하면 감액되기 전달의 평균임금을 적용하는 핵심 예외 조건이 누락되었다.",
+   "cat": "G2"
+  },
+  {
+   "q_id": "v005",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "직원 신분이 유지되고 자녀가 학자금을 이미 낸 후 사망·퇴학 등의 사유로 학업을 중단하면 지급한 학자금을 환수하지 않는다는 예외 조건을 문서와 일치하게 설명했다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "v006",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 결산 확정일부터 10일 이내에 회계감사계약을 체결한 뒤 감사원에 결과를 통보한다는 핵심 내용을 정확히 제시하며 문서 제13조제1항에 근거합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "v007",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "보수와 월 보수의 정의가 참고 답과 일치하고 문서 발췌의 용어 정의에 그대로 근거한다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "v008",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "보안서약서를 받아야 하는 시점을 제안서 평가 전으로 정확히 답했으며, 이는 발췌문 제47조제2항에 명시되어 있다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "v009",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 모든 임용에 대한 해당 월 보수를 발령일 기준으로 일할 계산한다는 핵심을 빠짐없이 담고 있으며 문서 제6조제3호와 일치한다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "v010",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "발령일부터 1개월 이내 귀국 시 해당 직급 상당의 여비를 지급한다는 핵심이 일치하고, 추가한 이전비와 가족여비 내용도 문서 제21조 제4항에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "v011",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "업무용차량 또는 임차 차량 이용 시 일비 정액의 2분의 1을 지급하지 않는다는 핵심 규정을 정확히 답하였고, 문서 발췌 제9조 제2항에서 확인된다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "v012",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "partial",
+   "grounded": true,
+   "judge_reason": "출장 중 사망 시의 지급 구간·금액·대상은 문서와 일치하지만, 국내여행 중 부임 시 사망한 경우 구임지부터 신임지까지 전직에 상당하는 여비의 2배액을 유족에게 지급할 수 있다는 내용이 빠졌습니다.",
+   "cat": "G2"
+  },
+  {
+   "q_id": "v013",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "시스템 답은 부임여비 지급 기간을 1박 2일 범위로 정확히 제시하였으며, 문서 발췌의 제23조에 근거한다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "v014",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "봉급이 감액되는 정직·감봉·직위해제·휴직 직원의 가족수당을 별표 2에 따라 감액 지급한다는 핵심 내용이 참고 답 및 발췌 문서와 일치한다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "v015",
+   "qtype": "table",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "신규교육 시기인 선임 후 3개월 이내와 교육시간인 6시간 이상을 모두 정확히 제시했으며 문서 발췌의 별표3에서 확인됩니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "v021",
+   "qtype": "table",
+   "source": "human",
+   "correctness": "partial",
+   "grounded": false,
+   "judge_reason": "1급·2급·3급 및 나급 이하의 금액은 맞지만, 가급은 3급과 함께 20,000원 이상인데 4급과 묶어 15,000원 이상으로 잘못 제시하고 일반계약직 포함 조건도 누락했다.",
+   "cat": "G2"
+  },
+  {
+   "q_id": "v022",
+   "qtype": "table",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "질문에서 제시한 주의·경고 1회에 대한 조치인 동일직급 승진자(신규채용 포함) 중 최하위로 1회 평가한다는 내용이 참고 답 및 문서 발췌와 일치한다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "v023",
+   "qtype": "table",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "본부장의 등급별 직무급 지급 산식과 α값이 참고 답 및 문서 발췌의 별표 2와 모두 일치한다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "v025",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "정기회의는 분기별 1회 이상을 원칙으로 하고 임시회의는 필요에 따라 수시 개최한다는 핵심 내용이 참고 답 및 문서 발췌와 일치한다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "v026",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "의무적 순환보직 제외와 3년 이상 근무 보장이라는 핵심을 모두 포함하고, 보직·전보 절차 및 신분보호에 관한 추가 설명도 발췌문 제15조에 근거합니다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "v027",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "전체 교육시간의 30% 이상 실습, 해당 원자로의 모의제어반 사용 원칙 및 부재 시 유사한 모의제어반 사용 조건을 모두 정확히 제시했으며 문서 발췌에서 확인된다.",
+   "cat": "OK"
+  },
+  {
+   "q_id": "v029",
+   "qtype": "fact",
+   "source": "human",
+   "correctness": "correct",
+   "grounded": true,
+   "judge_reason": "의사가 아닌 보건관리자 선임 시 의사 자격자를 위촉하여 근로자 50인당 월 1시간 이상 산업보건의 업무를 수행하게 한다는 핵심 내용이 참고 답 및 문서 발췌와 일치한다.",
+   "cat": "OK"
+  }
+ ]
+}

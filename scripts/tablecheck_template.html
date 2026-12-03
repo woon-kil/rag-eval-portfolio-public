@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>표 추출 확인</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf8,#15161a);--card:light-dark(#fff,#1e2026);--ink:light-dark(#1b1c1f,#ecebe6);--mute:light-dark(#6b6c70,#9a9ba0);--line:light-dark(#e3e2dc,#2e3038);--ok:light-dark(#2f7a4f,#5fbf86);--no:light-dark(#b03a2e,#e07a6f);--un:light-dark(#8a6a1f,#d2a948)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans KR",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1700px;margin:0 auto;padding:20px 16px 120px}
+h1{font-size:26px;line-height:1.2;margin:0 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-top:14px}
+.todo{font-size:17px;margin:8px 0 12px}
+.crit{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:0 0 10px}.crit summary{cursor:pointer;min-height:32px}
+.cbody{font-size:15px}.cbody h3{font-size:16px;margin:12px 0 4px}.cbody ul{margin:4px 0 8px;padding-left:20px}.cbody li{margin:3px 0}
+.y{color:var(--ok)}.n{color:var(--no)}
+.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin:8px 0 4px}.bar i{display:block;height:100%;background:var(--ok);width:0}
+.meta{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);gap:8px;flex-wrap:wrap}
+.head b{font-size:18px}.sub{font-size:14px;color:var(--mute)}
+.step{font-weight:700;margin:18px 0 6px}.step small{font-weight:400;color:var(--mute)}
+.img{border:1px solid var(--line);border-radius:8px;overflow:auto;max-height:70vh;background:#fff}
+.img img{display:block;width:100%}.img.zoom img{width:220%}
+.tbl{border:1px solid var(--line);border-radius:8px;overflow:auto;max-height:70vh}
+table{border-collapse:collapse;font-size:14px;line-height:1.45}
+td{border:1px solid var(--line);padding:4px 8px;vertical-align:top;min-width:44px;max-width:280px;overflow-wrap:anywhere}
+td:not(:empty){min-width:96px}td.rn{min-width:28px}
+tr:first-child td{background:light-dark(#f2f1ec,#262830);font-weight:600}
+td.rn{color:var(--mute);font-size:12px;min-width:28px;background:var(--bg)!important;font-weight:400}
+.pair{display:grid;grid-template-columns:1fr;gap:6px}
+@media(min-width:1000px){.pair{grid-template-columns:1fr 1fr;gap:16px;align-items:start}.pair .img,.pair .tbl{max-height:78vh}.chk{grid-template-columns:repeat(4,1fr)}.todo,.crit,.meta,.bar{max-width:1100px}}
+.chk{display:grid;grid-template-columns:1fr;gap:10px;margin-top:6px}
+.q{border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.q .lab{font-weight:600}.q .hint{font-size:14px;color:var(--mute)}
+.opts{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:8px}
+button{font:inherit;min-height:46px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;padding:6px 10px}
+.opts button.on[data-v="맞음"]{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opts button.on[data-v="틀림"]{background:var(--no);color:#fff;border-color:var(--no)}
+.opts button.on[data-v="판단 불가"]{background:var(--un);color:#fff;border-color:var(--un)}
+button.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button.sm{min-height:36px;font-size:14px}
+button:focus-visible{outline:3px solid #3b6fd8;outline-offset:2px}
+textarea{width:100%;font:inherit;font-size:16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 10px;min-height:64px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.nav{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+.nav div{max-width:1700px;margin:0 auto;display:grid;grid-template-columns:1fr 2fr;gap:8px}
+#navmsg{max-width:1700px;margin:0 auto 6px;font-size:14px;min-height:0;color:var(--no)}#navmsg:empty{display:none}.q.miss{outline:3px solid var(--no)}
+#status,#warn{font-size:14px;min-height:20px;margin-top:8px}#status{color:var(--mute)}#warn{color:var(--no)}
+.grid{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.grid button{min-height:36px;min-width:52px;font-size:13px;padding:2px 6px}
+.grid button.done{background:light-dark(#e6f2ea,#1f3328)}.grid button.cur{outline:2px solid var(--ink)}
+</style></head><body>
+<div class="wrap">
+<h1>표 추출 확인</h1>
+<div class="card todo"><b>할 일:</b> <b>① 원문 그림</b>과 <b>② 프로그램이 뽑은 표</b>(넓은 화면에서는 나란히)를 비교해서 <b>행 이름 · 숫자 · 기호 · 칸 배치</b> 네 가지를 각각 <b>맞음 / 틀림 / 판단 불가</b>로 누르세요. 표 20개, 한 표에 1~2분 걸립니다.</div>
+<details class="crit"><summary><b>네 가지를 고르는 기준 (펼쳐 보기)</b></summary><div class="cbody">
+<h3>1. 행 이름</h3>
+<ul><li>각 행이 무엇에 관한 행인지 알려 주는 이름(보통 맨 왼쪽 칸)이 원문과 같으면 <b class="y">맞음</b>.</li>
+<li>여러 행을 묶은 칸(병합 칸)의 이름이 뽑은 표에서 사라져, 어떤 행이 무엇인지 알 수 없게 되면 <b class="n">틀림</b>.<br>예: 원문에서 '경비원' 칸이 세 행을 묶는데, 뽑은 표에는 첫 행에만 있고 나머지 두 행은 빈칸 → 틀림.</li></ul>
+<h3>2. 숫자</h3>
+<ul><li>금액, 비율, 일수, 급수 같은 숫자가 원문과 모두 같으면 <b class="y">맞음</b>.</li>
+<li>숫자 하나라도 다르거나 빠졌으면 <b class="n">틀림</b>. 예(지어낸 것): 원문 1,500 → 뽑은 표 1,50.</li>
+<li>빈 서식처럼 원문에 숫자가 없고 뽑은 표에도 없으면 <b class="y">맞음</b>.</li></ul>
+<h3>3. 기호</h3>
+<ul><li>÷ × ~ · % ① ※ 같은 기호가 남아 있으면 <b class="y">맞음</b>.</li>
+<li>기호가 빠져 뜻이 달라지면 <b class="n">틀림</b>. 예: 원문 "통상임금 ÷ 209 × 1.5" → 뽑은 표 "통상임금 209 1.5".</li>
+<li>글자 사이의 띄어쓰기 차이(예: '구 분'과 '구분')는 보지 않습니다.</li></ul>
+<h3>4. 칸 배치</h3>
+<ul><li>값이 원문과 같은 행·같은 열에 있으면 <b class="y">맞음</b>.</li>
+<li>열이 한 칸씩 밀렸거나, 두 칸 내용이 한 칸에 뭉쳤거나, 행 순서가 바뀌었으면 <b class="n">틀림</b>.</li>
+<li>병합 칸 때문에 생긴 빈칸은 그 자체로 틀림이 아닙니다(이름이 사라진 문제는 1번에서 봅니다).</li></ul>
+<h3>판단 불가</h3>
+<ul><li>원문 그림에서 이 표를 못 찾겠거나, 뽑은 표가 원문의 어느 부분인지 알 수 없을 때. 이런 표는 집계 분모에서 뺍니다.</li>
+<li>뽑은 표가 원문 표의 <b>앞부분만</b>이면(긴 표가 나뉘어 저장됨) 보이는 행만 비교하세요. 원문에 더 있는 행은 틀림으로 보지 않습니다.</li>
+<li>원문 그림이 잘려 보이면 '쪽 전체 보기'를 누르세요.</li></ul>
+<h3>이 결과가 어디에 쓰이나</h3>
+<ul><li>네 가지 중 하나라도 틀림인 표를 '문제 표'로 셉니다. 20개 중 2개 이하면 v1 수준, 3~5개면 표 근거 문항을 따로 집계, 6개 이상이면 평가셋 고정 전에 파서를 고칠지 정합니다(미리 고정한 기준).</li></ul>
+</div></details>
+<div class="bar"><i id="prog"></i></div>
+<div class="meta"><span id="count">불러오는 중…</span><span id="saved"></span></div>
+<div class="card" id="card"></div>
+<div id="warn"></div><div id="status"></div>
+<details class="crit" style="margin-top:14px" open><summary>표 목록 (누르면 이동)</summary><div class="grid" id="grid"></div></details>
+</div>
+<div class="nav"><p id="navmsg" role="status" aria-live="polite"></p><div><button id="prev">이전</button><button class="pri" id="savenext">저장하고 다음</button></div></div>
+<script id="data" type="application/json">/*DATA*/</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent), items=D.items, C=D.checks;
+const HINT={'행 이름':'각 행의 이름(병합 칸 포함)이 원문과 같은가','숫자':'숫자가 모두 같고 빠진 것이 없나','기호':'÷ × ~ · % ① 같은 기호가 남았나','칸 배치':'값이 같은 행·열에 있나(밀림·뭉침 없음)'};
+const $=id=>document.getElementById(id), esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let i=0, ans={}, cur={}, full=false, zoom=false, rot=0, db=null;
+function applyRot(){if(!rot)return;$('img').querySelectorAll('img').forEach(im=>{const go=()=>{const c=document.createElement('canvas'),q=rot%180!==0;c.width=q?im.naturalHeight:im.naturalWidth;c.height=q?im.naturalWidth:im.naturalHeight;const x=c.getContext('2d');x.translate(c.width/2,c.height/2);x.rotate(rot*Math.PI/180);x.drawImage(im,-im.naturalWidth/2,-im.naturalHeight/2);im.src=c.toDataURL('image/jpeg',.85)};if(!im.dataset.o){im.dataset.o=im.src}if(im.src!==im.dataset.o){im.src=im.dataset.o;im.onload=()=>{im.onload=null;go()}}else if(im.complete)go();else im.onload=()=>{im.onload=null;go()}})}
+const done=x=>{const a=ans[x.tid];return a&&C.every(c=>a.marks&&a.marks[c])};
+function render(){
+  const it=items[i]; const a=ans[it.tid]||{};
+  cur={marks:{...(a.marks||{})},memo:a.memo||''};
+  const imgs=(full?it.full:it.crop).map(s=>`<img src="${s}" alt="원문 ${esc(it.tid)} 그림">`).join('');
+  const cols=Math.max(...it.rows.map(r=>r.length));
+  const tb='<table>'+it.rows.map((r,j)=>'<tr><td class="rn">'+(j===0?'머리':j)+'</td>'+Array.from({length:cols},(_,k)=>`<td>${esc(r[k]??'')}</td>`).join('')+'</tr>').join('')+'</table>';
+  $('card').innerHTML=`<div class="head"><b>${esc(it.tid)}</b> · ${esc(it.org)}</div>
+  <div class="sub">${esc(it.title)}${it.annex?' · 별표':''} · 원문 ${it.pages.join(', ')}쪽</div>
+  <div class="pair"><div>
+  <div class="step">① 원문 <small>(한컴 뷰어로 저장한 PDF)</small></div>
+  <div class="img ${zoom?'zoom':''}" id="img">${imgs}</div>
+  <div class="row"><button class="sm" id="tfull">${full?'표 부분만 보기':'쪽 전체 보기'}</button><button class="sm" id="tzoom">${zoom?'원래 크기':'그림 크게'}</button><button class="sm" id="trot">그림 돌리기 ↻</button></div>
+  </div><div>
+  <div class="step">② 프로그램이 뽑은 표 <small>(${it.rows.length-1}행 · 옆으로 밀어 보기)</small></div>
+  <div class="tbl">${tb}</div>
+  </div></div>
+  <div class="step">③ 네 가지 표시</div>
+  <div class="chk">${C.map(c=>`<div class="q"><div class="lab">${esc(c)}</div><div class="hint">${esc(HINT[c])}</div><div class="opts" data-c="${esc(c)}">${['맞음','틀림','판단 불가'].map(v=>`<button data-v="${v}" class="${cur.marks[c]===v?'on':''}">${v}</button>`).join('')}</div></div>`).join('')}</div>
+  <div class="step">틀린 곳 메모 <small>(선택 · 예: "3행 '경비원' 빠짐")</small></div>
+  <textarea id="memo">${esc(cur.memo)}</textarea>`;
+  $('card').querySelectorAll('.opts').forEach(o=>o.querySelectorAll('button').forEach(b=>b.onclick=()=>{cur.marks[o.dataset.c]=b.dataset.v;o.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));o.parentElement.classList.remove('miss');$('warn').textContent='';nav('')}));
+  $('tfull').onclick=()=>{full=!full;keep();render()};$('trot').onclick=()=>{rot=(rot+90)%360;applyRot()};applyRot();$('tzoom').onclick=()=>{zoom=!zoom;keep();render()};
+  const n=items.filter(done).length;
+  $('count').textContent=`표 ${i+1} / ${items.length} · 끝낸 표 ${n}`;$('prog').style.width=(n/items.length*100)+'%';
+  $('grid').innerHTML=items.map((x,j)=>`<button data-j="${j}" class="${done(x)?'done':''} ${j===i?'cur':''}">${esc(x.tid)}</button>`).join('');
+  $('grid').querySelectorAll('button').forEach(b=>b.onclick=()=>{keep();i=+b.dataset.j;full=false;zoom=false;rot=0;render();scrollTo(0,0)});
+}
+function keep(){const m=$('memo');if(m)cur.memo=m.value;const it=items[i];if(Object.keys(cur.marks).length||cur.memo)ans[it.tid]={...(ans[it.tid]||{}),marks:{...cur.marks},memo:cur.memo}}
+async function saveNext(){
+  const it=items[i];cur.memo=$('memo').value.trim();
+  const miss=C.filter(c=>!cur.marks[c]);
+  $('card').querySelectorAll('.q').forEach(q=>q.classList.remove('miss'));
+  if(miss.length){const m='아직 안 누른 항목: '+miss.join(', ');$('warn').textContent=m;nav(m);
+    const q=[...$('card').querySelectorAll('.opts')].find(o=>miss.includes(o.dataset.c));if(q){q.parentElement.classList.add('miss');q.parentElement.scrollIntoView({block:'center'})}return}
+  const v={marks:{...cur.marks},memo:cur.memo,at:new Date().toISOString()};ans[it.tid]=v;
+  if(!db){$('saved').textContent='저장 안 됨(로그인 필요)';nav('저장소에 연결되지 않았습니다. claude.ai 로그인 상태에서 새로고침해 주세요.');return}
+  nav('저장 중…');
+  try{try{await db.collection('tablecheck').doc(it.tid).set(v)}catch(e1){db=await claude.use('db');await db.collection('tablecheck').doc(it.tid).set(v)}
+    $('saved').textContent=it.tid+' 저장됨';nav('');
+    const nx=items.findIndex((x,j)=>j>i&&!done(x)), first=items.findIndex(x=>!done(x));
+    i=nx>=0?nx:(first>=0?first:i);full=false;zoom=false;rot=0;render();scrollTo(0,0)}
+  catch(e){const m='저장 실패('+String(e&&e.message||e).slice(0,60)+'). 새로고침(⌘R) 후 다시 눌러 주세요. 누른 표시는 새로고침하면 사라집니다.';$('saved').textContent='저장 실패';nav(m)}}
+function nav(m){$('navmsg').textContent=m}
+$('savenext').onclick=saveNext;$('prev').onclick=()=>{keep();i=(i-1+items.length)%items.length;full=false;zoom=false;rot=0;render();scrollTo(0,0)};
+render();
+const timer=setTimeout(()=>{$('status').textContent='저장소에 연결하지 못했습니다. 새로고침해 주세요.'},10000);
+(async()=>{try{db=await claude.use('db');clearTimeout(timer);if(!db){$('status').textContent='로그인해야 답이 저장됩니다.';return}
+ const snap=await db.collection('tablecheck').get();(snap.docs||[]).forEach(d=>{if(d.exists)ans[d.id]={...d.data()}});
+ const f=items.findIndex(x=>!done(x));if(f>=0)i=f;render();$('saved').textContent='저장소 연결됨'}
+ catch(e){clearTimeout(timer);$('status').textContent='저장소 오류: '+String(e.message||e).slice(0,80)}})();
+}
+</script></body></html>

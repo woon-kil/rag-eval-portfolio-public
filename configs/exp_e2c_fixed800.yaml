@@ -1,0 +1,7 @@
+# E2 대조①(R-083, 해석용·게이트 판정 제외): E0와 같은 고정 길이 청킹을 길이만 E2에 맞춰 800/80. E2와의 차이 = 구조 경계·머리글 효과
+extends: exp_e0_v1.yaml
+name: E2c-fixed800
+notes: 대조. 고정 800/80, 머리글 없음
+chunking:
+  size_chars: 800
+  overlap_chars: 80

@@ -1,0 +1,188 @@
+{
+ "summary": {
+  "regs": 10,
+  "parsed": 10,
+  "qty_changed_articles": 31,
+  "regs_with_qty_change": 7
+ },
+ "rows": [
+  {
+   "seq": "2200000118161",
+   "prev_seq": "2200000111325",
+   "title": "1. (한국지능정보사회진흥원) 감사규정 [시행 2023. 7. 4.] [한국지능정보사회진흥",
+   "cur_eff": "2023. 7. 4.",
+   "prev_eff": "2022. 10. 28.",
+   "cur_files": 1,
+   "prev_files": 1,
+   "articles_prev": 29,
+   "articles_cur": 29,
+   "common": 29,
+   "changed": 19,
+   "qty_changed": []
+  },
+  {
+   "seq": "2200000153035",
+   "prev_seq": "2200000137965",
+   "title": "1. (코레일로지스(주)) 인사 규정 [시행 2025. 11. 6.] [코레일로지스주식회사",
+   "cur_eff": "2025. 11. 6.",
+   "prev_eff": "2024. 8. 14.",
+   "cur_files": 1,
+   "prev_files": 1,
+   "articles_prev": 52,
+   "articles_cur": 53,
+   "common": 52,
+   "changed": 3,
+   "qty_changed": [
+    "제28조"
+   ]
+  },
+  {
+   "seq": "2200000161383",
+   "prev_seq": "2200000155581",
+   "title": "1. (한국수산자원공단) 복무규정 [시행 2026. 6. 25.] [한국수산자원공단규정 ,",
+   "cur_eff": "2026. 6. 25.",
+   "prev_eff": "2025. 12. 9.",
+   "cur_files": 1,
+   "prev_files": 1,
+   "articles_prev": 46,
+   "articles_cur": 47,
+   "common": 46,
+   "changed": 2,
+   "qty_changed": [
+    "제16조",
+    "제30조"
+   ]
+  },
+  {
+   "seq": "2200000148727",
+   "prev_seq": "2200000125489",
+   "title": "1. (한국지능정보사회진흥원) 자산관리규칙 [시행 2025. 9. 4.] [한국지능정보사회",
+   "cur_eff": "2025. 9. 4.",
+   "prev_eff": "2024. 2. 22.",
+   "cur_files": 1,
+   "prev_files": 1,
+   "articles_prev": 38,
+   "articles_cur": 38,
+   "common": 38,
+   "changed": 26,
+   "qty_changed": []
+  },
+  {
+   "seq": "2200000140413",
+   "prev_seq": "2200000124629",
+   "title": "1. (한국농어촌공사) 인사규정 시행세칙 [시행 2026. 9. 30.] [한국농어촌공사규",
+   "cur_eff": "2026. 9. 30.",
+   "prev_eff": "2024. 1. 1.",
+   "cur_files": 1,
+   "prev_files": 1,
+   "articles_prev": 61,
+   "articles_cur": 62,
+   "common": 60,
+   "changed": 16,
+   "qty_changed": [
+    "제14조",
+    "제22조의2",
+    "제44조"
+   ]
+  },
+  {
+   "seq": "2200000125531",
+   "prev_seq": "2200000075410",
+   "title": "1. (한국환경공단) 국외출장규정 [시행 2024. 2. 2.] [한국환경공단규정 제234",
+   "cur_eff": "2024. 2. 2.",
+   "prev_eff": "2018. 3. 19.",
+   "cur_files": 1,
+   "prev_files": 1,
+   "articles_prev": 7,
+   "articles_cur": 7,
+   "common": 7,
+   "changed": 2,
+   "qty_changed": []
+  },
+  {
+   "seq": "2200000152677",
+   "prev_seq": "2200000143033",
+   "title": "1. (한식진흥원) 복무규정 [시행 2025. 12. 29.] [한식진흥원규정 , 2025",
+   "cur_eff": "2025. 12. 29.",
+   "prev_eff": "2025. 2. 27.",
+   "cur_files": 1,
+   "prev_files": 1,
+   "articles_prev": 34,
+   "articles_cur": 35,
+   "common": 34,
+   "changed": 4,
+   "qty_changed": [
+    "제22조",
+    "제23조",
+    "제27조"
+   ]
+  },
+  {
+   "seq": "2200000148765",
+   "prev_seq": "2200000111301",
+   "title": "1. (한국지능정보사회진흥원) 회계규칙 [시행 2025. 9. 4.] [한국지능정보사회진흥",
+   "cur_eff": "2025. 9. 4.",
+   "prev_eff": "2021. 5. 20.",
+   "cur_files": 1,
+   "prev_files": 1,
+   "articles_prev": 49,
+   "articles_cur": 49,
+   "common": 49,
+   "changed": 28,
+   "qty_changed": [
+    "제15조"
+   ]
+  },
+  {
+   "seq": "2200000142627",
+   "prev_seq": "2200000123207",
+   "title": "1. (공간정보품질관리원) 계약사무처리규정 [시행 2025. 2. 20.] [공간정보품질관",
+   "cur_eff": "2025. 2. 20.",
+   "prev_eff": "2023. 2. 6.",
+   "cur_files": 1,
+   "prev_files": 1,
+   "articles_prev": 62,
+   "articles_cur": 52,
+   "common": 52,
+   "changed": 50,
+   "qty_changed": [
+    "제15조",
+    "제16조",
+    "제17조",
+    "제18조",
+    "제20조",
+    "제21조",
+    "제25조",
+    "제33조",
+    "제34조",
+    "제35조",
+    "제38조",
+    "제39조",
+    "제40조",
+    "제42조",
+    "제46조",
+    "제47조",
+    "제51조",
+    "제52조",
+    "제7조",
+    "제8조"
+   ]
+  },
+  {
+   "seq": "2200000161005",
+   "prev_seq": "2200000155149",
+   "title": "1. (한국어촌어항공단) 취업규칙 [시행 2026. 7. 30.] [한국어촌어항공단규정 제",
+   "cur_eff": "2026. 7. 30.",
+   "prev_eff": "2025. 12. 30.",
+   "cur_files": 1,
+   "prev_files": 1,
+   "articles_prev": 89,
+   "articles_cur": 89,
+   "common": 89,
+   "changed": 2,
+   "qty_changed": [
+    "제17조"
+   ]
+  }
+ ]
+}

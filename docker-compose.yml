@@ -1,0 +1,17 @@
+# P620에서 실행. Ollama와 임베딩·리랭커 Python 서비스는 호스트(GPU)에서 직접 띄운다.
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-ragkit}
+      POSTGRES_USER: ${POSTGRES_USER:-ragkit}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?.env에 POSTGRES_PASSWORD를 설정하세요}
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"     # 외부에 열지 않음. 같은 기기에 두 번째 DB(재현 확인)는 .env의 POSTGRES_PORT로
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./sql:/docker-entrypoint-initdb.d:ro
+
+volumes:
+  pgdata:

@@ -1,0 +1,8 @@
+#!/bin/sh
+# 단위 작업 독립 검증 강제(ragkit.verify).
+# 미검증 단위 작업이 있는데 이 커밋에 그것을 덮는 검증 기록(plan/verifications.jsonl)이 없으면 커밋을 거부한다.
+# 실행 경로: 전역 core.hooksPath 래퍼가 <repo>/.githooks/pre-commit을 위임 실행하거나,
+#           래퍼가 없는 기기에서는 make install-hooks가 .git/hooks/pre-commit으로 복사한다.
+# Claude Code·Cursor·터미널 어디서 커밋해도 적용된다. --no-verify로 우회하지 않는다(AGENTS.md).
+ROOT="$(git rev-parse --show-toplevel)"
+cd "$ROOT" && PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src python3 -m ragkit.plan commit-guard --git-hook

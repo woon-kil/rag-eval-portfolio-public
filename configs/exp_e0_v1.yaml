@@ -1,0 +1,8 @@
+# E0 베이스라인을 동결 평가셋 v1(306문항, 태그 evalset-v1)로 재측정(P2 산출물 '동결 셋 기준 E0 재측정').
+# 색인은 base.yaml 그대로: 200문서 코퍼스(corpus_p2) + PII 마스킹(pii v1) → index_hash 15fc7b013429.
+extends: base.yaml
+name: E0
+notes: P2 동결 셋 기준 E0. dev 190문항만 측정(test는 P4 게이트 뒤 사람 승인 1회)
+evalset:
+  path: data/evalset/evalset_v1.jsonl   # sha256 잠금: data/evalset/evalset_v1.lock.json
+  version: evalset-v1

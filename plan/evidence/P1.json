@@ -1,0 +1,40 @@
+{
+ "phase": "P1",
+ "collected_at": "2026-11-26",
+ "items": [
+  {
+   "criterion": "파서 1개 이상이 텍스트 유사도 >= 0.95, 표 TEDS 평균 >= 0.85, 숫자 토큰 정확 일치 >= 98%",
+   "measured": "형식별 판정(사람 결정), 값은 텍스트·TEDS·숫자, index_hash 8ca44cf201e4(PDF 점선 수정 후). gold-v2: HWP 0.967·0.951·0.992 통과 / HWPX 1.000·0.990·1.000 통과 / PDF 0.997·0.908·1.000 통과. gold-v1: HWP 0.967·0.951·0.992 통과 / HWPX 0.833·0.445·0.927 미달(정렬 실패 1) / PDF 0.997·0.908·1.000 통과. 이력: 77a0f7d1f8b2에서 PDF 0.953·0.759 미달 → 점선 행 경계 수정(I-032)으로 통과. 주의: (1) gold-v2는 v1 결과를 본 뒤 HWPX 3쪽을 원본 표 구조 기준으로 바꾼 사후 변경이며 v2 HWPX 구조는 파서와 같은 원본에서 옴 (2) PDF 수정은 정답 미달 쪽을 보고 한 것이라 점수가 낙관적일 수 있음(정답 밖 PDF 16건 불변·2쪽 이미지 대조로 보완) (3) 양옆 테두리 없는 PDF 표 1개는 아직 뭉침(I-034) / 독립 검증(Cursor, V35): 수치 재현 확인, 판정 '의심'. 게이트 문구에 남길 조건 2가지: (가) HWPX 통과는 v1 미달(0.833·0.445·0.927) 뒤 정답 3쪽의 표 구조를 바꾼 gold-v2에 기댐(임계값 변경은 없음) (나) PDF는 평균 통과이며 lawgo-byl3264035 p1 표 1개가 정답 5행3열 대 파서 3행5열로 뭉침(TEDS 0.332, I-034)",
+   "met": true,
+   "source": "results/parse_eval/8ca44cf201e4/{gold-v1,gold-v2}/summary.json(커밋 안 함) · gold-v2.lock.json · V18·V22·V24 · plan/reviews/P1_검증보고_cursor.md(V35)"
+  },
+  {
+   "criterion": "대체 파서 포함 파싱 성공률 >= 95%",
+   "measured": "57/57(100%), 대체 파서 사용 0. 독립 추출기 대비 숫자 토큰 재현율 최저: HWP 0.986·HWPX 1.000·PDF 0.998. index_hash 8ca44cf201e4(PDF 점선 수정 후 재실행). 참고: PDF 단어 토큰 재현율 최저 0.49(띄어쓰기 소실, I-035)",
+   "met": true,
+   "source": "data/parsed/8ca44cf201e4/report.json · coverage_verify.json(커밋 안 함) · V35(Cursor 독립 검증: 확인)"
+  },
+  {
+   "criterion": "같은 설정 2회 실행 시 검색 지표가 완전히 같음",
+   "measured": "E0 설정(run_hash 7cf2c7848c1f, index_hash a04a7ff6011c)·human_v0 50문항(dev, 답 있음 46)을 P620에서 별도 프로세스 2회 실행: retrieval.jsonl(sha256 de824bb426d0)·summary.json(5eae9709cc86) 바이트 동일, 질의 벡터 해시 46/46 동일. 재현 장치: 정확 검색(MATERIALIZED CTE, I-038)·동점 chunk_id·질의 배치 1(I-037)·임베딩 캐시. 판정 v3로 다시 2회: 바이트 동일. 캐시 없이 청크 1,828개를 새로 임베딩해도(벡터 차이 최대 1.2e-05) top10 46/46 동일",
+   "met": true,
+   "source": "results/e0_run{1,2}/7cf2c7848c1f_dev(커밋 안 함, P620) · V28·V33 · V35(Cursor 독립 검증: 확인)"
+  },
+  {
+   "criterion": "E0 측정 완료(값은 무관)",
+   "measured": "E0(고정 500/50 청킹 + bge-m3 + pgvector 정확 검색), human_v0 답 있음 46문항, 정답 판정 v3: Recall@5 0.500 (95% CI 0.348~0.630), MRR@10 0.2934, nDCG@10 0.3841, Recall@10 31/46. 유형별 Recall@5 표 7/16·사실 16/30. 판정 이력(E0 결과를 본 뒤 사용자 결정으로 변경, 더 엄격한 방향): v1 0.500·0.2965·R@10 32 → v2(근거 숫자 정확 일치, I-041) 0.478·0.2717·30 → v3(청크 경계에서 잘린 숫자 허용) 0.500·0.2934·31. v1과 v3 차이는 h004(숫자 다른 부칙 표 행을 정답 처리) 1건. 상한 주의: 4문항(h016·h031·h035·h045)은 근거가 청크 경계에 걸려 정답 판정 불가(I-040) → Recall 상한 42/46=0.913. 무답 4문항은 검색 지표에서 제외. 독립 판정 구현과 46/46 일치",
+   "met": true,
+   "source": "results/e0j3_run1/868a9bcd708d_dev/summary.json(커밋 안 함, P620) · data/evalset/human_v0.lock.json · V33·V34 · V35(Cursor 독립 검증: 확인)"
+  }
+ ],
+ "notes": [
+  "파싱 1회차 index_hash 0c4a3c8c70a7 (configs/base.yaml)",
+  "파싱 성공 판정은 '체인 성공'만으로 하지 않는다. 독립 추출기 대비 숫자 토큰 재현율을 함께 본다(검증 V2에서 결정)",
+  "HWP는 hwp5html을 1순위로(검증 V3). index_hash·run_hash에 결과 코드 지문 포함(코드가 바뀌면 해시도 바뀜)",
+  "P1 기준1 판정 단위는 형식별(2026-11-26 사용자 \"형식별로 따로 (권장)\"). 측정 규칙은 결과 보기 전 92e78f3에 고정, V18로 검증",
+  "E0는 사람 작성 질문 v0(질문 사람, 근거·답변 AI 초안 확인) 46문항 기준. 값은 기준과 무관(측정 완료가 기준). P2 동결 셋에서 재측정",
+  "기준2의 57은 평가 집합 기준: 매니페스트 60행 − 제외 스텁 2 − 바이트 중복 1 = 57 (V35 F-4)",
+  "P1 산출물 '파서 비교표': plan/evidence/P1_parser_comparison.md (V36). '리랭커 지연·VRAM 실측치': plan/evidence/P1_latency.md (V37) — fp16 20쌍 p50 84ms·최대 할당 1.25GB, fp32 268ms·2.5GB",
+  "P1 산출물 '생성 모델 선정 결과': qwen3.6:27b 확정(사용자, R-055). 채점 0.717 vs exaone 0.583(CI [−0.25, −0.033]), 근거 충실 30/30 vs 12/30, 블라인드 exaone 10·qwen 3·비슷함 7, 생성 p95 3.4초 vs 12.8초. API $0.236 — plan/evidence/P1_gen_selection_result.md (V43)"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+  "phase": "P0",
+  "collected_at": "2026-11-26",
+  "items": [
+    {
+      "criterion": "50건 이상, 기관 3곳 이상",
+      "measured": "고유 문서 57건, 기관 37곳 (파일 60 중 중복 첨부 1건·내용 없는 껍데기 PDF 2건 제외. 게이트 당시 59건·39곳에서 P1 파싱 1회차 후 정정, 기준은 계속 충족)",
+      "met": true,
+      "source": "data/manifests/lawgo.csv · scripts/measure_p0.py"
+    },
+    {
+      "criterion": "표가 있는 문서 20건 이상(P1 표 페이지 30장 확보용)",
+      "measured": "2행×2열 이상 표가 있는 문서 51건(57건 중). HWP 표 집계는 pyhwp와 30건 전부 일치. PDF는 PyMuPDF 판정이라 표 구조를 작게 잡는 경우가 있음",
+      "met": true,
+      "source": "data/manifests/lawgo.csv · scripts/measure_p0.py"
+    },
+    {
+      "criterion": "HWP 15건·PDF 15건·HWPX 5건 이상",
+      "measured": "HWP 30·PDF 18·HWPX 9 (껍데기 PDF 2건 제외 후)",
+      "met": true,
+      "source": "data/manifests/lawgo.csv · scripts/measure_p0.py"
+    },
+    {
+      "criterion": "이용 조건(공공누리 유형 등) 확인 완료",
+      "measured": "확인 완료. 행정규칙 별표 19건은 저작권법 제7조(강함), 공공기관 규정 39건·금융감독원 1건은 국가법령정보센터의 공공데이터법 개방 안내(중간). 원문 재배포 안 함",
+      "met": true,
+      "source": "plan/evidence/P0-license.md"
+    }
+  ],
+  "notes": [
+    "PDF 20건은 행정규칙 별표(같은 별표의 HWP 판은 받지 않음)",
+    "P1 표 페이지 30장 확보는 P1에서 별도로 고른다",
+    "공간정보품질관리원 인사규정 첨부(HWPX)는 본문이 공무원연금공단 인사규정과 같은 파일. manifest dup_of로 표시하고 세지 않음",
+    "2026-11-26 검증에서 고친 것: 기관명 괄호 잘림(코레일로지스(주)), 별표 기관명이 날짜로 들어간 1건(금융감독원), 다운로드 재실행 시 manifest 중복 행, 진행 상태에 의존하던 테스트 7건",
+    "P1 파싱 1회차(2026-11-26)에서 원문에 내용이 없는 별표 PDF 2건 발견('별도첨부'·'상단 메뉴 버튼' 안내만). manifest exclude로 표시하고 집계에서 제외"
+  ]
+}

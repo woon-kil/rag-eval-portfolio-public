@@ -1,0 +1,9 @@
+# E2 대조②(R-083, 해석용·게이트 판정 제외): 구조 청킹을 E0와 같은 500자 상한, 머리글 없음. E0와의 차이 = 구조 경계만의 효과
+extends: exp_e0_v1.yaml
+name: E2c-struct500
+notes: 대조. 구조 청킹 500자, 겹침 없음, 머리글 없음
+chunking:
+  strategy: structure
+  size_chars: 500
+  overlap_chars: 0
+  header_prefix: false
