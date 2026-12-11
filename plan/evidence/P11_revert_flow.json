@@ -1,0 +1,33 @@
+{
+ "baseline_dir": "results/d4f4635d3d40_dev",
+ "head0": "633f5d30b1bd",
+ "bad_commit": "a479ad972ace",
+ "after_bad": {
+  "status": "regression",
+  "commit": "a479ad972ace",
+  "causes": [
+   "a479ad9 [시험] 검색 후보를 100으로 늘림"
+  ],
+  "suggestion": "원인 후보 1개(새 것 먼저). 가장 최근 후보 되돌리기 제안: git revert a479ad9 → PR, 다음 감시에서 기준선 수치로 돌아오는지 확인",
+  "lost_hit5": [
+   "h004",
+   "s149",
+   "s190"
+  ],
+  "rr10_changed": 3
+ },
+ "reverted": "a479ad9",
+ "after_revert": {
+  "status": "ok",
+  "commit": "454b8bced468",
+  "suggestion": "",
+  "rr10_changed": 0,
+  "lost_hit5": []
+ },
+ "pass": {
+  "caught": true,
+  "cause_first_is_bad_commit": true,
+  "suggests_revert_of_bad": true,
+  "back_to_baseline": true
+ }
+}

@@ -134,3 +134,12 @@ def test_git_commits_without_baseline_in_history(tmp_path):
     assert [s for _, s in got] == ["공개본"]
     log = [{"id": "V000", "baseline": True, "commit": "569c3d37baeb3da96b7bf057ab3fe00fa75b2d89"}]
     assert not [p for p in V.check_log(got, log) if "미검증" in p]   # 공개본 커밋 1개는 '가장 최근 미검증 1개'로 허용
+
+
+def test_two_digit_phase_verify_commit_is_not_unit():
+    # I-091: [P10] verify 커밋이 단위 작업으로 잡혀 체크포인트가 막혔음
+    from ragkit.verify import is_unit
+    assert not is_unit("[P10] verify: 검수 화면 V237 (R-186)")
+    assert not is_unit("[P12] gate: v3 종료")
+    assert is_unit("[P10] 평가셋 v3 초안")
+    assert not is_unit("[P9] verify: x")

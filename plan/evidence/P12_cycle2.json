@@ -1,0 +1,40 @@
+{
+ "cycle": 2,
+ "fault": "org_off",
+ "baseline_dir": "results/d4f4635d3d40_dev",
+ "budget_ms": 500,
+ "started": "2026-12-09T10:00:34",
+ "cases": {
+  "run": {
+   "result_dir": "e21f45d90b9b_dev",
+   "status": "regression",
+   "lost_hit5": [
+    "h004",
+    "s023",
+    "s210"
+   ],
+   "other_org_new": 77,
+   "certain_drops": [],
+   "rr10_changed": 16,
+   "latency": {
+    "p95_ms": 501.6,
+    "budget_ms": 500,
+    "over": true,
+    "breach": false
+   }
+  }
+ },
+ "caught": true,
+ "night": {
+  "run_at": "2026-12-09 03:37",
+  "commit": "403e8e91cabe",
+  "since": "e34456e9f56a",
+  "commit_change_type": "코드(src/ragkit/watch.py 알림 문구 I-096, scripts/p12_cycle.py) + 기록",
+  "verdict": "ok",
+  "dev_recall5": 0.976,
+  "mrr10": 0.8586,
+  "counted": true,
+  "doc_change": null
+ },
+ "note": "기관 필터를 끄자 다른 기관 문서가 새로 끼어든 문항 77개, hit@5 잃은 문항 3개로 잡힘. 전체 하락은 '확실'까지 아님. p95 501.6ms로 한 번 한도 초과(연속 아님 → 지연 경보 아님)"
+}

@@ -1,0 +1,5 @@
+# P9 격자(P-021): E5에서 없음(같은 코드로 다시 잰 E5 기준선)만 바꿈. 채택용 아님.
+extends: exp_v2f_e5_org.yaml
+name: g_base
+retrieval:
+  org_filter: {enabled: true}

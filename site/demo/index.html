@@ -3,54 +3,91 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>공공기관 규정 RAG 데모</title>
+<title>공공기관 규정 질의응답 데모</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-  :root { --fg:#1d1d1f; --mute:#6b6b70; --line:#e3e3e6; --bg:#fafafa; --acc:#2453c7; --cite:#fff6d6; }
+  /* 디자인: 공문서의 회신처럼 — 답은 명조 본문, 근거는 조문 위치를 앞세운 오른쪽 기둥, 인주 빨강은 '답에 인용'에만 */
+  :root { --paper:#F4F6F3; --ink:#1C2126; --sub:#555D63; --rule:#D6DBD5; --blue:#24477A; --seal:#A8322A; --seal-bg:#F8EAE7; --seal-line:#E2B8B1; }
   * { box-sizing: border-box; }
-  body { margin:0; font-family: -apple-system, "Pretendard", "Noto Sans KR", sans-serif; color:var(--fg); background:var(--bg); line-height:1.6; }
-  main { max-width: 780px; margin: 0 auto; padding: 32px 20px 64px; }
-  h1 { font-size: 1.45rem; margin: 0 0 4px; }
-  .sub { color: var(--mute); margin: 0 0 24px; font-size: .95rem; }
-  form { display:flex; gap:8px; }
-  input { flex:1; padding:12px 14px; font-size:1rem; border:1px solid var(--line); border-radius:10px; background:#fff; }
-  button { padding:0 18px; font-size:1rem; border:0; border-radius:10px; background:var(--acc); color:#fff; cursor:pointer; }
-  button:disabled { opacity:.5; cursor:default; }
-  .ex { margin:10px 0 28px; display:flex; flex-wrap:wrap; gap:6px; }
-  .ex button { background:#fff; color:var(--fg); border:1px solid var(--line); font-size:.85rem; padding:6px 10px; }
-  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin-bottom:14px; }
-  .answer { font-size:1.05rem; white-space:pre-wrap; }
-  .note { color:var(--mute); font-size:.85rem; margin-top:8px; }
-  .src h2 { font-size:1rem; margin:0 0 10px; }
-  .s { border-top:1px solid var(--line); padding:12px 0; }
-  .s:first-of-type { border-top:0; }
-  .s.cited { background:var(--cite); margin:0 -20px; padding:12px 20px; }
-  .head { font-weight:600; }
-  .loc { color:var(--mute); font-size:.9rem; }
-  .snip { font-size:.88rem; color:#333; margin-top:6px; white-space:pre-wrap; max-height:7.5em; overflow:hidden; }
-  a { color:var(--acc); }
-  .err { color:#b3261e; }
-  footer { color:var(--mute); font-size:.82rem; margin-top:36px; }
+  body { margin:0; word-break:keep-all; overflow-wrap:anywhere; background:var(--paper); color:var(--ink); font-family:"IBM Plex Sans KR", -apple-system, sans-serif; font-size:15px; line-height:1.6; }
+  .serif { font-family:"Noto Serif KR", serif; }
+  a { color:var(--blue); } a:hover { color:#16305A; }
+  :focus-visible { outline:2px solid var(--blue); outline-offset:2px; }
+  header { background:#fff; border-bottom:1px solid var(--rule); }
+  .bar { max-width:1160px; margin:0 auto; padding:16px 32px; display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:4px 24px; }
+  .brand { font-weight:700; font-size:19px; }
+  .small { font-size:13px; color:var(--sub); }
+  main { max-width:1160px; margin:0 auto; padding:36px 32px 56px; }
+  h1 { margin:0 0 6px; font-size:32px; line-height:1.3; letter-spacing:-0.02em; }
+  .lead { margin:0 0 20px; color:var(--sub); max-width:640px; }
+  form { display:flex; flex-wrap:wrap; gap:10px; max-width:760px; }
+  .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
+  #q { flex:1 1 360px; min-width:0; height:52px; padding:0 16px; font:inherit; font-size:16px; color:var(--ink); background:#fff; border:1px solid #B9C1BA; border-radius:6px; }
+  .primary { height:52px; padding:0 26px; font:inherit; font-size:16px; font-weight:600; color:#fff; background:var(--blue); border:0; border-radius:6px; cursor:pointer; }
+  .primary:disabled { opacity:.55; cursor:default; }
+  .ex { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0 32px; max-width:760px; align-items:center; }
+  .ex button { min-height:44px; padding:0 14px; font:inherit; font-size:14px; color:var(--blue); background:transparent; border:1px solid #C3CCD6; border-radius:22px; cursor:pointer; text-align:left; }
+  .ex button:hover:not(:disabled) { border-color:var(--blue); }
+  .ex button.on, .ex button.on:disabled { color:#fff; background:var(--blue); border-color:var(--blue); }
+  .ex button:disabled { opacity:.55; cursor:default; }
+  .ex button.on:disabled { opacity:1; }
+  .cols { display:flex; flex-wrap:wrap; gap:32px; align-items:flex-start; }
+  .answer { flex:999 1 520px; min-width:0; background:#fff; border:1px solid var(--rule); border-radius:8px; padding:30px 34px; }
+  .answer .text { margin:0; font-size:19px; line-height:1.85; max-width:34em; white-space:pre-wrap; }
+  .meta { display:flex; flex-wrap:wrap; gap:4px 20px; margin-top:24px; padding-top:14px; border-top:1px solid #E4E8E3; font-size:13px; color:var(--sub); }
+  .num { display:inline-block; min-width:22px; padding:0 6px; text-align:center; font:600 13px/22px "IBM Plex Sans KR", sans-serif; border-radius:3px; }
+  .num.seal { color:#fff; background:var(--seal); text-decoration:none; }
+  .answer .num.seal { margin-left:4px; vertical-align:3px; }
+  .num.plain { color:var(--sub); border:1px solid #B9C1BA; line-height:20px; font-weight:400; }
+  aside { flex:1 1 340px; min-width:0; }
+  aside h2 { margin:0 0 12px; font-size:18px; }
+  .src { display:flex; flex-direction:column; gap:10px; }
+  .s { background:#fff; border:1px solid var(--rule); border-radius:8px; padding:14px 16px; }
+  .s.cited { background:var(--seal-bg); border-color:var(--seal-line); }
+  .s .top { display:flex; align-items:center; gap:8px; }
+  .s .art { font-weight:600; font-size:16px; }
+  .s .flag { margin-left:auto; font-size:12px; color:#8A2A23; font-weight:600; white-space:nowrap; }
+  .s .snip { margin:8px 0 6px; font-size:14px; color:#33393E; line-height:1.55; white-space:pre-line; max-height:13em; overflow:auto; }
+  .s details summary { cursor:pointer; font-size:13px; color:var(--blue); margin-top:6px; min-height:24px; }
+  .notice { flex:999 1 520px; min-width:0; background:#fff; border:1px solid var(--rule); border-radius:8px; padding:26px 30px; }
+  .notice h2 { margin:0 0 8px; font-size:21px; }
+  .err { color:#9B2C22; }
+  footer { max-width:1160px; margin:0 auto; padding:0 32px 40px; }
+  footer dl { margin:0; padding-top:18px; border-top:1px solid var(--rule); display:grid; grid-template-columns:6em 1fr; gap:6px 14px; font-size:13px; color:var(--sub); }
+  footer dt { font-weight:600; color:var(--ink); } footer dd { margin:0; }
+  @media (max-width:560px) {
+    .bar, main, footer { padding-left:18px; padding-right:18px; }
+    h1 { font-size:25px; } .answer, .notice { padding:20px 18px; } .answer .text { font-size:17px; }
+    .primary { width:100%; } footer dl { grid-template-columns:1fr; gap:2px; } footer dd { margin-bottom:8px; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition:none !important; } }
 </style>
 </head>
 <body>
+<header><div class="bar">
+  <div class="brand serif">공공기관 규정 질의응답</div>
+  <div class="small">공공기관 20곳 규정 250건, 국가법령정보센터 원문</div>
+</div></header>
 <main>
-  <h1>공공기관 내부 규정 질의응답</h1>
-  <p class="sub">공공기관 100곳의 규정 200건에서 찾아 답하고, 근거로 쓴 규정과 조문 위치를 함께 보여줍니다.</p>
-
+  <h1 class="serif">규정에 묻고, 조문으로 확인하세요</h1>
+  <p class="lead">답 아래에 근거로 쓴 조문을 붙입니다. 빨간 표시가 있는 조문이 답에 실제로 인용된 곳입니다. 첫 질문은 모델을 올리느라 10~20초 걸릴 수 있습니다.</p>
   <form id="f">
+    <label for="q" class="sr">질문</label>
     <input id="q" maxlength="300" placeholder="예: 국가철도공단의 희망퇴직수당은 어떻게 산정하나요?" autocomplete="off">
-    <button id="b" type="submit">질문</button>
+    <button id="b" class="primary" type="submit">찾아서 답하기</button>
   </form>
-  <div class="ex" id="ex"></div>
-
-  <div id="out"></div>
-
-  <footer>
-    검색: bge-m3 + Kiwi BM25(RRF) → bge-reranker-v2-m3 상위 5 · 생성: qwen3.6:27b (공용 GPU, 첫 질문은 모델을 올리느라 느릴 수 있음).<br>
-    원문 출처: 국가법령정보센터 '공공기관 정관·규정'. 답은 참고용이며 원문을 확인하세요.
-    HWP 문서는 페이지 개념이 없어 조문 위치로, PDF 문서는 페이지도 함께 표시합니다.
-  </footer>
+  <div class="ex" id="ex" role="group" aria-label="예시 질문"><span class="small">이런 질문도 됩니다</span></div>
+  <div id="out" aria-live="polite"></div>
 </main>
+<footer>
+  <dl>
+    <dt>검색</dt><dd>bge-m3 + Kiwi BM25(RRF) → bge-reranker-v2-m3 상위 5, 질문의 기관 규정만</dd>
+    <dt>답 쓰기</dt><dd>qwen3.6:27b, 찾은 조문 안에서만</dd>
+    <dt>원문</dt><dd>국가법령정보센터 '공공기관 정관·규정'</dd>
+    <dt>위치 표시</dt><dd>HWP 문서는 쪽 번호가 없어 조문 위치로, PDF 문서는 쪽도 함께 표시합니다.</dd>
+  </dl>
+</footer>
 <script>
 const EXAMPLES = [
   "건강보험심사평가원 회계연도 운영계획 제출기한은?",
@@ -59,58 +96,95 @@ const EXAMPLES = [
   "사내 동호회 지원금 한도는?"
 ];
 const $ = (id) => document.getElementById(id);
-const esc = (s) => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let lastQ = "";
 
 for (const e of EXAMPLES) {
   const b = document.createElement("button");
   b.type = "button"; b.textContent = e;
-  b.onclick = () => { $("q").value = e; ask(); };
+  b.onclick = () => { $("q").value = e; ask(b); };
   $("ex").appendChild(b);
 }
 $("f").onsubmit = (ev) => { ev.preventDefault(); ask(); };
 
-async function ask() {
+function busy(on, chip) {
+  $("b").disabled = on;
+  document.querySelectorAll(".ex button").forEach(x => { x.disabled = on; if (!on) x.classList.remove("on"); });
+  if (on && chip) chip.classList.add("on");
+}
+
+async function ask(chip) {
   const q = $("q").value.trim();
-  if (!q) return;
-  $("b").disabled = true;
+  if (!q) { $("q").focus(); return; }
+  lastQ = q;
+  busy(true, chip);
   let cold = false;
   try { const h = await (await fetch("/api/health")).json(); cold = !(h.retriever_loaded && h.generator_loaded); } catch (e) {}
-  $("out").innerHTML = cold
-    ? '<div class="card note">모델을 GPU에 올리는 중입니다(공용 GPU라 쉬는 동안 내려 둡니다). 10~20초 걸리고, 다음 질문부터는 1~3초입니다.</div>'
-    : '<div class="card note">찾는 중…</div>';
+  $("out").innerHTML = `<div class="answer small">${cold
+    ? "모델을 GPU에 올리는 중입니다. 함께 쓰는 GPU라 쉬는 동안 내려 둡니다. 10~20초 걸리고, 다음 질문부터는 몇 초면 됩니다."
+    : "조문을 찾는 중입니다…"}</div>`;
   try {
     const r = await fetch("/api/ask", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({question:q})});
     const d = await r.json();
-    if (!r.ok) throw new Error(d.error || "오류");
-    render(d);
+    if (!r.ok) throw new Error(d.error || "답을 받지 못했습니다. 잠시 뒤 다시 물어 주세요.");
+    render(q, d);
   } catch (e) {
-    $("out").innerHTML = `<div class="card err">${esc(e.message)}</div>`;
+    $("out").innerHTML = `<div class="answer err">${esc(e.message)}</div>`;
   } finally {
-    $("b").disabled = false;
+    busy(false);
   }
 }
 
-function render(d) {
-  let html = "";
+function place(s) {
+  // "제 8 장 퇴 직 금 > 제47조(명예퇴직수당)" → 조문은 크게, 장·절은 작게
+  const parts = String(s.location || "").split(">").map(x => x.trim()).filter(Boolean);
+  const art = parts.length ? parts[parts.length - 1] : s.title;
+  const sub = [s.org + " " + s.title, parts.slice(0, -1).join(" > ").replace(/(\S) (?=\S(\s|$))/g, "$1"), s.page].filter(Boolean).join(" · ");
+  return { art, sub };
+}
+
+function sourceCard(s, open) {
+  const p = place(s);
+  s = { ...s, snippet: String(s.snippet || "").replace(/\n\s*\n+/g, "\n").trim() };   // 빈 줄을 줄여 발췌를 짧게
+  const snip = s.snippet ? (open
+    ? `<p class="snip">${esc(s.snippet)}</p>`
+    : `<details><summary>발췌 펼치기</summary><p class="snip">${esc(s.snippet)}</p></details>`) : "";
+  return `<article class="s${s.cited ? " cited" : ""}" id="src-${s.n}">
+    <div class="top"><span class="num ${s.cited ? "seal" : "plain"}">${s.n}</span><span class="art">${esc(p.art)}</span>
+      ${s.cited ? '<span class="flag">답에 인용</span>' : ""}</div>
+    <div class="small">${esc(p.sub)} (${esc(String(s.ext || "").toUpperCase())})</div>
+    ${snip}
+    ${s.url ? `<a class="small" href="${esc(s.url)}" target="_blank" rel="noopener">국가법령정보센터 원문 보기</a>` : ""}
+  </article>`;
+}
+
+function render(q, d) {
+  const sources = d.sources || [];
+  const list = `<aside aria-label="근거 조문"><h2 class="serif">${d.mode === "answer" ? "근거 조문" : "찾은 조문"}</h2>
+    <div class="src">${sources.map((s, i) => sourceCard(s, s.cited || (d.mode !== "answer" && i === 0))).join("")}</div>
+    <p class="small" style="margin:12px 2px 0">HWP 문서는 쪽 번호가 없어 조문 위치로 표시합니다.</p></aside>`;
+  let left;
   if (d.mode === "answer") {
-    html += `<div class="card"><div class="answer">${esc(d.answer)}</div>
-      <div class="note">검색 ${(d.ms.retrieval/1000).toFixed(1)}초 · 생성 ${(d.ms.generation/1000).toFixed(1)}초</div></div>`;
+    // 답 속 [n]을 근거 번호 표시로: 누르면 그 조문으로 이동
+    const text = esc(d.answer).replace(/\[(\d{1,2})\]/g, (m, n) => `<a class="num seal" href="#src-${n}" aria-label="근거 ${n}번 조문으로">${n}</a>`);
+    const ms = d.ms || {};
+    left = `<section class="answer" aria-label="답">
+      <div class="small" style="margin-bottom:12px">질문 · ${esc(q)}</div>
+      <p class="text serif">${text}</p>
+      <div class="meta"><span>근거 조문 ${sources.length}곳을 찾는 데 ${((ms.retrieval || 0) / 1000).toFixed(1)}초</span>
+        <span>답을 쓰는 데 ${((ms.generation || 0) / 1000).toFixed(1)}초</span><span>답은 찾은 조문 안에서만 씁니다</span></div>
+    </section>`;
   } else {
-    html += `<div class="card note">공용 GPU를 다른 작업이 쓰고 있어 지금은 답을 만들지 못했습니다. 찾은 규정만 보여드립니다.</div>`;
+    left = `<section class="notice" aria-label="안내">
+      <div class="small" style="margin-bottom:10px">질문 · ${esc(q)}</div>
+      <h2 class="serif">지금은 답 대신 근거 조문만 보여 드립니다</h2>
+      <p style="margin:0 0 16px;color:#33393E;max-width:36em">함께 쓰는 GPU를 다른 작업이 쓰고 있어 답을 쓰지 못했습니다. 찾은 조문은 정상이니 바로 확인하실 수 있습니다.</p>
+      <button type="button" class="primary" id="retry" style="height:44px">다시 묻기</button>
+    </section>`;
   }
-  html += `<div class="card src"><h2>출처</h2>`;
-  for (const s of d.sources) {
-    const where = [s.location, s.page].filter(Boolean).join(" · ");
-    html += `<div class="s${s.cited ? " cited" : ""}">
-      <div class="head">[${s.n}] ${esc(s.org)} ${esc(s.title)} <span class="loc">(${esc(s.ext.toUpperCase())})</span>
-        ${s.cited ? '<span class="loc">· 답에 인용</span>' : ""}</div>
-      ${where ? `<div class="loc">${esc(where)}</div>` : ""}
-      <div class="snip">${esc(s.snippet)}</div>
-      <div class="loc"><a href="${esc(s.url)}" target="_blank" rel="noopener">국가법령정보센터 원문</a></div>
-    </div>`;
-  }
-  html += `</div>`;
-  $("out").innerHTML = html;
+  $("out").innerHTML = `<div class="cols">${left}${list}</div>`;
+  const rt = $("retry");
+  if (rt) rt.onclick = () => { $("q").value = lastQ; ask(); };
 }
 </script>
 </body>

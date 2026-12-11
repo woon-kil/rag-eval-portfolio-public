@@ -1,0 +1,5 @@
+# 재현(v3): E5-org-v3를 공개본에서 복원한 평가셋 v3로(make evalset-v3 뒤). 감시 기준선과 같은 설정.
+extends: exp_v3_e5_org.yaml
+evalset:
+  path: data/evalset/evalset_v3.restored.jsonl
+  lock: data/evalset/evalset_v3.public.lock.json

@@ -1,0 +1,5 @@
+# 재현(v3): 결함 주입 ①(나쁜 설정, 후보 100)을 복원한 평가셋 v3로. 감시 판정이 regression이어야 함.
+extends: v3_fault_cand100.yaml
+evalset:
+  path: data/evalset/evalset_v3.restored.jsonl
+  lock: data/evalset/evalset_v3.public.lock.json

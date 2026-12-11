@@ -1,0 +1,6 @@
+# P9 격자(P-021): E5에서 벡터·BM25 후보 50→100만 바꿈. 채택용 아님.
+extends: exp_v2f_e5_org.yaml
+name: g_cand100
+retrieval:
+  vector: {candidates: 100}
+  bm25: {candidates: 100}

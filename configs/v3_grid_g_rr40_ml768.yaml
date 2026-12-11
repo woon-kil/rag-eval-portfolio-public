@@ -1,0 +1,5 @@
+# P9 격자(P-021): E5에서 조합: 리랭크 후보 40 + max_length 768만 바꿈. 채택용 아님.
+extends: exp_v2f_e5_org.yaml
+name: g_rr40_ml768
+retrieval:
+  rerank: {candidates: 40, max_length: 768}

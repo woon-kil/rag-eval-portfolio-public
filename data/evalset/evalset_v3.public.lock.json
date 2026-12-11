@@ -1,0 +1,13 @@
+{
+ "version": "evalset-v3-public",
+ "public": "data/evalset/evalset_v3.public.jsonl",
+ "restored": "data/evalset/evalset_v3.restored.jsonl",
+ "sha256_public_view": "b7571ecdd09d1288778cd63c84f5768e11cef990b2d5eb1150eb0302c6dab82f",
+ "source_lock_sha256": "a9557a358e25e06099208e9627a3cec2f0ff107258434c7d078045b111b51798",
+ "index_hash": "9c6962076c81",
+ "n": 349,
+ "dropped_fields": [
+  "meta.old_value"
+ ],
+ "how": "scripts/evalset_v3_public.py restore — 색인 청크로 원문 위치를 채워 공개 보기를 만들고 sha256_public_view와 대조"
+}

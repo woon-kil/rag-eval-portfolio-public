@@ -86,3 +86,12 @@ def test_preload_fixes_code_at_start(tmp_path, monkeypatch):
         assert want in names
     before = sys.modules["ragkit.runner"]
     assert importlib.import_module("ragkit.runner") is before      # 다시 import해도 같은(시작 때) 모듈
+
+
+def test_code_status_ignores_commits_without_code_change():
+    from ragkit.demo import code_status, code_changed, git_head
+    assert code_status("aaa", "bbb", lambda a, b: False)["restart_needed"] is False
+    assert code_status("aaa", "bbb", lambda a, b: True)["restart_needed"] is True
+    head = git_head()
+    if head:
+        assert code_changed(head, head) is False

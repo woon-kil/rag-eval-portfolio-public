@@ -1,0 +1,10 @@
+# v3 손잡이·후보 값 잠금(P-021, 사람 승인 2026-12-04 R-178). 루프는 이 안에서만 고른다.
+# 기준 설정: configs/exp_v2f_e5_org.yaml(E5). top_k(평가 깊이)·keep(생성용)·기관 필터(켬 고정)는 손잡이가 아니다.
+base: configs/exp_v2f_e5_org.yaml
+grid_configs: configs/v3_grid_*.yaml   # runner가 설정 파일의 상위 상위를 루트로 보므로 configs/ 바로 아래에 둔다
+knobs:
+  retrieval.rerank.candidates: [20, 30, 40]
+  retrieval.rerank.max_length: [512, 768]
+  retrieval.rrf_k: [20, 60, 100]
+  retrieval.vector.candidates: [50, 100]       # retrieval.bm25.candidates와 같이 움직인다
+max_candidates_per_cycle: 8

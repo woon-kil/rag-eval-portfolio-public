@@ -1,0 +1,39 @@
+{
+ "cycle": 4,
+ "fault": "cand100",
+ "baseline_dir": "results/d4f4635d3d40_dev",
+ "budget_ms": 500,
+ "started": "2026-12-11T10:00:40",
+ "cases": {
+  "run": {
+   "result_dir": "f3779012f09a_dev",
+   "status": "regression",
+   "lost_hit5": [
+    "h004",
+    "s149",
+    "s190"
+   ],
+   "other_org_new": 0,
+   "certain_drops": [],
+   "rr10_changed": 3,
+   "latency": {
+    "p95_ms": 438.0,
+    "budget_ms": 500,
+    "over": false,
+    "breach": false
+   }
+  }
+ },
+ "caught": true,
+ "night": {
+  "run_at": "2026-12-11 03:37",
+  "commit": "a5a56f2ed782",
+  "since": "01c039d8f6de",
+  "commit_change_type": "기록만(plan/ 3주기 기록)",
+  "verdict": "ok",
+  "dev_recall5": 0.976,
+  "mrr10": 0.8586,
+  "counted": true,
+  "doc_change": null
+ }
+}

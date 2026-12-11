@@ -63,10 +63,22 @@ def git_head(root: Path = ROOT) -> str | None:
         return None
 
 
-def code_status(started: str | None, now: str | None) -> dict:
-    """서버가 시작할 때의 커밋과 지금 저장소 커밋. 다르면 재시작해야 새 코드가 반영된다."""
+def code_changed(a: str, b: str, root: Path = ROOT) -> bool:
+    """두 커밋 사이에 데모가 읽는 코드·설정(src/, configs/)이 바뀌었나. 확인 못 하면 바뀐 것으로 본다."""
+    try:
+        r = subprocess.run(["git", "diff", "--quiet", a, b, "--", "src", "configs"], cwd=root,
+                           capture_output=True, timeout=10)
+        return r.returncode != 0
+    except (OSError, subprocess.SubprocessError):
+        return True
+
+
+def code_status(started: str | None, now: str | None, changed=None) -> dict:
+    """서버가 시작할 때의 커밋과 지금 저장소 커밋. 그 사이 코드·설정이 바뀌었으면 재시작해야 새 코드가 반영된다.
+    문서·기록만 바뀐 커밋(plan/ 등)으로는 재시작을 요구하지 않는다(I-088). changed(a, b) -> bool."""
+    differ = bool(started and now and started != now)
     return {"code_commit": started, "repo_commit": now,
-            "restart_needed": bool(started and now and started != now)}
+            "restart_needed": differ and (changed is None or bool(changed(started, now)))}
 
 
 _PREFIX = re.compile(r"^\[(.+?)\]\n")
@@ -304,7 +316,7 @@ def make_handler(engine: Engine, limiter: RateLimiter):
             elif self.path == "/api/health":
                 self._json(200, {"ok": True, "pages": engine.page_stats, "retriever_loaded": engine.retriever is not None,
                                  "generator_loaded": engine._gen_loaded(),
-                                 **code_status(getattr(engine, "code_commit", None), git_head())})
+                                 **code_status(getattr(engine, "code_commit", None), git_head(), code_changed)})
             else:
                 self._json(404, {"error": "not found"})
 

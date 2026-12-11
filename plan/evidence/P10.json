@@ -1,0 +1,24 @@
+{
+ "phase": "P10",
+ "collected_at": "2026-12-07 18:30",
+ "items": [
+  {
+   "criterion": "새 문항이 답 있는 문항 60개 이상이고 그중 holdout v3가 20개 이상",
+   "measured": "새 문항 82(전부 답 있음: 표 37·본문 45), holdout v3 28(문서 단위 무작위, 채택의 1/3 이상·20 이상), dev 추가 54. 잠금 a9557a358e25",
+   "met": true,
+   "source": "data/evalset/evalset_v3.lock.json, V242·V243"
+  },
+  {
+   "criterion": "전 문항 검수: 별도 에이전트가 전 문항 1차 판정(눈가림), 사람은 에이전트의 고침·버림·애매 전부 + 맞음 중 무작위 15개 — 15개 중 2개 이상 어긋나면 나머지도 사람(P-025)",
+   "measured": "P-025 규약대로: 별도 에이전트 82문항 눈가림 1차(맞음 67·고침 6·버림 9·확신 없음 10) → 사람 36건(고침·버림·애매 21 + 맞음 표본 15) 전부 판정, 표본 어긋남 0 → 전수 전환 없음, 표본 밖 에이전트 맞음 46 채택. 사람 판정 맞음 33·고침 3·버림 0",
+   "met": true,
+   "source": "plan/evidence/P10_review_protocol.md, V239·V240·V242"
+  },
+  {
+   "criterion": "v2 dev와 같은 문서를 공유하는 묶음 없음",
+   "measured": "재료를 v2 평가셋 정답 문서·원 규정을 뺀 107개에서 고름. 잠그기 전 점검에서 새 문항 문서와 v2 문서 겹침 0, holdout·dev 문서 겹침 0(assert·재계산)",
+   "met": true,
+   "source": "scripts/v3_onehop_synth.py·freeze_evalset_v3.py, V236·V243"
+  }
+ ]
+}

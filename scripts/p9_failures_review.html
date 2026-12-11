@@ -1,0 +1,61 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>P9 검색 실패 분류 확인</title>
+<style>
+body{font-family:-apple-system,"Apple SD Gothic Neo",sans-serif;max-width:980px;margin:20px auto;padding:0 16px;color:#222;line-height:1.55}
+h1{font-size:20px}.guide{background:#f6f7f9;border:1px solid #dde;border-radius:8px;padding:12px 16px;margin-bottom:14px}
+.guide table{border-collapse:collapse;width:100%;font-size:14px}.guide td,.guide th{border-top:1px solid #dde;padding:6px;vertical-align:top;text-align:left}
+.card{border:1px solid #ccd;border-radius:8px;padding:14px 16px}.k{font-size:12px;color:#667;margin-top:10px}
+.q{font-size:17px;font-weight:600}.ev,.t1{white-space:pre-wrap;background:#fbfbf3;border-left:3px solid #cc9;padding:6px 10px;font-size:14px}
+.t1{background:#f3f7fb;border-color:#9bc}.bar{display:flex;gap:10px;align-items:center;margin:10px 0}
+button{margin:3px;padding:6px 10px;border:1px solid #99a;border-radius:6px;background:#fff;cursor:pointer;font-size:14px}
+button.on{background:#2f5fd0;color:#fff;border-color:#2f5fd0}textarea{width:100%;margin-top:8px}.small{font-size:13px;color:#555}
+ol{margin:4px 0 0 18px;padding:0}.warn{color:#a33}
+</style></head><body>
+<h1>P9 검색 실패 분류 확인 (30건)</h1>
+<div class="guide">
+<b>할 일 한 문장</b>: 각 문항에서 <b>검색 1위로 나온 청크(파란 칸)</b>가 왜 정답(노란 칸)이 아닌지 보고, 아래 표에서 <b>위에서부터 처음 맞는 유형 하나</b>를 고르세요.
+<div class="small">• 답은 '자동 분류가 사람 판단과 80% 이상 맞는가'(P9 성공 기준)를 재는 데만 씁니다. 자동 분류 결과는 일부러 보여 주지 않습니다(눈가림).<br>
+• 정답 청크 순위·문서 이름·기관은 화면에 적혀 있습니다. 대부분은 그 정보로 정해지고, 사람이 꼭 봐야 하는 것은 <b>1위 청크에 사실 답이 들어 있는지</b>(그러면 '실패 아님')와 <b>위임 문항</b>입니다.</div>
+<table><tr><th>순서</th><th>유형</th><th>고르는 기준</th><th>예(지어낸 예)</th></tr>
+<tr><td>0</td><td><b>NF 실패 아님</b></td><td>1위 청크만 읽어도 질문에 답할 수 있음(같은 내용이 두 곳에 있거나, 정답 청크와 겹침)</td><td>질문 "출장비 정산 기한?", 정답은 '제12조', 1위는 '제12조' 앞부분이 함께 든 청크로 "7일 이내"가 보임</td></tr>
+<tr><td>1</td><td><b>V1 낡은 판</b></td><td>상위 5에 정답 규정의 옛 판(지금은 안 쓰는 판)이 있음. 지금 코퍼스에는 옛 판이 없어 거의 없을 것</td><td>정답은 '보수규정(2026 개정)', 1위가 '보수규정(2023)'</td></tr>
+<tr><td>2</td><td><b>D1 위임 미해결</b></td><td>'두 단계' 문항(원 규정이 다른 규정에 맡긴 내용을 물음)인데, 1위가 <b>맡기는 쪽 원 규정</b>임</td><td>원 규정 "세부는 계약사무규정에 따른다", 질문은 계약사무규정의 내용, 1위가 원 규정의 그 문장</td></tr>
+<tr><td>3</td><td><b>O1 다른 기관</b></td><td>1위 청크가 정답과 <b>다른 기관</b>의 규정(이름이 비슷해도)</td><td>정답은 A공단 여비규정, 1위는 B공사 여비규정</td></tr>
+<tr><td>4</td><td><b>P1 순위 밀림·같은 규정</b></td><td>정답이 2~10위, 1위는 정답과 <b>같은 규정</b>의 다른 조·항</td><td>정답 '여비규정 제12조'는 2위, 1위는 '여비규정 제3조(정의)'</td></tr>
+<tr><td>5</td><td><b>P2 순위 밀림·다른 규정</b></td><td>정답이 2~10위, 1위는 <b>같은 기관의 다른 규정</b></td><td>정답은 A공단 여비규정(3위), 1위는 A공단 복무규정</td></tr>
+<tr><td>6</td><td><b>M1 놓침</b></td><td>정답이 상위 10에 없음(순위 '없음'), 위 어디에도 해당 안 함</td><td>정답 순위 '없음', 1위는 같은 기관의 다른 규정</td></tr>
+<tr><td>-</td><td><b>OK</b></td><td>정답 청크가 1위(표본에 성공 문항이 섞일 때만)</td><td>정답 순위 1</td></tr></table>
+<div class="small" style="margin-top:6px"><b>경계 사례</b>: ① 두 단계 문항인데 1위가 원 규정도 정답 규정도 아닌 같은 기관 규정 → P2(또는 순위 없음이면 M1). ② 1위가 다른 기관인데 정답 순위도 '없음' → O1(순서가 앞). ③ 1위 청크가 답을 일부만 담음(예: 기한은 있으나 질문이 묻는 예외가 없음) → 실패 아님이 아니라 해당 실패 유형. 헷갈리면 고른 뒤 메모에 이유를 적어 주세요.</div>
+</div>
+<div class="bar"><button onclick="go(-1)">◀ 이전</button><span id="pos"></span><button onclick="go(1)">다음 ▶</button>
+<span id="prog" class="small"></span><button onclick="download()">결과 내려받기(JSON)</button></div>
+<div id="main"></div>
+<p class="small">진행 내용은 이 브라우저에 자동 저장됩니다. 다 고르면 '결과 내려받기'를 눌러 파일을 저에게 알려 주세요. 키보드 ←/→로 이동.</p>
+<script>
+const S=__ITEMS__,TAG="__TAG__",KEY="p9fc-"+TAG,C=__CATS__,ORDER=["NF","V1","D1","O1","P1","P2","M1","OK"];
+let R={},i=0;try{R=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
+const esc=s=>(s||"").replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(R))}catch(e){}};
+function put(k,v){R[S[i].q]={...(R[S[i].q]||{}),[k]:v};save();render()}
+function go(d){i=Math.max(0,Math.min(S.length-1,i+d));render()}
+function render(){const s=S[i],r=R[s.q]||{};
+ document.getElementById('pos').textContent=`${i+1} / ${S.length}`;
+ document.getElementById('prog').textContent=`고름 ${S.filter(x=>R[x.q]&&R[x.q].cat).length}/${S.length}`;
+ const lab=c=>c==="OK"?"OK 정답이 1위":c+" "+(C[c]||"");
+ document.getElementById('main').innerHTML=`<div class="card">
+ <div class="k">문항 ${esc(s.q)} · 유형 ${esc(s.qtype)}${s.qtype==='twohop'?' (두 단계: 원 규정이 맡긴 내용을 물음)':''}</div>
+ <div class="q">${esc(s.question)}</div>
+ <div class="k">참고 답</div><div>${esc(s.answer)}</div>
+ <div class="k">정답 청크 순위</div><div><b>${s.rank==null?'<span class="warn">없음(상위 10 밖)</span>':s.rank+'위'}</b></div>
+ <div class="k">정답 문서</div><div>${esc(s.gold_doc)}</div>
+ ${s.src_doc?`<div class="k">맡기는 쪽 원 규정(두 단계 문항)</div><div>${esc(s.src_doc)}</div>`:''}
+ <div class="k">정답 근거(노란 칸)</div><div class="ev">${esc(s.evidence)}</div>
+ <div class="k">1위 문서</div><div><b>${esc(s.top1_doc)}</b></div>
+ <div class="small">문서 ID 대조: 1위 문서는 정답 문서와 <b>${s.same_gold?'같은 문서':'다른 문서'}</b>${s.src_doc?` · 맡기는 쪽 원 규정과 <b>${s.same_src?'같은 문서':'다른 문서'}</b>`:''}</div>
+ <div class="k">1위 청크(파란 칸)</div><div class="t1">${esc(s.top1_text)}</div>
+ <details><summary class="small">상위 5 문서 보기</summary><ol>${s.top5.map(d=>`<li>${esc(d)}</li>`).join('')}</ol></details>
+ <div class="k">유형 고르기(위에서부터 처음 맞는 것)</div>
+ <div>${ORDER.map(c=>`<button class="${r.cat===c?'on':''}" onclick="put('cat','${c}')">${esc(lab(c))}</button>`).join('')}</div>
+ <textarea rows="2" placeholder="메모(헷갈린 이유 등)" oninput="R[S[i].q]={...(R[S[i].q]||{}),memo:this.value};save()">${esc(r.memo||'')}</textarea></div>`}
+document.addEventListener('keydown',e=>{if(e.target.tagName==="TEXTAREA")return;if(e.key==="ArrowRight")go(1);else if(e.key==="ArrowLeft")go(-1)});
+function download(){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify({tag:TAG,results:R},null,1)],{type:"application/json"}));a.download=`p9_failure_check_${TAG}.json`;a.click()}
+render();</script></body></html>

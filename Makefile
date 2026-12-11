@@ -13,7 +13,7 @@ OLLAMA ?= docker exec ollama ollama
 export PYTHONPATH := src
 export VERDICT DECIDER REASON   # 따옴표가 든 값도 그대로 전달
 
-.PHONY: corpus-v2 evalset-v1 evalset-v2 proposal-check install install-locked doctor test smoke corpus index eval demo compare ci db-up db-down ollama-pull ollama-check gpu phase-status phase-check plan-render gate-review gate-decide test-allow test-revoke verify-status install-hooks issues issues-render checkpoint checkpoint-status requests requests-render
+.PHONY: corpus-v2 evalset-v1 evalset-v2 evalset-v3 proposal-check install install-locked doctor test smoke corpus index eval demo compare ci db-up db-down ollama-pull ollama-check gpu phase-status phase-check plan-render gate-review gate-decide test-allow test-revoke verify-status install-hooks issues issues-render checkpoint checkpoint-status requests requests-render
 
 install:            ## .venv 생성 + 의존성 설치(EXTRAS 기본 pdf,hwp,dev. P620 측정용은 EXTRAS=pdf,hwp,dev,ml,db,llm)
 	@# uv가 있으면 uv로(맥북·P620 공통). 없으면 python3 -m venv. 실패하면 반쪽 .venv를 지운다(I-021).
@@ -96,6 +96,9 @@ corpus-v2:          ## 재현(v2): 코퍼스 v2f 250문서 원문(약 50MB)을 �
 
 evalset-v2:         ## 재현(v2): 원문을 가린 공개 평가셋 + 색인(9c6962076c81) → 평가셋 복원, 해시 대조(불일치 시 exit 1)
 	PYTHONPATH=src $(PY) scripts/evalset_v2_public.py restore
+
+evalset-v3:         ## 재현(v3): 원문을 가린 공개 평가셋 v3 + 색인(9c6962076c81) → 평가셋 복원, 해시 대조(불일치 시 exit 1)
+	PYTHONPATH=src $(PY) scripts/evalset_v3_public.py restore
 
 evalset-v1:         ## 재현(v1): 원문을 가린 공개 평가셋 v1·사람 질문 초본 + 색인(bcd0c8bef0a3) → 원래 경로에 복원, 잠금 해시 대조(불일치 시 exit 1)
 	PYTHONPATH=src $(PY) scripts/evalset_v1_public.py restore

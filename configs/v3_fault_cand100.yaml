@@ -1,0 +1,6 @@
+# P11 결함 주입 ①(나쁜 설정): E5-org-v3에서 벡터·BM25 후보만 100으로. P9 격자에서 문항 단위로 나빠짐이 확인된 설정.
+extends: exp_v3_e5_org.yaml
+name: E5-org-v3-fault-cand100
+retrieval:
+  vector: {candidates: 100}
+  bm25: {candidates: 100}

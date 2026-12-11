@@ -7,7 +7,7 @@
 - require_test_split: test split 실행 허가 여부를 확인한다(runner가 호출).
 - review: 다음 게이트 판정 자료(성공 기준별 측정값·충족 여부)와 사람에게 물을 질문 한 줄을 만든다.
 - decide: 사람의 답(통과/보류/실패)을 게이트 기록에 남기고, 통과면 Phase를 넘긴 뒤 PLAN.md 생성과 검사까지 한다.
-- allow-test: 버전의 마지막 Phase(P4, P8)에서 사람의 승인을 받아 test split 실행을 허가한다.
+- allow-test: 버전의 마지막 Phase(P4, P8, P12)에서 사람의 승인을 받아 test split 실행을 허가한다.
 - revoke-test: test를 1회 돌린 뒤 허가를 끈다(승인 기록은 history로). 프로젝트 종료 통과 때도 자동으로 끈다.
 - 재개: '프로젝트 종료' 뒤 다음 Phase 진입 통과는 reopens로 종료 기록을 가리키고, 이전 버전의 test 허가를 거둔다.
 - verify-status / commit-guard: 단위 작업별 독립 검증 강제(ragkit.verify 참고).
@@ -33,8 +33,9 @@ ROOT = Path(__file__).resolve().parents[2]
 STATE_PATH = ROOT / "plan" / "state.json"
 PLAN_MD_PATH = ROOT / "plan" / "PLAN.md"
 EVIDENCE_DIR = ROOT / "plan" / "evidence"
-PHASE_ORDER = ["P0", "P1", "P2", "P3", "P4", "P5", "P6", "P7", "P8"]   # v1: P0~P4, v2: P5~P8
-TEST_PHASES = ("P4", "P8")   # 버전마다 마지막 Phase에서만 test split을 허가한다
+PHASE_ORDER = ["P0", "P1", "P2", "P3", "P4", "P5", "P6", "P7", "P8",
+               "P9", "P10", "P11", "P12"]   # v1: P0~P4, v2: P5~P8, v3: P9~P12
+TEST_PHASES = ("P4", "P8", "P12")   # 버전마다 마지막 Phase에서만 test split을 허가한다
 VERDICTS = ("통과", "보류", "실패")
 
 
@@ -157,6 +158,9 @@ def decide(state: dict, verdict: str, decider: str, evidence: dict | None,
             if old:
                 ts.setdefault("history", []).append({"phase": closed["phase"], **old})
             ts.update({"allowed": False, "approved_by": "", "approved_at": ""})
+    if verdict == "통과" and nxt and not closed and state["current_phase"] in TEST_PHASES and new["test_split"].get("allowed"):
+        # 버전 마지막 Phase에서 종료 기록 없이 다음 버전으로 넘어갈 때도 test 허가는 넘기지 않는다
+        new = revoke_test(new, f"다음 버전 진입({decider})", today)
     if verdict == "통과" and not nxt and new["test_split"].get("allowed"):
         # 프로젝트 종료: test는 이미 1회 돌렸으므로 허가를 끈다(승인 기록은 history로)
         new = revoke_test(new, f"프로젝트 종료 판정({decider})", today)
@@ -246,7 +250,9 @@ def check(state: dict) -> list[str]:
             problems.append(f"criteria.{ph}.{floor}가 {mn}보다 크거나 같음")
     ts = state.get("test_split", {})
     if ts.get("allowed") and cur in ids and cur not in TEST_PHASES:
-        where = "P4 이전" if PHASE_ORDER.index(cur) < PHASE_ORDER.index("P4") else "v2 진행 중(P8 이전)"
+        i = PHASE_ORDER.index(cur)
+        end = next(t for t in TEST_PHASES if PHASE_ORDER.index(t) > i)
+        where = "P4 이전" if end == "P4" else f"{'v2' if end == 'P8' else 'v3'} 진행 중({end} 이전)"
         problems.append(f"test_split.allowed가 true인데 current_phase가 {where}임")
     # 재개: 종료 기록 뒤의 다음 Phase 진입 '통과'에는 어떤 종료를 다시 여는지(reopens)가 있어야 한다
     for cg in [g for g in state["gates"] if g.get("gate") == CLOSING_GATE and g.get("verdict") == "통과"]:
@@ -267,7 +273,7 @@ def require_test_split(state: dict | None = None) -> None:
         raise PlanError(f"test split 실행이 허가되지 않음(plan/state.json test_split.allowed=false). {ts.get('requires', '')}")
 
 
-HOLDOUT_PHASES = ("P8",)
+HOLDOUT_PHASES = ("P8", "P12")  # P12: holdout v3 설정마다 1회(P-032)
 
 
 def require_holdout(config_name: str, out_root: Path, state: dict | None = None) -> None:
@@ -338,6 +344,8 @@ def render_markdown(state: dict) -> str:
     ]
     if (v2 := state.get("source_doc_v2")):
         out.append(f"> v2 플랜 문서(P5~P8): [{v2['title']}]({v2['url']}) (rev {v2['synced_rev']}, 동기화 {v2['synced_at']})")
+    if (v3 := state.get("source_doc_v3")):
+        out.append(f"> v3 플랜 문서(P9~P12): [{v3['title']}]({v3['url']}) (rev {v3['synced_rev']}, 동기화 {v3['synced_at']})")
     out += [
         "",
         f"**현재 Phase: {state['current_phase']}** · test split 실행 허가: {'예' if state['test_split']['allowed'] else '아니오'}",

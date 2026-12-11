@@ -27,7 +27,14 @@ data/v2/work/
 # 변경 감지 예약 실행 결과(P620, 커밋 안 함, P-007)
 data/v2/change_log/
 data/evalset/evalset_v2.restored.jsonl
+data/evalset/evalset_v3.restored.jsonl
 
 # 평가셋 v1·사람 질문 초본 원본(규정 원문 포함, I-073): 공개본(*.public.jsonl)에서 make evalset-v1로 복원
 data/evalset/evalset_v1.jsonl
 data/evalset/human_v0.jsonl
+.gstack/
+
+# v3 회귀 감시 상태·보고(P9)
+data/v3/watch/
+# v3 작업 폴더(원문 발췌 포함, 커밋 금지)
+data/v3/work/

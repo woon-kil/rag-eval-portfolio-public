@@ -1,0 +1,30 @@
+{
+ "phase": "P9",
+ "collected_at": "2026-12-07 18:30",
+ "items": [
+  {
+   "criterion": "격자 탐색 결과 기록(여지 있는 후보 유무와 사람의 방향 결정)",
+   "measured": "격자 8개(손잡이 하나씩 7 + 조합 1) dev 결과 기록, 여지 있는 후보 없음(최대 MRR@10 +0.0125, 하한 < 0) → 사람이 P-022로 방향 결정(회귀 감시·지연 예산)",
+   "met": true,
+   "source": "plan/evidence/P9_grid.md·P9_grid.json, P-022, V223~V227"
+  },
+  {
+   "criterion": "무인 실행 3회 연속 사람 개입 없이 완료",
+   "measured": "P620 cron 03:37 무인 실행 3회 연속 정상 완료: 12-05(커밋 e976bfc, v2 dev 113, ok), 12-06(8d7bebf, v3 dev 167, ok, p95 439.8ms), 12-07(e8c34af, v3 dev 167, ok, p95 439.9ms). 세 번 모두 Mattermost 보냄(200), 실행 중 사람 개입 없음",
+   "met": true,
+   "source": "P620 data/v3/watch/reports/2026-12-0{5,6,7}T0337*.json·cron.log, V250"
+  },
+  {
+   "criterion": "다른 프로젝트가 GPU를 쓰면 실행을 미루는 것을 결함 주입으로 확인",
+   "measured": "결함 주입: 테스트 test_run_once_defers_when_gpu_busy(바쁨이면 평가 안 하고 deferred, 확인 커밋도 안 남김). 실제로도 12-04 우리 데모 생성 모델이 GPU에 올라 있을 때와 cron 같은 최소 환경에서 요청 2건이 있을 때 각각 deferred(종료 코드 3)",
+   "met": true,
+   "source": "tests/test_watch.py, V228·V230·V231"
+  },
+  {
+   "criterion": "실패 분류가 사람 표본 30건과 80% 이상 일치",
+   "measured": "사람 30건 판정 대비 자동 분류 일치 24/30 = 80.0%(문구 그대로 충족). 다만 Claude에게 물어본 4건 빼면 20/26 = 76.9%, 처음 판단 기준 22/30 = 73.3%. 어긋난 6건은 문서 ID로 다시 대조하니 모두 자동 분류가 규칙대로 맞음(두 단계 문항의 비슷한 문서 이름 혼동 5건) → 화면 문제로 보고 문서 ID 대조 표시로 고침(I-090). 사람이 '실패 아님'으로 본 문항 0",
+   "met": true,
+   "source": "plan/evidence/P9_failure_check.json, P9_failures.json, V233~V235"
+  }
+ ]
+}

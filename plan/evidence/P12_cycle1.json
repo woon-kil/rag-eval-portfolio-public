@@ -1,0 +1,51 @@
+{
+ "cycle": 1,
+ "fault": "cand100",
+ "baseline_dir": "results/d4f4635d3d40_dev",
+ "budget_ms": 500,
+ "started": "2026-12-08T09:27:47",
+ "cases": {
+  "run": {
+   "result_dir": "f3779012f09a_dev",
+   "status": "regression",
+   "lost_hit5": [
+    "h004",
+    "s149",
+    "s190"
+   ],
+   "other_org_new": 0,
+   "certain_drops": [],
+   "rr10_changed": 3,
+   "latency": {
+    "p95_ms": 440.3,
+    "budget_ms": 500,
+    "over": false,
+    "breach": false
+   }
+  }
+ },
+ "caught": true,
+ "night": {
+  "run_at": "2026-12-08 03:37",
+  "commit": "e34456e9f56a",
+  "commit_change_type": "기록만(plan/ 플랜 기록, P-030)",
+  "verdict": "ok",
+  "dev_recall5": 0.976,
+  "mrr10": 0.8586,
+  "counted": true,
+  "doc_change": {
+   "detected": "2026-12-07",
+   "what": "(공간정보품질관리원) 계약사무처리규정 새 판 시행 2026. 6. 25. 일부개정",
+   "checked_against": "law.go.kr schlPubRulInfoP.do 새·옛 판 페이지 직접 조회(감지 코드와 별개)",
+   "result": "맞음(사람 확인 2026-12-08 09:50, Chrome에서 새 판 '[시행 2026.6.25.] 일부개정' 직접 봄)",
+   "alert_label_defect": "I-096 해결",
+   "why_late": "11-29 연혁 수집·11-30 감지 때 법제처 최신판은 2025. 2. 20. 판(감지 0건). 11-30~12-07 사이에 2026. 6. 25. 판이 법제처에 새로 올라옴 → 시행일보다 게시가 늦음. 정확한 게시일은 미확인"
+  }
+ },
+ "demo": {
+  "restarted_for": "560a5b2",
+  "ask_ok": true,
+  "restart_needed_after": false,
+  "model_unloaded": true
+ }
+}

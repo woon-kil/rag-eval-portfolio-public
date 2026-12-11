@@ -1,0 +1,105 @@
+{
+ "baseline_dir": "results/d4f4635d3d40_dev",
+ "budget_ms": 500,
+ "cases": {
+  "same_1": {
+   "result_dir": "e23d7a2edea8_dev",
+   "status": "ok",
+   "lost_hit5": [],
+   "other_org_new": 0,
+   "certain_drops": [],
+   "rr10_changed": 0,
+   "latency": {
+    "p95_ms": 441.7,
+    "budget_ms": 500,
+    "over": false,
+    "breach": false
+   }
+  },
+  "same_2_and_revert": {
+   "result_dir": "e23d7a2edea8_dev",
+   "status": "ok",
+   "lost_hit5": [],
+   "other_org_new": 0,
+   "certain_drops": [],
+   "rr10_changed": 0,
+   "latency": {
+    "p95_ms": 444.4,
+    "budget_ms": 500,
+    "over": false,
+    "breach": false
+   }
+  },
+  "fault1_bad_config_cand100": {
+   "result_dir": "fe7ade130b1b_dev",
+   "status": "regression",
+   "lost_hit5": [
+    "h004",
+    "s149",
+    "s190"
+   ],
+   "other_org_new": 0,
+   "certain_drops": [],
+   "rr10_changed": 3,
+   "latency": {
+    "p95_ms": 447.7,
+    "budget_ms": 500,
+    "over": false,
+    "breach": false
+   }
+  },
+  "fault2_org_filter_off": {
+   "result_dir": "601fa8d11f54_dev",
+   "status": "regression",
+   "lost_hit5": [
+    "h004",
+    "s023",
+    "s210"
+   ],
+   "other_org_new": 77,
+   "certain_drops": [],
+   "rr10_changed": 16,
+   "latency": {
+    "p95_ms": 511.1,
+    "budget_ms": 500,
+    "over": true,
+    "breach": false
+   }
+  },
+  "fault3_latency_run1": {
+   "result_dir": "adc30667dc85_dev",
+   "status": "ok",
+   "lost_hit5": [],
+   "other_org_new": 0,
+   "certain_drops": [],
+   "rr10_changed": 0,
+   "latency": {
+    "p95_ms": 600.2,
+    "budget_ms": 500,
+    "over": true,
+    "breach": false
+   }
+  },
+  "fault3_latency_run2": {
+   "result_dir": "adc30667dc85_dev",
+   "status": "regression",
+   "lost_hit5": [],
+   "other_org_new": 0,
+   "certain_drops": [],
+   "rr10_changed": 0,
+   "latency": {
+    "p95_ms": 595.4,
+    "budget_ms": 500,
+    "over": true,
+    "breach": true
+   }
+  }
+ },
+ "pass": {
+  "no_false_alarm_twice": true,
+  "catch_bad_config": true,
+  "catch_org_filter_off": true,
+  "catch_latency_on_second": true,
+  "revert_returns_to_baseline": true
+ }
+}

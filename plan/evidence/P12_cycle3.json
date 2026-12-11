@@ -1,0 +1,50 @@
+{
+ "cycle": 3,
+ "fault": "slow",
+ "baseline_dir": "results/d4f4635d3d40_dev",
+ "budget_ms": 500,
+ "started": "2026-12-10T10:00:32",
+ "cases": {
+  "run1": {
+   "result_dir": "6b36c0b20728_dev",
+   "status": "ok",
+   "lost_hit5": [],
+   "other_org_new": 0,
+   "certain_drops": [],
+   "rr10_changed": 0,
+   "latency": {
+    "p95_ms": 593.1,
+    "budget_ms": 500,
+    "over": true,
+    "breach": false
+   }
+  },
+  "run2": {
+   "result_dir": "6b36c0b20728_dev",
+   "status": "regression",
+   "lost_hit5": [],
+   "other_org_new": 0,
+   "certain_drops": [],
+   "rr10_changed": 0,
+   "latency": {
+    "p95_ms": 595.2,
+    "budget_ms": 500,
+    "over": true,
+    "breach": true
+   }
+  }
+ },
+ "caught": true,
+ "night": {
+  "run_at": "2026-12-10 03:37",
+  "commit": "01c039d8f6de",
+  "since": "403e8e91cabe",
+  "commit_change_type": "기록만(plan/ 2주기 기록)",
+  "verdict": "ok",
+  "dev_recall5": 0.976,
+  "mrr10": 0.8586,
+  "counted": true,
+  "doc_change": null
+ },
+ "note": "검색마다 0.15초를 더하자 첫 평가는 한도 초과 1회(경보 아님), 두 번째 연속 초과에서 지연 경보. 순위는 그대로(rr10_changed 0)라 지연 규칙만으로 잡힘"
+}

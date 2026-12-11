@@ -44,7 +44,7 @@ METHODS = {
     "회귀 테스트": "기존 테스트 재실행. 이것만으로는 검증으로 인정하지 않음",
 }
 VERDICTS = ("통과", "수정 후 통과", "실패")
-NON_UNIT_RE = re.compile(r"^\[P\d\] (verify|gate)\b")
+NON_UNIT_RE = re.compile(r"^\[P\d+\] (verify|gate)\b")   # I-091: P10 이상도
 
 
 def is_unit(subject: str) -> bool:

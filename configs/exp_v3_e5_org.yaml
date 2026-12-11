@@ -1,0 +1,9 @@
+# v3 회귀 감시(P10 감시 전환): E5-org와 검색 설정이 같고 평가셋만 v3(v2 267 + 새 82, 잠금 a9557a35).
+# dev = v2 dev + 새 dev 54. holdout v3(새 28)는 P12에서 한 번만.
+extends: exp_v2f_e5_org.yaml
+name: E5-org-v3
+notes: E5-org + 평가셋 v3
+evalset:
+  path: data/v3/work/evalset/evalset_v3.jsonl
+  lock: data/evalset/evalset_v3.lock.json
+  version: evalset-v3

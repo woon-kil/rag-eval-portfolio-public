@@ -192,24 +192,51 @@ def test_test_split_only_in_version_final_phase(live):
     assert any("v2 진행 중" in p for p in check(bad))
     s8 = _advance(s, "P8")
     assert check(allow_test(s8, "사용자")) == []
+    s10 = _advance(s, "P10")
+    bad = copy.deepcopy(s10)
+    bad["test_split"]["allowed"] = True
+    assert any("v3 진행 중" in p for p in check(bad))
+    assert check(allow_test(_advance(s10, "P12"), "사용자")) == []
 
 
 def test_final_gate_records_project_close(live):
-    # 마지막 Phase(P8)의 종료 판정을 기록할 수 있어야 한다(I-064). v1 종료(P4)는 P8 종료로 세지 않는다.
+    # 마지막 Phase(P12)의 종료 판정을 기록할 수 있어야 한다(I-064). 앞 버전 종료(P4)는 P12 종료로 세지 않는다.
     from ragkit.plan import CLOSING_GATE, closing_gate
-    s = _advance(_v1_closed(live), "P8")
-    assert s["current_phase"] == "P8" and closing_gate(s) is None
+    s = _advance(_v1_closed(live), "P12")
+    assert s["current_phase"] == "P12" and closing_gate(s) is None
     assert "다음 게이트: 없음(마지막 Phase)" in status_text(s)
     ev = _full_evidence(s)
     held = decide(s, "보류", "사람(테스트)", ev, reason="더 볼 것", today="2026-12-20")
     assert closing_gate(held) is None and held["gates"][-1]["gate"] == CLOSING_GATE
     done = decide(s, "통과", "사람(테스트)", ev, today="2026-12-20")
     g = done["gates"][-1]
-    assert g["gate"] == CLOSING_GATE and g["phase"] == "P8" and done["current_phase"] == "P8"
+    assert g["gate"] == CLOSING_GATE and g["phase"] == "P12" and done["current_phase"] == "P12"
     assert check(done) == []
     assert "프로젝트 종료 판정 통과" in status_text(done)
     with pytest.raises(PlanError):
         decide(done, "통과", "사람(테스트)", ev, today="2026-12-20")
+
+
+def test_p8_close_then_p9_reopens(live):
+    # v2 종료(P8 '프로젝트 종료') 뒤 P9 진입은 재개로 기록된다(v3, R-170)
+    from ragkit.plan import CLOSING_GATE
+    s = _advance(_v1_closed(live), "P8")
+    s["gates"].append({"gate": CLOSING_GATE, "phase": "P8", "date": "2026-12-03", "verdict": "통과",
+                       "decider": "사람(테스트)", "evidence": ["P8 기준 충족"]})   # v2 종료 기록(실제 상태와 같은 모양)
+    assert check(s) == []
+    s9 = decide(s, "통과", "사람(테스트)", _full_evidence(s), today="2026-12-04")
+    g = s9["gates"][-1]
+    assert s9["current_phase"] == "P9" and g["gate"] == "P9 진입" and g["reopens"].startswith("프로젝트 종료 (P8")
+    assert s9["test_split"]["allowed"] is False and check(s9) == []
+
+
+def test_leaving_version_end_revokes_test(live):
+    # 버전 마지막 Phase(P8)에서 허가된 test가 다음 버전(P9)으로 넘어가지 않는다
+    s8 = allow_test(_advance(_v1_closed(live), "P8"), "사용자(승인)", today="2026-12-03")
+    s9 = decide(s8, "통과", "사람(테스트)", _full_evidence(s8), today="2026-12-03")
+    assert s9["current_phase"] == "P9" and s9["test_split"]["allowed"] is False
+    assert s9["test_split"]["history"][-1]["revoked_by"].startswith("다음 버전 진입")
+    assert check(s9) == []
 
 
 def test_revoke_test_moves_approval_to_history(live):
@@ -231,7 +258,7 @@ def test_revoke_test_moves_approval_to_history(live):
 def test_closing_gate_revokes_test(live):
     # 프로젝트 종료 '통과'를 기록하면 test 허가가 자동으로 꺼진다. 보류는 그대로 둔다
     from ragkit.plan import require_test_split
-    s8 = allow_test(_advance(_v1_closed(live), "P8"), "사용자(승인)", today="2026-12-03")
+    s8 = allow_test(_advance(_v1_closed(live), "P12"), "사용자(승인)", today="2026-12-03")
     ev = _full_evidence(s8)
     held = decide(s8, "보류", "사람(테스트)", ev, reason="더 볼 것", today="2026-12-20")
     assert held["test_split"]["allowed"] is True
@@ -241,3 +268,16 @@ def test_closing_gate_revokes_test(live):
     with pytest.raises(PlanError):
         require_test_split(done)
     assert check(done) == []
+
+
+def test_holdout_allowed_in_p12_once_per_config(tmp_path):   # P-032
+    import json as _j
+    from ragkit.plan import require_holdout, PlanError
+    require_holdout("E5-org-v3", tmp_path, {"current_phase": "P12"})          # 아직 없음 → 허용
+    d = tmp_path / "x_holdout"; d.mkdir(); (d / "summary.json").write_text(_j.dumps({"name": "E5-org-v3"}))
+    import pytest as _p
+    with _p.raises(PlanError):
+        require_holdout("E5-org-v3", tmp_path, {"current_phase": "P12"})      # 같은 설정 두 번째 → 거부
+    require_holdout("E5-org-v3-fault-cand100", tmp_path, {"current_phase": "P12"})   # 다른 설정 → 허용
+    with _p.raises(PlanError):
+        require_holdout("E5-org-v3", tmp_path / "none", {"current_phase": "P11"})  # 다른 Phase → 거부

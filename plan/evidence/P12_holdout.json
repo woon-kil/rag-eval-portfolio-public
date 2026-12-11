@@ -1,0 +1,35 @@
+{
+ "decision": "P-032 A(사람 2026-12-11)",
+ "rule_fixed_before": "성공 = 나쁜 설정(E5-org-v3-fault-cand100)이 감시 판정 규칙 그대로 regression. 기준 설정 수치는 보고만",
+ "baseline": {
+  "config": "E5-org-v3",
+  "result": "results/1325287ca15b_holdout",
+  "n_answerable": 66,
+  "recall5": 0.9394,
+  "ci95": [
+   0.8788,
+   0.9848
+  ],
+  "mrr10": 0.8324,
+  "p95_ms": 440.7
+ },
+ "fault": {
+  "config": "E5-org-v3-fault-cand100",
+  "result": "results/f3779012f09a_holdout",
+  "recall5": 0.9394,
+  "mrr10": 0.8234,
+  "p95_ms": 443.0
+ },
+ "judge": {
+  "verdict": "ok",
+  "lost_hit5": [],
+  "other_org_new": 0,
+  "certain_drops": [],
+  "rr10_changed": 3
+ },
+ "caught": false,
+ "criterion3": "미충족",
+ "why": "cand100은 후보를 줄여 상위 10위 안 순위를 흔듦. dev에선 3문항이 상위 5위 밖으로 밀려 잡혔지만, holdout 66문항에선 상위 5위 밖으로 밀린 문항이 0개(정답 순위가 바뀐 문항 3개, MRR −0.009). 감시의 문항 단위 규칙은 '상위 5위 상실·다른 기관 새로 끼어듦'만 보고 전체 하락은 '확실(상한<0)'일 때만 경보라 못 잡음",
+ "fallback_applied": "플랜 P12 '있는 그대로 보고하고, 판정 규칙을 결과에 맞춰 고치지 않음'",
+ "limits": "설정마다 1회라 holdout에서 같은 설정 2회 비교(헛경보 0)는 확인 안 함"
+}

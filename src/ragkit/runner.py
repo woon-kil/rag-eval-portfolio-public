@@ -90,15 +90,33 @@ def _build_base_retriever(cfg: dict, base_dir: Path, device: str | None = None) 
     raise NotImplementedError(f"retrieval.backend '{backend}'는 구현되지 않음")
 
 
+def latency_summary(ms: list[float], warmup: int = 1) -> dict:
+    """검색+리랭크 시간 요약. 첫 문항(모델 첫 실행)은 p50·p95에서 뺀다. 측정 환경의 GPU 경합에 따라 변한다."""
+    import numpy as np
+    body = ms[warmup:] if len(ms) > warmup else ms
+    if not body:
+        return {"n": 0}
+    a = np.array(body)
+    return {"n": len(body), "warmup_excluded": min(warmup, len(ms)), "p50_ms": round(float(np.percentile(a, 50)), 1),
+            "p95_ms": round(float(np.percentile(a, 95)), 1), "max_ms": round(float(a.max()), 1),
+            "first_ms": round(ms[0], 1) if ms else None}
+
+
 def evaluate_retrieval(items: list[EvalItem], retriever: Retriever, k: int, threshold: float,
-                       org_of_doc: dict[str, str] | None = None) -> list[dict]:
+                       org_of_doc: dict[str, str] | None = None, latencies: list | None = None) -> list[dict]:
+    """latencies를 넘기면 문항마다 검색+리랭크 시간(ms)을 덧붙인다(P11 지연 감시). 결과 행에는 넣지 않아
+    retrieval.jsonl은 같은 코드·설정이면 바이트 단위로 그대로다."""
+    import time
     from .orgs import norm_org
     org_of_doc = org_of_doc or {}
     records = []
     for item in items:
         if not item.answerable:
             continue  # 무답 질문은 검색 지표에서 제외하고 생성 단계의 거절률로 본다
+        t0 = time.perf_counter()
         results = search_excluding(retriever, item.question, k, item.exclude_docs)
+        if latencies is not None:
+            latencies.append((time.perf_counter() - t0) * 1000)
         rank = first_hit_rank(results, item.doc_id, item.evidence, threshold, answer=item.answer)
         records.append({
             "q_id": item.q_id,
@@ -200,7 +218,8 @@ def run(config_path: str | Path, split: str, out_root: str | Path = "results") -
     retriever = build_retriever(cfg, base_dir)
     k = cfg["retrieval"].get("top_k", 10)
     threshold = cfg["evalset"].get("hit_threshold", 90.0)
-    records = evaluate_retrieval(items, retriever, k, threshold, corpus_org_map(cfg, base_dir))
+    lat: list[float] = []
+    records = evaluate_retrieval(items, retriever, k, threshold, corpus_org_map(cfg, base_dir), latencies=lat)
 
     qvec = getattr(retriever, "query_vectors", {})
     for r, item in zip(records, [i for i in items if i.answerable]):
@@ -226,6 +245,7 @@ def run(config_path: str | Path, split: str, out_root: str | Path = "results") -
         "config": cfg,
     }
     (out_dir / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
+    (out_dir / "latency.json").write_text(json.dumps(latency_summary(lat), ensure_ascii=False, indent=1), encoding="utf-8")
     m = summary["metrics"]
     if m.get("n"):
         print(f"{cfg.get('name')} [{split}] n={m['n']} Recall@5={m['hit@5']['mean']} "

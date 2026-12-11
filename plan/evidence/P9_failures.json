@@ -1,0 +1,1053 @@
+{
+ "run": "results/665d5ffb4821_dev",
+ "rules": "src/ragkit/failcls.py (2026-12-05 고정)",
+ "n": 113,
+ "counts": {
+  "OK": 83,
+  "P1": 23,
+  "M1": 2,
+  "P2": 3,
+  "D1": 2
+ },
+ "by_qtype": {
+  "fact": {
+   "OK": 32,
+   "P1": 8,
+   "P2": 1
+  },
+  "revision": {
+   "OK": 14,
+   "P1": 2
+  },
+  "table": {
+   "OK": 17,
+   "P1": 9,
+   "M1": 2
+  },
+  "twohop": {
+   "OK": 20,
+   "D1": 2,
+   "P2": 2,
+   "P1": 4
+  }
+ },
+ "rows": [
+  {
+   "q_id": "h003",
+   "qtype": "table",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000153323-162157267",
+   "top1_doc": "lawgo-2200000153323-162157267",
+   "group": "g075"
+  },
+  {
+   "q_id": "h004",
+   "qtype": "table",
+   "rank": 5,
+   "cat": "P1",
+   "gold_doc": "lawgo-2200000153323-162157267",
+   "top1_doc": "lawgo-2200000153323-162157267",
+   "group": "g075"
+  },
+  {
+   "q_id": "h005",
+   "qtype": "table",
+   "rank": 2,
+   "cat": "P1",
+   "gold_doc": "lawgo-2200000153325-162157409",
+   "top1_doc": "lawgo-2200000153325-162157409",
+   "group": "g076"
+  },
+  {
+   "q_id": "h009",
+   "qtype": "table",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000140245-149601769",
+   "top1_doc": "lawgo-2200000140245-149601769",
+   "group": "g050"
+  },
+  {
+   "q_id": "h010",
+   "qtype": "table",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000140245-149601769",
+   "top1_doc": "lawgo-2200000140245-149601769",
+   "group": "g050"
+  },
+  {
+   "q_id": "h011",
+   "qtype": "table",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000160315-169355075",
+   "top1_doc": "lawgo-2200000160315-169355075",
+   "group": "g087"
+  },
+  {
+   "q_id": "h012",
+   "qtype": "table",
+   "rank": null,
+   "cat": "M1",
+   "gold_doc": "lawgo-2200000161031-170778161",
+   "top1_doc": "lawgo-2200000161009-170778151",
+   "group": "g090"
+  },
+  {
+   "q_id": "h013",
+   "qtype": "table",
+   "rank": null,
+   "cat": "M1",
+   "gold_doc": "lawgo-2200000150265-158542137",
+   "top1_doc": "lawgo-2200000150265-158542137",
+   "group": "g013"
+  },
+  {
+   "q_id": "h014",
+   "qtype": "table",
+   "rank": 3,
+   "cat": "P1",
+   "gold_doc": "lawgo-2200000160477-169537719",
+   "top1_doc": "lawgo-2200000160477-169537719",
+   "group": "g088"
+  },
+  {
+   "q_id": "h016",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000159341-168562967",
+   "top1_doc": "lawgo-2200000159341-168562967",
+   "group": "g085"
+  },
+  {
+   "q_id": "h020",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000150205-158493455",
+   "top1_doc": "lawgo-2200000150205-158493455",
+   "group": "g065"
+  },
+  {
+   "q_id": "h021",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000150265-158542137",
+   "top1_doc": "lawgo-2200000150265-158542137",
+   "group": "g013"
+  },
+  {
+   "q_id": "h024",
+   "qtype": "fact",
+   "rank": 2,
+   "cat": "P1",
+   "gold_doc": "lawgo-2200000090343-130696147",
+   "top1_doc": "lawgo-2200000090343-130696147",
+   "group": "g031"
+  },
+  {
+   "q_id": "h027",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000124863-136883861",
+   "top1_doc": "lawgo-2200000124863-136883861",
+   "group": "g037"
+  },
+  {
+   "q_id": "h033",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000152967-161830771",
+   "top1_doc": "lawgo-2200000152967-161830771",
+   "group": "g017"
+  },
+  {
+   "q_id": "h037",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000124647-169906319",
+   "top1_doc": "lawgo-2200000124647-169906319",
+   "group": "g036"
+  },
+  {
+   "q_id": "h038",
+   "qtype": "fact",
+   "rank": 2,
+   "cat": "P1",
+   "gold_doc": "lawgo-2200000140797-149884465",
+   "top1_doc": "lawgo-2200000140797-149884465",
+   "group": "g004"
+  },
+  {
+   "q_id": "h039",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000136871-145803365",
+   "top1_doc": "lawgo-2200000136871-145803365",
+   "group": "g041"
+  },
+  {
+   "q_id": "h040",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000148721-156431863",
+   "top1_doc": "lawgo-2200000148721-156431863",
+   "group": "g063"
+  },
+  {
+   "q_id": "h041",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000159361-168604907",
+   "top1_doc": "lawgo-2200000159361-168604907",
+   "group": "g086"
+  },
+  {
+   "q_id": "h048",
+   "qtype": "table",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000140245-149601769",
+   "top1_doc": "lawgo-2200000140245-149601769",
+   "group": "g050"
+  },
+  {
+   "q_id": "v001",
+   "qtype": "table",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000159341-168562967",
+   "top1_doc": "lawgo-2200000159341-168562967",
+   "group": "g085"
+  },
+  {
+   "q_id": "v004",
+   "qtype": "fact",
+   "rank": 2,
+   "cat": "P1",
+   "gold_doc": "lawgo-2200000153323-162157267",
+   "top1_doc": "lawgo-2200000153323-162157267",
+   "group": "g075"
+  },
+  {
+   "q_id": "v005",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000153325-162157409",
+   "top1_doc": "lawgo-2200000153325-162157409",
+   "group": "g076"
+  },
+  {
+   "q_id": "v006",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000160477-169537719",
+   "top1_doc": "lawgo-2200000160477-169537719",
+   "group": "g088"
+  },
+  {
+   "q_id": "v010",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000140797-149884465",
+   "top1_doc": "lawgo-2200000140797-149884465",
+   "group": "g004"
+  },
+  {
+   "q_id": "v011",
+   "qtype": "fact",
+   "rank": 2,
+   "cat": "P1",
+   "gold_doc": "lawgo-2200000161031-170778161",
+   "top1_doc": "lawgo-2200000161031-170778161",
+   "group": "g090"
+  },
+  {
+   "q_id": "v012",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000161031-170778161",
+   "top1_doc": "lawgo-2200000161031-170778161",
+   "group": "g090"
+  },
+  {
+   "q_id": "v014",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000140245-149601769",
+   "top1_doc": "lawgo-2200000140245-149601769",
+   "group": "g050"
+  },
+  {
+   "q_id": "v021",
+   "qtype": "table",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000159311-168562877",
+   "top1_doc": "lawgo-2200000159311-168562877",
+   "group": "g084"
+  },
+  {
+   "q_id": "s023",
+   "qtype": "table",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000140797-149884465",
+   "top1_doc": "lawgo-2200000140797-149884465",
+   "group": "g004"
+  },
+  {
+   "q_id": "s032",
+   "qtype": "table",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000153325-162157409",
+   "top1_doc": "lawgo-2200000153325-162157409",
+   "group": "g076"
+  },
+  {
+   "q_id": "s040",
+   "qtype": "table",
+   "rank": 3,
+   "cat": "P1",
+   "gold_doc": "lawgo-2200000158553-167678507",
+   "top1_doc": "lawgo-2200000158553-167678507",
+   "group": "g082"
+  },
+  {
+   "q_id": "s045",
+   "qtype": "table",
+   "rank": 2,
+   "cat": "P1",
+   "gold_doc": "lawgo-2200000160477-169537719",
+   "top1_doc": "lawgo-2200000160477-169537719",
+   "group": "g088"
+  },
+  {
+   "q_id": "s058",
+   "qtype": "table",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000146429-154512083",
+   "top1_doc": "lawgo-2200000146429-154512083",
+   "group": "g059"
+  },
+  {
+   "q_id": "s065",
+   "qtype": "table",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000161031-170778161",
+   "top1_doc": "lawgo-2200000161031-170778161",
+   "group": "g090"
+  },
+  {
+   "q_id": "s069",
+   "qtype": "table",
+   "rank": 2,
+   "cat": "P1",
+   "gold_doc": "lawgo-2200000136871-145803365",
+   "top1_doc": "lawgo-2200000136871-145803365",
+   "group": "g041"
+  },
+  {
+   "q_id": "s074",
+   "qtype": "table",
+   "rank": 5,
+   "cat": "P1",
+   "gold_doc": "lawgo-2200000161235-170958583",
+   "top1_doc": "lawgo-2200000161235-170958583",
+   "group": "g039"
+  },
+  {
+   "q_id": "s081",
+   "qtype": "table",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000153323-162157267",
+   "top1_doc": "lawgo-2200000153323-162157267",
+   "group": "g075"
+  },
+  {
+   "q_id": "s087",
+   "qtype": "table",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000159469-168865499",
+   "top1_doc": "lawgo-2200000159469-168865499",
+   "group": "g016"
+  },
+  {
+   "q_id": "s094",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000159341-168562967",
+   "top1_doc": "lawgo-2200000159341-168562967",
+   "group": "g085"
+  },
+  {
+   "q_id": "s105",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000124647-169906319",
+   "top1_doc": "lawgo-2200000124647-169906319",
+   "group": "g036"
+  },
+  {
+   "q_id": "s108",
+   "qtype": "fact",
+   "rank": 2,
+   "cat": "P2",
+   "gold_doc": "lawgo-2200000159311-168562877",
+   "top1_doc": "lawgo-2200000159365-168628241",
+   "group": "g084"
+  },
+  {
+   "q_id": "s118",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000148721-156431863",
+   "top1_doc": "lawgo-2200000148721-156431863",
+   "group": "g063"
+  },
+  {
+   "q_id": "s123",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000150205-158493455",
+   "top1_doc": "lawgo-2200000150205-158493455",
+   "group": "g065"
+  },
+  {
+   "q_id": "s137",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000140245-149601769",
+   "top1_doc": "lawgo-2200000140245-149601769",
+   "group": "g050"
+  },
+  {
+   "q_id": "s138",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000159361-168604907",
+   "top1_doc": "lawgo-2200000159361-168604907",
+   "group": "g086"
+  },
+  {
+   "q_id": "s149",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000160315-169355075",
+   "top1_doc": "lawgo-2200000160315-169355075",
+   "group": "g087"
+  },
+  {
+   "q_id": "s153",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000090343-130696147",
+   "top1_doc": "lawgo-2200000090343-130696147",
+   "group": "g031"
+  },
+  {
+   "q_id": "s161",
+   "qtype": "fact",
+   "rank": 2,
+   "cat": "P1",
+   "gold_doc": "lawgo-2200000142627-151273705",
+   "top1_doc": "lawgo-2200000142627-151273705",
+   "group": "g006"
+  },
+  {
+   "q_id": "s168",
+   "qtype": "fact",
+   "rank": 2,
+   "cat": "P1",
+   "gold_doc": "lawgo-2200000161217-170958597",
+   "top1_doc": "lawgo-2200000161217-170958597",
+   "group": "g039"
+  },
+  {
+   "q_id": "s172",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000140715-149835045",
+   "top1_doc": "lawgo-2200000140715-149835045",
+   "group": "g053"
+  },
+  {
+   "q_id": "s174",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000124863-136883861",
+   "top1_doc": "lawgo-2200000124863-136883861",
+   "group": "g037"
+  },
+  {
+   "q_id": "s175",
+   "qtype": "fact",
+   "rank": 2,
+   "cat": "P1",
+   "gold_doc": "lawgo-2200000138555-148127831",
+   "top1_doc": "lawgo-2200000138555-148127831",
+   "group": "g044"
+  },
+  {
+   "q_id": "s190",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000139549-149061019",
+   "top1_doc": "lawgo-2200000139549-149061019",
+   "group": "g048"
+  },
+  {
+   "q_id": "s193",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000140413-169903343",
+   "top1_doc": "lawgo-2200000140413-169903343",
+   "group": "g051"
+  },
+  {
+   "q_id": "s206",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000137553-146350807",
+   "top1_doc": "lawgo-2200000137553-146350807",
+   "group": "g042"
+  },
+  {
+   "q_id": "s210",
+   "qtype": "fact",
+   "rank": 4,
+   "cat": "P1",
+   "gold_doc": "lawgo-2200000161031-170778161",
+   "top1_doc": "lawgo-2200000161031-170778161",
+   "group": "g090"
+  },
+  {
+   "q_id": "s217",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000136871-145803365",
+   "top1_doc": "lawgo-2200000136871-145803365",
+   "group": "g041"
+  },
+  {
+   "q_id": "v2s03",
+   "qtype": "table",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000150339-158735205",
+   "top1_doc": "lawgo-2200000150339-158735205",
+   "group": "g067"
+  },
+  {
+   "q_id": "v2s07",
+   "qtype": "table",
+   "rank": 2,
+   "cat": "P1",
+   "gold_doc": "lawgo-2200000092737-138739245",
+   "top1_doc": "lawgo-2200000092737-138739245",
+   "group": "g033"
+  },
+  {
+   "q_id": "v2s13",
+   "qtype": "table",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000153109-162010631",
+   "top1_doc": "lawgo-2200000153109-162010631",
+   "group": "g074"
+  },
+  {
+   "q_id": "v2s15",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000152683-161553097",
+   "top1_doc": "lawgo-2200000152683-161553097",
+   "group": "g071"
+  },
+  {
+   "q_id": "v2s17",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000154769-163704249",
+   "top1_doc": "lawgo-2200000154769-163704249",
+   "group": "g078"
+  },
+  {
+   "q_id": "v2s18",
+   "qtype": "table",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000122967-135398143",
+   "top1_doc": "lawgo-2200000122967-135398143",
+   "group": "g027"
+  },
+  {
+   "q_id": "v2s24",
+   "qtype": "table",
+   "rank": 2,
+   "cat": "P1",
+   "gold_doc": "lawgo-2200000161005-170778013",
+   "top1_doc": "lawgo-2200000161005-170778013",
+   "group": "g023"
+  },
+  {
+   "q_id": "v2s25",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000139477-149010133",
+   "top1_doc": "lawgo-2200000139477-149010133",
+   "group": "g048"
+  },
+  {
+   "q_id": "v2s31",
+   "qtype": "fact",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000153697-162410347",
+   "top1_doc": "lawgo-2200000153697-162410347",
+   "group": "g077"
+  },
+  {
+   "q_id": "v2s32",
+   "qtype": "table",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000159281-168503323",
+   "top1_doc": "lawgo-2200000159281-168503323",
+   "group": "g083"
+  },
+  {
+   "q_id": "W001-1",
+   "qtype": "twohop",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000142627-151273705",
+   "top1_doc": "lawgo-2200000142627-151273705",
+   "group": "g006"
+  },
+  {
+   "q_id": "W002-1",
+   "qtype": "twohop",
+   "rank": 7,
+   "cat": "D1",
+   "gold_doc": "lawgo-2200000150265-158542137",
+   "top1_doc": "lawgo-2200000127639-139764745",
+   "group": "g013"
+  },
+  {
+   "q_id": "W007-1",
+   "qtype": "twohop",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000147069-154816705",
+   "top1_doc": "lawgo-2200000147069-154816705",
+   "group": "g018"
+  },
+  {
+   "q_id": "W017-1",
+   "qtype": "twohop",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000146281-154395281",
+   "top1_doc": "lawgo-2200000146281-154395281",
+   "group": "g017"
+  },
+  {
+   "q_id": "W018-1",
+   "qtype": "twohop",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000152973-161888961",
+   "top1_doc": "lawgo-2200000152973-161888961",
+   "group": "g017"
+  },
+  {
+   "q_id": "W019-1",
+   "qtype": "twohop",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000152967-161830771",
+   "top1_doc": "lawgo-2200000152967-161830771",
+   "group": "g017"
+  },
+  {
+   "q_id": "W020-1",
+   "qtype": "twohop",
+   "rank": 2,
+   "cat": "P2",
+   "gold_doc": "lawgo-2200000159279-168503213",
+   "top1_doc": "lawgo-2200000159281-168503323",
+   "group": "g084"
+  },
+  {
+   "q_id": "W021-1",
+   "qtype": "twohop",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000159279-168503213",
+   "top1_doc": "lawgo-2200000159279-168503213",
+   "group": "g084"
+  },
+  {
+   "q_id": "W022-1",
+   "qtype": "twohop",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000153073-161941403",
+   "top1_doc": "lawgo-2200000153073-161941403",
+   "group": "g084"
+  },
+  {
+   "q_id": "W029-1",
+   "qtype": "twohop",
+   "rank": 3,
+   "cat": "P1",
+   "gold_doc": "lawgo-2200000139549-149061019",
+   "top1_doc": "lawgo-2200000139549-149061019",
+   "group": "g048"
+  },
+  {
+   "q_id": "W030-1",
+   "qtype": "twohop",
+   "rank": 2,
+   "cat": "D1",
+   "gold_doc": "lawgo-2200000139549-149061019",
+   "top1_doc": "lawgo-2200000139477-149010133",
+   "group": "g048"
+  },
+  {
+   "q_id": "W031-1",
+   "qtype": "twohop",
+   "rank": 2,
+   "cat": "P1",
+   "gold_doc": "lawgo-2200000139477-149010133",
+   "top1_doc": "lawgo-2200000139477-149010133",
+   "group": "g048"
+  },
+  {
+   "q_id": "W036-1",
+   "qtype": "twohop",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000140797-149884465",
+   "top1_doc": "lawgo-2200000140797-149884465",
+   "group": "g004"
+  },
+  {
+   "q_id": "W038-1",
+   "qtype": "twohop",
+   "rank": 2,
+   "cat": "P1",
+   "gold_doc": "lawgo-2200000159469-168865499",
+   "top1_doc": "lawgo-2200000159469-168865499",
+   "group": "g016"
+  },
+  {
+   "q_id": "W039-1",
+   "qtype": "twohop",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000146629-168865657",
+   "top1_doc": "lawgo-2200000146629-168865657",
+   "group": "g016"
+  },
+  {
+   "q_id": "W039-2",
+   "qtype": "twohop",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000146629-168865657",
+   "top1_doc": "lawgo-2200000146629-168865657",
+   "group": "g016"
+  },
+  {
+   "q_id": "W040-1",
+   "qtype": "twohop",
+   "rank": 2,
+   "cat": "P1",
+   "gold_doc": "lawgo-2200000152263-161180489",
+   "top1_doc": "lawgo-2200000152263-161180489",
+   "group": "g016"
+  },
+  {
+   "q_id": "W044-1",
+   "qtype": "twohop",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000161005-170778013",
+   "top1_doc": "lawgo-2200000161005-170778013",
+   "group": "g023"
+  },
+  {
+   "q_id": "W044-2",
+   "qtype": "twohop",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000161005-170778013",
+   "top1_doc": "lawgo-2200000161005-170778013",
+   "group": "g023"
+  },
+  {
+   "q_id": "W046-1",
+   "qtype": "twohop",
+   "rank": 2,
+   "cat": "P2",
+   "gold_doc": "lawgo-2200000161027-170778145",
+   "top1_doc": "lawgo-2200000161007-170778015",
+   "group": "g023"
+  },
+  {
+   "q_id": "W047-1",
+   "qtype": "twohop",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000092705-138801545",
+   "top1_doc": "lawgo-2200000092705-138801545",
+   "group": "g039"
+  },
+  {
+   "q_id": "W048-1",
+   "qtype": "twohop",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000161217-170958597",
+   "top1_doc": "lawgo-2200000161217-170958597",
+   "group": "g039"
+  },
+  {
+   "q_id": "W048-2",
+   "qtype": "twohop",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000161217-170958597",
+   "top1_doc": "lawgo-2200000161217-170958597",
+   "group": "g039"
+  },
+  {
+   "q_id": "W049-1",
+   "qtype": "twohop",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000092705-138801545",
+   "top1_doc": "lawgo-2200000092705-138801545",
+   "group": "g039"
+  },
+  {
+   "q_id": "W060-1",
+   "qtype": "twohop",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000122967-135398143",
+   "top1_doc": "lawgo-2200000122967-135398143",
+   "group": "g027"
+  },
+  {
+   "q_id": "W066-1",
+   "qtype": "twohop",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000090519-103988905",
+   "top1_doc": "lawgo-2200000090519-103988905",
+   "group": "g009"
+  },
+  {
+   "q_id": "W068-1",
+   "qtype": "twohop",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000152641-161549209",
+   "top1_doc": "lawgo-2200000152641-161549209",
+   "group": "g070"
+  },
+  {
+   "q_id": "W069-1",
+   "qtype": "twohop",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000152679-161552859",
+   "top1_doc": "lawgo-2200000152679-161552859",
+   "group": "g070"
+  },
+  {
+   "q_id": "R004",
+   "qtype": "revision",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000140413-169903343",
+   "top1_doc": "lawgo-2200000140413-169903343",
+   "group": "g051"
+  },
+  {
+   "q_id": "R007",
+   "qtype": "revision",
+   "rank": 2,
+   "cat": "P1",
+   "gold_doc": "lawgo-2200000152677-161552727",
+   "top1_doc": "lawgo-2200000152677-161552727",
+   "group": "g070"
+  },
+  {
+   "q_id": "R020",
+   "qtype": "revision",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000150207-158493549",
+   "top1_doc": "lawgo-2200000150207-158493549",
+   "group": "g066"
+  },
+  {
+   "q_id": "R023",
+   "qtype": "revision",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000150207-158493549",
+   "top1_doc": "lawgo-2200000150207-158493549",
+   "group": "g066"
+  },
+  {
+   "q_id": "R011",
+   "qtype": "revision",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000161005-170778013",
+   "top1_doc": "lawgo-2200000161005-170778013",
+   "group": "g023"
+  },
+  {
+   "q_id": "R033",
+   "qtype": "revision",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000152683-161553097",
+   "top1_doc": "lawgo-2200000152683-161553097",
+   "group": "g071"
+  },
+  {
+   "q_id": "R036",
+   "qtype": "revision",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000148345-166511003",
+   "top1_doc": "lawgo-2200000148345-166511003",
+   "group": "g062"
+  },
+  {
+   "q_id": "R037",
+   "qtype": "revision",
+   "rank": 3,
+   "cat": "P1",
+   "gold_doc": "lawgo-2200000159365-168628241",
+   "top1_doc": "lawgo-2200000159365-168628241",
+   "group": "g084"
+  },
+  {
+   "q_id": "R038",
+   "qtype": "revision",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000159365-168628241",
+   "top1_doc": "lawgo-2200000159365-168628241",
+   "group": "g084"
+  },
+  {
+   "q_id": "R042",
+   "qtype": "revision",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000161235-170958583",
+   "top1_doc": "lawgo-2200000161235-170958583",
+   "group": "g039"
+  },
+  {
+   "q_id": "R005",
+   "qtype": "revision",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000140413-169903343",
+   "top1_doc": "lawgo-2200000140413-169903343",
+   "group": "g051"
+  },
+  {
+   "q_id": "R009",
+   "qtype": "revision",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000152677-161552727",
+   "top1_doc": "lawgo-2200000152677-161552727",
+   "group": "g070"
+  },
+  {
+   "q_id": "R022",
+   "qtype": "revision",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000150207-158493549",
+   "top1_doc": "lawgo-2200000150207-158493549",
+   "group": "g066"
+  },
+  {
+   "q_id": "R028",
+   "qtype": "revision",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000146629-168865657",
+   "top1_doc": "lawgo-2200000146629-168865657",
+   "group": "g016"
+  },
+  {
+   "q_id": "R032",
+   "qtype": "revision",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000152683-161553097",
+   "top1_doc": "lawgo-2200000152683-161553097",
+   "group": "g071"
+  },
+  {
+   "q_id": "R035",
+   "qtype": "revision",
+   "rank": 1,
+   "cat": "OK",
+   "gold_doc": "lawgo-2200000148345-166511003",
+   "top1_doc": "lawgo-2200000148345-166511003",
+   "group": "g062"
+  }
+ ]
+}
